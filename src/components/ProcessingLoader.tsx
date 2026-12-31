@@ -1,17 +1,17 @@
-import { BIREFNET_STAGE_LABELS } from "@/lib/birefnet.config";
-import type { BiRefNetProgress } from "@/lib/birefnet.types";
+import { LOCAL_STAGE_LABELS } from "@/lib/local-models";
+import type { LocalModelProgress } from "@/lib/local-model.types";
 import { formatBytes } from "@/lib/format";
 
 interface ProcessingLoaderProps {
-  engine: "imgly" | "birefnet";
-  progress?: BiRefNetProgress | null;
+  local: boolean;
+  progress?: LocalModelProgress | null;
 }
 
-export function ProcessingLoader({ engine, progress }: ProcessingLoaderProps) {
-  const isBiRefNet = engine === "birefnet" && progress;
+export function ProcessingLoader({ local, progress }: ProcessingLoaderProps) {
+  const isLocal = local && progress;
   const stage = progress?.stage ?? "download";
-  const label = isBiRefNet ? BIREFNET_STAGE_LABELS[stage] : "移除背景中...";
-  const downloading = isBiRefNet && stage === "download";
+  const label = isLocal ? LOCAL_STAGE_LABELS[stage] : "移除背景中...";
+  const downloading = isLocal && stage === "download";
   const received = progress?.receivedBytes ?? 0;
   const total = progress?.totalBytes ?? 0;
   const hasTotal = downloading && total > 0;
@@ -27,7 +27,7 @@ export function ProcessingLoader({ engine, progress }: ProcessingLoaderProps) {
       <p className="mt-4 text-lg font-medium text-gray-700" aria-live="polite">
         {label}
       </p>
-      {isBiRefNet && (
+      {isLocal && (
         <div className="mt-2 w-full max-w-sm text-center text-xs text-gray-500">
           {progress.detail && <p>{progress.detail}</p>}
           {downloading && total > 0 && (

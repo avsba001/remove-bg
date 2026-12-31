@@ -1,15 +1,15 @@
-import { BIREFNET_STAGE_LABELS } from "@/lib/birefnet.config";
-import type { BiRefNetDiagnostics } from "@/lib/birefnet.types";
+import { LOCAL_STAGE_LABELS } from "@/lib/local-models";
+import type { LocalModelDiagnostics } from "@/lib/local-model.types";
 import { formatBytes, formatDuration } from "@/lib/format";
 
 interface ProcessingDiagnosticsProps {
-  diagnostics: BiRefNetDiagnostics;
+  diagnostics: LocalModelDiagnostics;
 }
 
 export function ProcessingDiagnostics({
   diagnostics,
 }: ProcessingDiagnosticsProps) {
-  const { timings, cache, bytes } = diagnostics;
+  const { timings, cache, bytes, inferenceInput } = diagnostics;
   const backend =
     diagnostics.backend === "webgpu"
       ? "WebGPU"
@@ -25,14 +25,14 @@ export function ProcessingDiagnostics({
       <summary className="cursor-pointer select-none font-medium text-gray-700">
         诊断信息 · 实际后端 {backend}
         {diagnostics.failureStage
-          ? ` · 失败于${BIREFNET_STAGE_LABELS[diagnostics.failureStage]}`
+          ? ` · 失败于${LOCAL_STAGE_LABELS[diagnostics.failureStage]}`
           : ""}
       </summary>
       <dl className="mt-2 grid gap-x-3 gap-y-1 sm:grid-cols-[7.5rem_1fr]">
         <dt className="text-gray-500">模型</dt>
         <dd>
-          BiRefNet Lite · {diagnostics.model.precision.toUpperCase()} ·{" "}
-          {diagnostics.model.inputSize}×{diagnostics.model.inputSize} · 修订{" "}
+          {diagnostics.model.name} · {diagnostics.model.precision.toUpperCase()}{" "}
+          · 修订{" "}
           <span className="font-mono">
             {diagnostics.model.revision.slice(0, 8)}
           </span>
@@ -52,11 +52,17 @@ export function ProcessingDiagnostics({
             </dd>
           </>
         )}
-        <dt className="text-gray-500">输入尺寸</dt>
+        <dt className="text-gray-500">原图尺寸</dt>
         <dd>
           {diagnostics.input.width > 0
             ? `${diagnostics.input.width}×${diagnostics.input.height}`
             : "未读取"}
+        </dd>
+        <dt className="text-gray-500">推理输入</dt>
+        <dd>
+          {inferenceInput.width > 0
+            ? `${inferenceInput.width}×${inferenceInput.height} · ${inferenceInput.profile}`
+            : "未生成"}
         </dd>
         <dt className="text-gray-500">阶段耗时</dt>
         <dd>
@@ -88,7 +94,7 @@ export function ProcessingDiagnostics({
           <>
             <dt className="text-gray-500">失败阶段</dt>
             <dd className="text-red-600">
-              {BIREFNET_STAGE_LABELS[diagnostics.failureStage]}
+              {LOCAL_STAGE_LABELS[diagnostics.failureStage]}
             </dd>
           </>
         )}

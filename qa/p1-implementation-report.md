@@ -1,5 +1,7 @@
 # remove-bg P1 实现与验收记录
 
+> **后续状态**：P2 已把单 BiRefNet 重构为本地 AI 的 4 模型（`src/lib/birefnet.*` 已由 `local-model*` 替代）；当前实现、构建与验收以 `qa/p2-models-report.md` 为准。本文件保留 P1 当时的记录与数据。
+
 - 日期：2026-12-31
 - 分支：feat/p0-p1-observability-cache（基线 751f1bc，PR #1 feat/birefnet-lite-compare 的 head）
 - 预览（仍是修复前构建）：https://ade8b7d0.remove-bg-5my.pages.dev

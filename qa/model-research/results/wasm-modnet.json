@@ -1,0 +1,304 @@
+{
+  "plan": "primary-wasm",
+  "cdp": "http://127.0.0.1:9337",
+  "base": "http://127.0.0.1:4190",
+  "startedAt": "2026-12-31T06:05:07.460Z",
+  "browserVersion": "159.0.8154.113",
+  "cases": [
+    {
+      "id": "modnet__portrait-tjs-736x512__wasm",
+      "modelId": "modnet",
+      "ep": "wasm",
+      "image": "/img/portrait-pexels-5965592-w1024.jpg",
+      "target": {
+        "width": 736,
+        "height": 512
+      },
+      "prep": {
+        "mean": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "std": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "scale": 0.00392156862745098
+      },
+      "post": "modnet-auto",
+      "compare": null,
+      "steps": {
+        "prepMs": 7.740000002086163
+      },
+      "saved": [
+        {
+          "name": "wasm__modnet__portrait-tjs-736x512__mask.png",
+          "bytes": 65080,
+          "serverPath": "remove-bg\\qa\\model-research\\results\\wasm\\wasm__modnet__portrait-tjs-736x512__mask.png"
+        },
+        {
+          "name": "wasm__modnet__portrait-tjs-736x512__cutout.png",
+          "bytes": 446478,
+          "serverPath": "remove-bg\\qa\\model-research\\results\\wasm\\wasm__modnet__portrait-tjs-736x512__cutout.png"
+        },
+        {
+          "name": "wasm__modnet__portrait-tjs-736x512__preview.png",
+          "bytes": 432111,
+          "serverPath": "remove-bg\\qa\\model-research\\results\\wasm\\wasm__modnet__portrait-tjs-736x512__preview.png"
+        }
+      ],
+      "imageInfo": {
+        "width": 1024,
+        "height": 683,
+        "type": "image/jpeg",
+        "bytes": 78124
+      },
+      "input": {
+        "dims": [
+          1,
+          3,
+          512,
+          736
+        ],
+        "mean": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "std": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "scale": 0.00392156862745098,
+        "min": null,
+        "max": null
+      },
+      "logs": [
+        {
+          "t": 10,
+          "stage": "init",
+          "data": {
+            "ortVersion": "1.31.1",
+            "crossOriginIsolated": true,
+            "wasmThreads": 4,
+            "gpu": null
+          }
+        },
+        {
+          "t": 636,
+          "stage": "create",
+          "data": {
+            "ep": "wasm",
+            "createMs": 585,
+            "inputs": [
+              "input"
+            ],
+            "outputs": [
+              "output"
+            ]
+          }
+        }
+      ],
+      "env": {
+        "ortVersion": "1.31.1",
+        "versions": {
+          "common": "1.31.1",
+          "web": "1.31.1"
+        },
+        "crossOriginIsolated": true,
+        "hardwareConcurrency": 16,
+        "wasmThreadsRequested": 4,
+        "wasmThreadsEffective": 4,
+        "wasmPaths": {
+          "mjs": "/ort/ort-wasm-simd-threaded.asyncify.mjs",
+          "wasm": "/ort/ort-wasm-simd-threaded.asyncify.wasm"
+        },
+        "gpu": {
+          "present": true,
+          "adapter": null,
+          "error": null
+        },
+        "initMs": 7.219999998807907
+      },
+      "initMs": 13.824999999254942,
+      "session": {
+        "ok": true,
+        "ep": "wasm",
+        "modelBytes": 12984781,
+        "fetchMs": 39.940000001341105,
+        "createMs": 585.2199999988079,
+        "inputNames": [
+          "input"
+        ],
+        "outputNames": [
+          "output"
+        ],
+        "inputMetadata": [
+          {
+            "name": "input",
+            "isTensor": true,
+            "type": "float32",
+            "shape": [
+              "batch_size",
+              3,
+              "height",
+              "width"
+            ]
+          }
+        ],
+        "outputMetadata": [
+          {
+            "name": "output",
+            "isTensor": true,
+            "type": "float32",
+            "shape": [
+              "batch_size",
+              1,
+              "height",
+              "width"
+            ]
+          }
+        ],
+        "webgpuDeviceSet": false
+      },
+      "createWallMs": 625.5799999982119,
+      "runs": [
+        {
+          "ok": true,
+          "ms": 494.98000000044703,
+          "wallMs": 500.945000000298,
+          "dims": [
+            1,
+            1,
+            512,
+            736
+          ],
+          "inputName": "input",
+          "inputDims": [
+            1,
+            3,
+            512,
+            736
+          ]
+        }
+      ],
+      "outputsSeen": [
+        {
+          "name": "output",
+          "dims": [
+            1,
+            1,
+            512,
+            736
+          ],
+          "type": "float32",
+          "length": 376832
+        }
+      ],
+      "outputLayout": {
+        "n": 1,
+        "c": 1,
+        "h": 512,
+        "w": 736
+      },
+      "rawStats": {
+        "n": 376832,
+        "min": 0,
+        "max": 1,
+        "mean": 0.2554030527518752,
+        "std": 0.4330075621490697,
+        "nan": 0,
+        "lt0": 0,
+        "gt1": 0,
+        "ltNegEps": 0,
+        "gt1PlusEps": 0,
+        "essentially01": true,
+        "quantiles": {
+          "p0001": 0,
+          "p001": 0,
+          "p01": 0,
+          "p05": 2.9802322387695312e-8,
+          "p25": 0.0000015795230865478516,
+          "p50": 0.000005930662155151367,
+          "p75": 0.8991286754608154,
+          "p95": 0.9999995231628418,
+          "p99": 1,
+          "p999": 1
+        },
+        "sampleCount": 376832
+      },
+      "alphas": {
+        "modnet-auto": {
+          "mode": "modnet-auto",
+          "applied": "identity-clamp (raw already probabilities)",
+          "outStats": {
+            "min": 0,
+            "max": 1,
+            "mean": 0.2554030527518752,
+            "coverage_gt_0_5": 0.2551110309103261,
+            "coverage_gt_0_05": 0.26387886379076086,
+            "soft_fraction": 0.016060207201086956,
+            "quantiles": {
+              "p01": 0,
+              "p05": 2.9802322387695312e-8,
+              "p50": 0.000005930662155151367,
+              "p95": 0.9999995231628418,
+              "p99": 1
+            }
+          },
+          "resizedStats": {
+            "min": 0,
+            "max": 1,
+            "mean": 0.25540485712477506,
+            "coverage_gt_0_5": 0.25520166087115664,
+            "coverage_gt_0_05": 0.26419089723645683,
+            "soft_fraction": 0.016943287884333823,
+            "quantiles": {
+              "p01": 0,
+              "p05": 0,
+              "p50": 0,
+              "p95": 1,
+              "p99": 1
+            }
+          },
+          "resizedDims": [
+            1024,
+            683
+          ],
+          "postMs": 118.35500000044703,
+          "saved": [
+            {
+              "name": "wasm__modnet__portrait-tjs-736x512__mask.png",
+              "bytes": 65080,
+              "serverPath": "remove-bg\\qa\\model-research\\results\\wasm\\wasm__modnet__portrait-tjs-736x512__mask.png"
+            },
+            {
+              "name": "wasm__modnet__portrait-tjs-736x512__cutout.png",
+              "bytes": 446478,
+              "serverPath": "remove-bg\\qa\\model-research\\results\\wasm\\wasm__modnet__portrait-tjs-736x512__cutout.png"
+            },
+            {
+              "name": "wasm__modnet__portrait-tjs-736x512__preview.png",
+              "bytes": 432111,
+              "serverPath": "remove-bg\\qa\\model-research\\results\\wasm\\wasm__modnet__portrait-tjs-736x512__preview.png"
+            }
+          ]
+        }
+      },
+      "ok": true,
+      "totalMs": 1430.320000000298,
+      "wallTimeMs": 1435,
+      "consoleEvents": [
+        {
+          "t": 1798697107451,
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        }
+      ],
+      "pageErrors": []
+    }
+  ]
+}

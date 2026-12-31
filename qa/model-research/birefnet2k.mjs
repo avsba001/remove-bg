@@ -1,0 +1,6 @@
+async function get(url, txt=false) { for (let i=0;i<3;i++){ try { const r=await fetch(url,{signal:AbortSignal.timeout(30000),headers:{'user-agent':'remove-bg-model-scan'}}); if(!r.ok) throw new Error('HTTP '+r.status); return txt ? await r.text() : await r.json(); } catch(e){ if(i===2) throw e; await new Promise(r=>setTimeout(r,600)); } } }
+for (const repo of ['ZhengPeng7/BiRefNet_lite-2K','anudit/BiRefNet_lite-2K-ONNX']) {
+  console.log('=====', repo);
+  try { const files = await get(`https://hf-mirror.com/api/models/${repo}/tree/main?recursive=true`); const big = files.filter(f=>f.type==='file' && /onnx|safetensors|pytorch_model|bin$/.test(f.path)); for (const f of big) console.log(' ', f.path, Number(f.size||0).toLocaleString('en-US')); } catch(e){ console.log(' tree ERR', e.message); }
+  for (const p of ['README.md','config.json','preprocessor_config.json']) { try { const t = await get(`https://hf-mirror.com/${repo}/raw/main/${p}`, true); console.log(' ---', p, t.replace(/\s+/g,' ').slice(0, p==='README.md'?1800:900)); } catch(e){ console.log(' ', p, 'ERR', e.message); } }
+}

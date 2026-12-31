@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { ProcessingDiagnostics } from "@/components/ProcessingDiagnostics";
-import type { BiRefNetDiagnostics } from "@/lib/birefnet.types";
+import type { LocalModelDiagnostics } from "@/lib/local-model.types";
 import { Download } from "lucide-react";
 import {
   ReactCompareSlider,
@@ -12,7 +12,7 @@ interface ImageCompareResultProps {
   processedImage: string;
   fileName?: string;
   onReset: () => void;
-  diagnostics?: BiRefNetDiagnostics;
+  diagnostics?: LocalModelDiagnostics;
 }
 
 export function ImageCompareResult({

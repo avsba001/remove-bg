@@ -1,0 +1,3 @@
+for (const repo of ['ZHKKKe/MODNet','xuebinqin/DIS','ZhengPeng7/BiRefNet']) {
+  try { const r = await fetch('https://api.github.com/repos/' + repo + '/license', { headers: { 'User-Agent': 'remove-bg-license-check' }, signal: AbortSignal.timeout(20000) }); const j = await r.json(); console.log('===', repo, j.license?.spdx_id || j.message); if (j.content) console.log(Buffer.from(j.content, 'base64').toString('utf8').split('\n').slice(0, 8).join('\n')); } catch (e) { console.log('ERR', repo, e.message); }
+}

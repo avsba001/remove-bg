@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 // Copy the ORT WebGPU runtime from node_modules into same-origin static assets.
-// The WASM binary is split so every file stays below Cloudflare Pages' 25 MiB limit.
-// If node_modules is unavailable, existing valid chunks are reused or the app falls
-// back to jsDelivr/unpkg at runtime.
+// The WASM binary is split so every output stays below Cloudflare Pages' 25 MiB limit.
+// If node_modules is unavailable, existing valid chunks are reused; otherwise the
+// app falls back to jsDelivr/unpkg at runtime.
 import { createHash } from "node:crypto";
 import {
   existsSync,
@@ -11,36 +11,31 @@ import {
   readdirSync,
   renameSync,
   rmSync,
-  statSync,
   writeFileSync,
 } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const VERSION = "1.31.1";
-const FILES = [
-  {
-    name: "ort-wasm-simd-threaded.asyncify.mjs",
-    bytes: 53457,
-    sha256: "59cf781530e1a16df2a291d78798e3ec1152467edaec402d6f9599d85047c302",
-  },
-  {
-    name: "ort-wasm-simd-threaded.asyncify.wasm",
-    bytes: 28747738,
-    sha256: "ca319e9539cd0f1e291cf56074760121eaf39650f5dbf84b6e52c07f4b2944ec",
-  },
-];
-const WASM_CHUNK_BYTES = 16 * 1024 * 1024;
+const MANIFEST = JSON.parse(
+  readFileSync(
+    path.join(ROOT, "src", "lib", "local-models.manifest.json"),
+    "utf8",
+  ),
+);
+const RUNTIME = MANIFEST.runtime;
+const FILES = RUNTIME.files;
+const WASM_CHUNK_BYTES = RUNTIME.wasmChunkBytes;
 const SOURCE_DIR = path.join(
   ROOT,
   "node_modules",
   "onnxruntime-web-birefnet",
   "dist",
 );
-const OUT_DIR = path.join(ROOT, "public", "ort", "birefnet", VERSION);
+const OUT_DIR = path.join(ROOT, "public", RUNTIME.publicPrefix);
 const STRICT =
   process.argv.includes("--strict") ||
+  process.env.LOCAL_RUNTIME_STRICT === "1" ||
   process.env.BIREFNET_RUNTIME_STRICT === "1";
 
 function sha256(buffer) {
@@ -59,7 +54,7 @@ function verify(file, buffer) {
 }
 
 function outputNames(file) {
-  if (!file.name.endsWith(".wasm")) return [file.name];
+  if (!file.split) return [file.name];
   const count = Math.ceil(file.bytes / WASM_CHUNK_BYTES);
   return Array.from(
     { length: count },
@@ -92,7 +87,7 @@ function writeOutputs(file, buffer) {
   const temporary = names.map((name) => path.join(OUT_DIR, `${name}.tmp`));
   const targets = names.map((name) => path.join(OUT_DIR, name));
   names.forEach((_, index) => {
-    const chunk = file.name.endsWith(".wasm")
+    const chunk = file.split
       ? buffer.subarray(
           index * WASM_CHUNK_BYTES,
           (index + 1) * WASM_CHUNK_BYTES,

@@ -1,0 +1,583 @@
+{
+  "plan": "primary-webgpu",
+  "cdp": "http://127.0.0.1:9334",
+  "base": "http://127.0.0.1:4190",
+  "startedAt": "2026-12-31T06:04:40.920Z",
+  "browserVersion": "159.0.8154.113",
+  "cases": [
+    {
+      "id": "modnet__portrait-tjs-736x512__webgpu",
+      "modelId": "modnet",
+      "ep": "webgpu",
+      "image": "/img/portrait-pexels-5965592-w1024.jpg",
+      "target": {
+        "width": 736,
+        "height": 512
+      },
+      "prep": {
+        "mean": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "std": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "scale": 0.00392156862745098
+      },
+      "post": "modnet-auto",
+      "compare": "wasm",
+      "steps": {
+        "prepMs": 20.46000000089407
+      },
+      "saved": [
+        {
+          "name": "modnet__portrait-tjs-736x512__webgpu__mask.png",
+          "bytes": 216683,
+          "serverPath": "remove-bg\\qa\\model-research\\results\\modnet\\modnet__portrait-tjs-736x512__webgpu__mask.png"
+        },
+        {
+          "name": "modnet__portrait-tjs-736x512__webgpu__cutout.png",
+          "bytes": 545745,
+          "serverPath": "remove-bg\\qa\\model-research\\results\\modnet\\modnet__portrait-tjs-736x512__webgpu__cutout.png"
+        },
+        {
+          "name": "modnet__portrait-tjs-736x512__webgpu__preview.png",
+          "bytes": 449091,
+          "serverPath": "remove-bg\\qa\\model-research\\results\\modnet\\modnet__portrait-tjs-736x512__webgpu__preview.png"
+        }
+      ],
+      "imageInfo": {
+        "width": 1024,
+        "height": 683,
+        "type": "image/jpeg",
+        "bytes": 78124
+      },
+      "input": {
+        "dims": [
+          1,
+          3,
+          512,
+          736
+        ],
+        "mean": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "std": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "scale": 0.00392156862745098,
+        "min": null,
+        "max": null
+      },
+      "logs": [
+        {
+          "t": 120,
+          "stage": "init",
+          "data": {
+            "ortVersion": "1.31.1",
+            "crossOriginIsolated": true,
+            "wasmThreads": 4,
+            "gpu": {
+              "vendor": "nvidia",
+              "architecture": "ampere",
+              "device": null,
+              "description": null,
+              "isFallbackAdapter": null,
+              "features": [
+                "depth32float-stencil8",
+                "rg11b10ufloat-renderable",
+                "texture-formats-tier1",
+                "bgra8unorm-storage",
+                "texture-compression-bc",
+                "dual-source-blending",
+                "core-features-and-limits",
+                "float32-filterable",
+                "indirect-first-instance",
+                "float32-blendable",
+                "depth-clip-control",
+                "texture-compression-bc-sliced-3d",
+                "timestamp-query",
+                "texture-formats-tier2",
+                "shader-f16",
+                "clip-distances",
+                "primitive-index",
+                "texture-component-swizzle",
+                "subgroups"
+              ]
+            }
+          }
+        },
+        {
+          "t": 909,
+          "stage": "create",
+          "data": {
+            "ep": "webgpu",
+            "createMs": 742,
+            "inputs": [
+              "input"
+            ],
+            "outputs": [
+              "output"
+            ]
+          }
+        }
+      ],
+      "env": {
+        "ortVersion": "1.31.1",
+        "versions": {
+          "common": "1.31.1",
+          "web": "1.31.1"
+        },
+        "crossOriginIsolated": true,
+        "hardwareConcurrency": 16,
+        "wasmThreadsRequested": 4,
+        "wasmThreadsEffective": 4,
+        "wasmPaths": {
+          "mjs": "/ort/ort-wasm-simd-threaded.asyncify.mjs",
+          "wasm": "/ort/ort-wasm-simd-threaded.asyncify.wasm"
+        },
+        "gpu": {
+          "present": true,
+          "adapter": {
+            "vendor": "nvidia",
+            "architecture": "ampere",
+            "device": null,
+            "description": null,
+            "isFallbackAdapter": null,
+            "features": [
+              "depth32float-stencil8",
+              "rg11b10ufloat-renderable",
+              "texture-formats-tier1",
+              "bgra8unorm-storage",
+              "texture-compression-bc",
+              "dual-source-blending",
+              "core-features-and-limits",
+              "float32-filterable",
+              "indirect-first-instance",
+              "float32-blendable",
+              "depth-clip-control",
+              "texture-compression-bc-sliced-3d",
+              "timestamp-query",
+              "texture-formats-tier2",
+              "shader-f16",
+              "clip-distances",
+              "primitive-index",
+              "texture-component-swizzle",
+              "subgroups"
+            ]
+          },
+          "error": null
+        },
+        "initMs": 117.67999999970198
+      },
+      "initMs": 123.42500000074506,
+      "session": {
+        "ok": true,
+        "ep": "webgpu",
+        "modelBytes": 12984781,
+        "fetchMs": 47.05499999970198,
+        "createMs": 741.5250000022352,
+        "inputNames": [
+          "input"
+        ],
+        "outputNames": [
+          "output"
+        ],
+        "inputMetadata": [
+          {
+            "name": "input",
+            "isTensor": true,
+            "type": "float32",
+            "shape": [
+              "batch_size",
+              3,
+              "height",
+              "width"
+            ]
+          }
+        ],
+        "outputMetadata": [
+          {
+            "name": "output",
+            "isTensor": true,
+            "type": "float32",
+            "shape": [
+              "batch_size",
+              1,
+              "height",
+              "width"
+            ]
+          }
+        ],
+        "webgpuDeviceSet": true
+      },
+      "createWallMs": 788.8999999985099,
+      "runs": [
+        {
+          "ok": true,
+          "ms": 682.8450000025332,
+          "wallMs": 688.4900000020862,
+          "dims": [
+            1,
+            1,
+            512,
+            736
+          ],
+          "inputName": "input",
+          "inputDims": [
+            1,
+            3,
+            512,
+            736
+          ]
+        },
+        {
+          "ok": true,
+          "ms": 40.82999999821186,
+          "wallMs": 41.440000001341105,
+          "dims": [
+            1,
+            1,
+            512,
+            736
+          ],
+          "inputName": "input",
+          "inputDims": [
+            1,
+            3,
+            512,
+            736
+          ]
+        }
+      ],
+      "outputsSeen": [
+        {
+          "name": "output",
+          "dims": [
+            1,
+            1,
+            512,
+            736
+          ],
+          "type": "float32",
+          "length": 376832
+        }
+      ],
+      "outputLayout": {
+        "n": 1,
+        "c": 1,
+        "h": 512,
+        "w": 736
+      },
+      "rawStats": {
+        "n": 376832,
+        "min": 0,
+        "max": 1,
+        "mean": 0.21585841301297795,
+        "std": 0.38880436774653576,
+        "nan": 0,
+        "lt0": 0,
+        "gt1": 0,
+        "ltNegEps": 0,
+        "gt1PlusEps": 0,
+        "essentially01": true,
+        "quantiles": {
+          "p0001": 0,
+          "p001": 0,
+          "p01": 0,
+          "p05": 0,
+          "p25": 0,
+          "p50": 0,
+          "p75": 0.140869140625,
+          "p95": 1,
+          "p99": 1,
+          "p999": 1
+        },
+        "sampleCount": 376832
+      },
+      "compareResult": {
+        "ep": "wasm",
+        "ok": true,
+        "env": {
+          "ortVersion": "1.31.1",
+          "versions": {
+            "common": "1.31.1",
+            "web": "1.31.1"
+          },
+          "crossOriginIsolated": true,
+          "hardwareConcurrency": 16,
+          "wasmThreadsRequested": 4,
+          "wasmThreadsEffective": 4,
+          "wasmPaths": {
+            "mjs": "/ort/ort-wasm-simd-threaded.asyncify.mjs",
+            "wasm": "/ort/ort-wasm-simd-threaded.asyncify.wasm"
+          },
+          "gpu": {
+            "present": true,
+            "adapter": {
+              "vendor": "nvidia",
+              "architecture": "ampere",
+              "device": null,
+              "description": null,
+              "isFallbackAdapter": null,
+              "features": [
+                "depth32float-stencil8",
+                "rg11b10ufloat-renderable",
+                "texture-formats-tier1",
+                "bgra8unorm-storage",
+                "texture-compression-bc",
+                "dual-source-blending",
+                "core-features-and-limits",
+                "float32-filterable",
+                "indirect-first-instance",
+                "float32-blendable",
+                "depth-clip-control",
+                "texture-compression-bc-sliced-3d",
+                "timestamp-query",
+                "texture-formats-tier2",
+                "shader-f16",
+                "clip-distances",
+                "primitive-index",
+                "texture-component-swizzle",
+                "subgroups"
+              ]
+            },
+            "error": null
+          },
+          "initMs": 80.19500000029802
+        },
+        "initMs": 85.52499999850988,
+        "createWallMs": 311.964999999851,
+        "session": {
+          "ok": true,
+          "ep": "wasm",
+          "modelBytes": 12984781,
+          "fetchMs": 44.855000000447035,
+          "createMs": 266.8850000016391,
+          "inputNames": [
+            "input"
+          ],
+          "outputNames": [
+            "output"
+          ],
+          "inputMetadata": [
+            {
+              "name": "input",
+              "isTensor": true,
+              "type": "float32",
+              "shape": [
+                "batch_size",
+                3,
+                "height",
+                "width"
+              ]
+            }
+          ],
+          "outputMetadata": [
+            {
+              "name": "output",
+              "isTensor": true,
+              "type": "float32",
+              "shape": [
+                "batch_size",
+                1,
+                "height",
+                "width"
+              ]
+            }
+          ],
+          "webgpuDeviceSet": false
+        },
+        "runs": [
+          {
+            "ok": true,
+            "ms": 442.33500000089407,
+            "wallMs": 447.04499999806285,
+            "dims": [
+              1,
+              1,
+              512,
+              736
+            ]
+          }
+        ],
+        "error": null,
+        "logs": [
+          {
+            "t": 83,
+            "stage": "init",
+            "data": {
+              "ortVersion": "1.31.1",
+              "crossOriginIsolated": true,
+              "wasmThreads": 4,
+              "gpu": {
+                "vendor": "nvidia",
+                "architecture": "ampere",
+                "device": null,
+                "description": null,
+                "isFallbackAdapter": null,
+                "features": [
+                  "depth32float-stencil8",
+                  "rg11b10ufloat-renderable",
+                  "texture-formats-tier1",
+                  "bgra8unorm-storage",
+                  "texture-compression-bc",
+                  "dual-source-blending",
+                  "core-features-and-limits",
+                  "float32-filterable",
+                  "indirect-first-instance",
+                  "float32-blendable",
+                  "depth-clip-control",
+                  "texture-compression-bc-sliced-3d",
+                  "timestamp-query",
+                  "texture-formats-tier2",
+                  "shader-f16",
+                  "clip-distances",
+                  "primitive-index",
+                  "texture-component-swizzle",
+                  "subgroups"
+                ]
+              }
+            }
+          },
+          {
+            "t": 395,
+            "stage": "create",
+            "data": {
+              "ep": "wasm",
+              "createMs": 267,
+              "inputs": [
+                "input"
+              ],
+              "outputs": [
+                "output"
+              ]
+            }
+          }
+        ],
+        "raw": {
+          "n": 376832,
+          "meanAbsDiff": 0.1364378702532438,
+          "maxAbsDiff": 0.9999998509883881,
+          "rmse": 0.34190153807868456
+        },
+        "alpha": {
+          "meanAbsDiff": 0.1364378702532438,
+          "maxAbsDiff": 0.9999998509883881,
+          "ep2RawStats": {
+            "n": 376832,
+            "min": 0,
+            "max": 1,
+            "mean": 0.2554030527518752,
+            "std": 0.4330075621490697,
+            "nan": 0,
+            "lt0": 0,
+            "gt1": 0,
+            "ltNegEps": 0,
+            "gt1PlusEps": 0,
+            "essentially01": true,
+            "quantiles": {
+              "p0001": 0,
+              "p001": 0,
+              "p01": 0,
+              "p05": 2.9802322387695312e-8,
+              "p25": 0.0000015795230865478516,
+              "p50": 0.000005930662155151367,
+              "p75": 0.8991286754608154,
+              "p95": 0.9999995231628418,
+              "p99": 1,
+              "p999": 1
+            },
+            "sampleCount": 376832
+          }
+        }
+      },
+      "alphas": {
+        "modnet-auto": {
+          "mode": "modnet-auto",
+          "applied": "identity-clamp (raw already probabilities)",
+          "outStats": {
+            "min": 0,
+            "max": 1,
+            "mean": 0.21585841301297795,
+            "coverage_gt_0_5": 0.21556821076766305,
+            "coverage_gt_0_05": 0.2691544242527174,
+            "soft_fraction": 0.10523787788722826,
+            "quantiles": {
+              "p01": 0,
+              "p05": 0,
+              "p50": 0,
+              "p95": 1,
+              "p99": 1
+            }
+          },
+          "resizedStats": {
+            "min": 0,
+            "max": 1,
+            "mean": 0.21588375241655958,
+            "coverage_gt_0_5": 0.21534132503660322,
+            "coverage_gt_0_05": 0.2708137925512445,
+            "soft_fraction": 0.10805814192898976,
+            "quantiles": {
+              "p01": 0,
+              "p05": 0,
+              "p50": 0,
+              "p95": 1,
+              "p99": 1
+            }
+          },
+          "resizedDims": [
+            1024,
+            683
+          ],
+          "postMs": 92.35000000149012,
+          "saved": [
+            {
+              "name": "modnet__portrait-tjs-736x512__webgpu__mask.png",
+              "bytes": 216683,
+              "serverPath": "remove-bg\\qa\\model-research\\results\\modnet\\modnet__portrait-tjs-736x512__webgpu__mask.png"
+            },
+            {
+              "name": "modnet__portrait-tjs-736x512__webgpu__cutout.png",
+              "bytes": 545745,
+              "serverPath": "remove-bg\\qa\\model-research\\results\\modnet\\modnet__portrait-tjs-736x512__webgpu__cutout.png"
+            },
+            {
+              "name": "modnet__portrait-tjs-736x512__webgpu__preview.png",
+              "bytes": 449091,
+              "serverPath": "remove-bg\\qa\\model-research\\results\\modnet\\modnet__portrait-tjs-736x512__webgpu__preview.png"
+            }
+          ]
+        }
+      },
+      "ok": true,
+      "totalMs": 2850.809999998659,
+      "wallTimeMs": 2858,
+      "consoleEvents": [
+        {
+          "t": 1798697080914,
+          "type": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        },
+        {
+          "t": 1798697081670,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 14:04:41.665784 [W:onnxruntime:, session_state.cc:1598 VerifyEachNodeIsAssignedToAnEp] Some nodes were not assigned to the preferred execution providers which may or may not have an negative impact on performance. e.g. ORT explicitly assigns shape related ops to CPU to improve perf.\u001b[m"
+        },
+        {
+          "t": 1798697081671,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 14:04:41.670289 [W:onnxruntime:, session_state.cc:1600 VerifyEachNodeIsAssignedToAnEp] Rerunning with verbose output on a non-minimal build will show node assignments.\u001b[m"
+        }
+      ],
+      "pageErrors": []
+    }
+  ]
+}

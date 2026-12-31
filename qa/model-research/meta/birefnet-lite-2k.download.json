@@ -1,0 +1,62 @@
+{
+  "id": "birefnet-lite-2k",
+  "repo": "anudit/BiRefNet_lite-2K-ONNX",
+  "file": "onnx/model_fp16.onnx",
+  "bytes": 91435003,
+  "expectedBytes": 91435003,
+  "sha256": "30359ab09268c342c71308f836db45485c5f8ac4f4b55c268dce99cf174bc25b",
+  "commit": "fddd2c2081fc0b0b595b88d8d6e89f649994d6cb",
+  "lastModified": "2026-11-19T17:55:44.000Z",
+  "private": false,
+  "cardData": {
+    "license": "mit",
+    "tags": [
+      "background-removal",
+      "dichotomous-image-segmentation",
+      "onnx",
+      "webgpu",
+      "birefnet"
+    ],
+    "pipeline_tag": "image-segmentation",
+    "library_name": "onnx",
+    "base_model": "ZhengPeng7/BiRefNet_lite-2K"
+  },
+  "tags": [
+    "onnx",
+    "background-removal",
+    "dichotomous-image-segmentation",
+    "webgpu",
+    "birefnet",
+    "image-segmentation",
+    "base_model:ZhengPeng7/BiRefNet_lite-2K",
+    "base_model:quantized:ZhengPeng7/BiRefNet_lite-2K",
+    "license:mit",
+    "region:us"
+  ],
+  "tree": [
+    {
+      "path": "onnx",
+      "size": 0,
+      "type": "directory"
+    },
+    {
+      "path": ".gitattributes",
+      "size": 1519,
+      "type": "file"
+    },
+    {
+      "path": "README.md",
+      "size": 2719,
+      "type": "file"
+    },
+    {
+      "path": "onnx/model_fp16.onnx",
+      "size": 91435003,
+      "type": "file",
+      "lfs": {
+        "sha256": "30359ab09268c342c71308f836db45485c5f8ac4f4b55c268dce99cf174bc25b",
+        "size": 91435003
+      }
+    }
+  ]
+}

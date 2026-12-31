@@ -20,8 +20,8 @@ Start-Sleep -Seconds 2
 $node = 'D:\Users\cc\Downloads\github\.tools\node-v22.24.0-win-x64\node.exe'
 $env:PATH = (Split-Path $node) + ';' + $env:PATH
 $env:NEXT_TELEMETRY_DISABLED = '1'
-& $node scripts/prepare-model.mjs *>> $log
-Add-Content $log "prepare-model exit=$LASTEXITCODE"
+& $node scripts/prepare-models.mjs *>> $log
+Add-Content $log "prepare-models exit=$LASTEXITCODE"
 & $node scripts/prepare-runtime.mjs *>> $log
 Add-Content $log "prepare-runtime exit=$LASTEXITCODE"
 & $node node_modules/next/dist/bin/next build *>> $log

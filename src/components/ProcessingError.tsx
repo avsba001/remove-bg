@@ -1,15 +1,18 @@
 import { Button } from "@/components/ui/button";
 import { ProcessingDiagnostics } from "@/components/ProcessingDiagnostics";
-import { BIREFNET_STAGE_LABELS } from "@/lib/birefnet.config";
-import type { BiRefNetDiagnostics, BiRefNetStage } from "@/lib/birefnet.types";
+import { LOCAL_STAGE_LABELS } from "@/lib/local-models";
+import type {
+  LocalModelDiagnostics,
+  LocalStage,
+} from "@/lib/local-model.types";
 
 interface ProcessingErrorProps {
   imageUrl: string;
   onReset: () => void;
   onRetry?: () => void;
   message?: string;
-  stage?: BiRefNetStage;
-  diagnostics?: BiRefNetDiagnostics;
+  stage?: LocalStage;
+  diagnostics?: LocalModelDiagnostics;
 }
 
 export function ProcessingError({
@@ -28,7 +31,7 @@ export function ProcessingError({
       <h3 className="mb-3 text-center font-semibold text-red-500">处理失败</h3>
       {stage && (
         <p className="text-center text-sm text-red-600">
-          失败阶段：{BIREFNET_STAGE_LABELS[stage]}
+          失败阶段：{LOCAL_STAGE_LABELS[stage]}
         </p>
       )}
       {shortMessage && (

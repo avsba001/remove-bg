@@ -1,0 +1,4 @@
+async function get(url) { for (let i=0;i<3;i++){ try { const r=await fetch(url,{signal:AbortSignal.timeout(25000),headers:{'user-agent':'remove-bg-model-scan'}}); if(!r.ok) throw new Error('HTTP '+r.status); return await r.json(); } catch(e){ if(i===2) throw e; await new Promise(r=>setTimeout(r,600)); } } }
+for (const q of ['BiRefNet 2K','BiRefNet_HR','BiRefNet_lite_2k','BiRefNet lite 2k','RMBG-2.0 license','BiRefNet-lite-2k']) {
+  try { const list = await get('https://hf-mirror.com/api/models?search=' + encodeURIComponent(q) + '&limit=6&full=true'); console.log('===', q); for (const m of list) console.log(JSON.stringify({id:m.id,license:m.cardData?.license||m.tags?.find(t=>t.startsWith('license:')),downloads:m.downloads,likes:m.likes,gated:m.gated})); } catch(e) { console.log('ERR', q, e.message); }
+}

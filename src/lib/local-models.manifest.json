@@ -1,0 +1,62 @@
+{
+  "chunkBytes": 25165824,
+  "runtime": {
+    "version": "1.31.1",
+    "publicPrefix": "/ort/onnxruntime/1.31.1",
+    "wasmChunkBytes": 16777216,
+    "files": [
+      {
+        "name": "ort-wasm-simd-threaded.asyncify.mjs",
+        "bytes": 53457,
+        "sha256": "59cf781530e1a16df2a291d78798e3ec1152467edaec402d6f9599d85047c302",
+        "contentType": "text/javascript",
+        "split": false
+      },
+      {
+        "name": "ort-wasm-simd-threaded.asyncify.wasm",
+        "bytes": 28747738,
+        "sha256": "ca319e9539cd0f1e291cf56074760121eaf39650f5dbf84b6e52c07f4b2944ec",
+        "contentType": "application/wasm",
+        "split": true
+      }
+    ]
+  },
+  "models": {
+    "birefnet-lite-512": {
+      "repo": "shozebDev/birefnet-lite-512-onnx",
+      "revision": "a1ef059c89d8982b4b5f801915024d8e2d55ea87",
+      "precision": "fp16",
+      "file": "onnx/model_fp16.onnx",
+      "bytes": 98451949,
+      "sha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+      "publicPrefix": "/models/birefnet-lite-512-fp16/a1ef059c89d8"
+    },
+    "birefnet-lite-2k": {
+      "repo": "anudit/BiRefNet_lite-2K-ONNX",
+      "revision": "fddd2c2081fc0b0b595b88d8d6e89f649994d6cb",
+      "precision": "fp16",
+      "file": "onnx/model_fp16.onnx",
+      "bytes": 91435003,
+      "sha256": "30359ab09268c342c71308f836db45485c5f8ac4f4b55c268dce99cf174bc25b",
+      "publicPrefix": "/models/birefnet-lite-2k-fp16/fddd2c2081fc"
+    },
+    "isnet-general": {
+      "repo": "Ko033/isnet-general-use-onnx",
+      "revision": "5349b617911fd60c619b52f32e2b593517b78df3",
+      "precision": "fp16",
+      "file": "onnx/model_fp16.onnx",
+      "bytes": 88141111,
+      "sha256": "0857167263ad816d67c26852b99c2861e46a86c9a889527061a5eb2a6f90d32c",
+      "publicPrefix": "/models/isnet-general-fp16/5349b617911f"
+    },
+    "modnet-portrait": {
+      "repo": "Xenova/modnet",
+      "revision": "fa2fa546052fba4c08921230a26cc69a333fca12",
+      "precision": "fp16",
+      "file": "onnx/model_fp16.onnx",
+      "bytes": 12984781,
+      "sha256": "25f165da9bfd30830a575f1f0490f1acd995975cb349bc02f3d79332e1fe5cf6",
+      "publicPrefix": "/models/modnet-portrait-fp16/fa2fa546052f"
+    }
+  }
+}

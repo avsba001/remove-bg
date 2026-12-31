@@ -1,0 +1,1673 @@
+{
+  "plan": "sweep-webgpu",
+  "cdp": "http://127.0.0.1:9334",
+  "base": "http://127.0.0.1:4190",
+  "startedAt": "2026-12-31T06:09:44.285Z",
+  "browserVersion": "159.0.8154.113",
+  "cases": [
+    {
+      "id": "birefnet-2k__sweep-L1024-1024x576__webgpu",
+      "modelId": "birefnet-lite-2k",
+      "ep": "webgpu",
+      "image": "/img/general-16x9-3200.jpg",
+      "target": {
+        "width": 1024,
+        "height": 576
+      },
+      "prep": {
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "scale": 0.00392156862745098
+      },
+      "post": "sigmoid",
+      "compare": null,
+      "steps": {
+        "prepMs": 17.735000003129244
+      },
+      "saved": [
+        {
+          "name": "sweep__birefnet-2k__L1024__1024x576__webgpu__mask.png",
+          "bytes": 323156,
+          "serverPath": "remove-bg\\qa\\model-research\\results\\sweep\\sweep__birefnet-2k__L1024__1024x576__webgpu__mask.png"
+        },
+        {
+          "name": "sweep__birefnet-2k__L1024__1024x576__webgpu__cutout.png",
+          "bytes": 3202152,
+          "serverPath": "remove-bg\\qa\\model-research\\results\\sweep\\sweep__birefnet-2k__L1024__1024x576__webgpu__cutout.png"
+        },
+        {
+          "name": "sweep__birefnet-2k__L1024__1024x576__webgpu__preview.png",
+          "bytes": 3151217,
+          "serverPath": "remove-bg\\qa\\model-research\\results\\sweep\\sweep__birefnet-2k__L1024__1024x576__webgpu__preview.png"
+        },
+        {
+          "name": "sweep__birefnet-2k__L1024__1024x576__webgpu__small.png",
+          "bytes": 691797,
+          "serverPath": "remove-bg\\qa\\model-research\\results\\sweep\\sweep__birefnet-2k__L1024__1024x576__webgpu__small.png"
+        }
+      ],
+      "imageInfo": {
+        "width": 3200,
+        "height": 1800,
+        "type": "image/jpeg",
+        "bytes": 1084268
+      },
+      "input": {
+        "dims": [
+          1,
+          3,
+          576,
+          1024
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "scale": 0.00392156862745098,
+        "min": null,
+        "max": null
+      },
+      "logs": [
+        {
+          "t": 92,
+          "stage": "init",
+          "data": {
+            "ortVersion": "1.31.1",
+            "crossOriginIsolated": true,
+            "wasmThreads": 4,
+            "gpu": {
+              "vendor": "nvidia",
+              "architecture": "ampere",
+              "device": null,
+              "description": null,
+              "isFallbackAdapter": null,
+              "features": [
+                "depth32float-stencil8",
+                "rg11b10ufloat-renderable",
+                "texture-formats-tier1",
+                "bgra8unorm-storage",
+                "texture-compression-bc",
+                "dual-source-blending",
+                "core-features-and-limits",
+                "float32-filterable",
+                "indirect-first-instance",
+                "float32-blendable",
+                "depth-clip-control",
+                "texture-compression-bc-sliced-3d",
+                "timestamp-query",
+                "texture-formats-tier2",
+                "shader-f16",
+                "clip-distances",
+                "primitive-index",
+                "texture-component-swizzle",
+                "subgroups"
+              ]
+            }
+          }
+        },
+        {
+          "t": 8032,
+          "stage": "create",
+          "data": {
+            "ep": "webgpu",
+            "createMs": 7744,
+            "inputs": [
+              "input_image"
+            ],
+            "outputs": [
+              "output_image"
+            ]
+          }
+        }
+      ],
+      "env": {
+        "ortVersion": "1.31.1",
+        "versions": {
+          "common": "1.31.1",
+          "web": "1.31.1"
+        },
+        "crossOriginIsolated": true,
+        "hardwareConcurrency": 16,
+        "wasmThreadsRequested": 4,
+        "wasmThreadsEffective": 4,
+        "wasmPaths": {
+          "mjs": "/ort/ort-wasm-simd-threaded.asyncify.mjs",
+          "wasm": "/ort/ort-wasm-simd-threaded.asyncify.wasm"
+        },
+        "gpu": {
+          "present": true,
+          "adapter": {
+            "vendor": "nvidia",
+            "architecture": "ampere",
+            "device": null,
+            "description": null,
+            "isFallbackAdapter": null,
+            "features": [
+              "depth32float-stencil8",
+              "rg11b10ufloat-renderable",
+              "texture-formats-tier1",
+              "bgra8unorm-storage",
+              "texture-compression-bc",
+              "dual-source-blending",
+              "core-features-and-limits",
+              "float32-filterable",
+              "indirect-first-instance",
+              "float32-blendable",
+              "depth-clip-control",
+              "texture-compression-bc-sliced-3d",
+              "timestamp-query",
+              "texture-formats-tier2",
+              "shader-f16",
+              "clip-distances",
+              "primitive-index",
+              "texture-component-swizzle",
+              "subgroups"
+            ]
+          },
+          "error": null
+        },
+        "initMs": 88.51500000059605
+      },
+      "initMs": 94.51999999955297,
+      "session": {
+        "ok": true,
+        "ep": "webgpu",
+        "modelBytes": 91435003,
+        "fetchMs": 195.80499999970198,
+        "createMs": 7744.175000000745,
+        "inputNames": [
+          "input_image"
+        ],
+        "outputNames": [
+          "output_image"
+        ],
+        "inputMetadata": [
+          {
+            "name": "input_image",
+            "isTensor": true,
+            "type": "float32",
+            "shape": [
+              1,
+              3,
+              "h",
+              "w"
+            ]
+          }
+        ],
+        "outputMetadata": [
+          {
+            "name": "output_image",
+            "isTensor": true,
+            "type": "float32",
+            "shape": [
+              "Addoutput_image_dim_0",
+              "Addoutput_image_dim_1",
+              "h",
+              "w"
+            ]
+          }
+        ],
+        "webgpuDeviceSet": true
+      },
+      "createWallMs": 7940.314999997616,
+      "runs": [
+        {
+          "ok": true,
+          "ms": 6398.505000002682,
+          "wallMs": 6410.515000000596,
+          "dims": [
+            1,
+            1,
+            576,
+            1024
+          ],
+          "inputName": "input_image",
+          "inputDims": [
+            1,
+            3,
+            576,
+            1024
+          ]
+        },
+        {
+          "ok": true,
+          "ms": 5149.595000002533,
+          "wallMs": 5150.765000000596,
+          "dims": [
+            1,
+            1,
+            576,
+            1024
+          ],
+          "inputName": "input_image",
+          "inputDims": [
+            1,
+            3,
+            576,
+            1024
+          ]
+        }
+      ],
+      "outputsSeen": [
+        {
+          "name": "output_image",
+          "dims": [
+            1,
+            1,
+            576,
+            1024
+          ],
+          "type": "float32",
+          "length": 589824
+        }
+      ],
+      "outputLayout": {
+        "n": 1,
+        "c": 1,
+        "h": 576,
+        "w": 1024
+      },
+      "rawStats": {
+        "n": 589824,
+        "min": -20.953125,
+        "max": 19.515625,
+        "mean": -5.778815823710627,
+        "std": 13.682471192288816,
+        "nan": 0,
+        "lt0": 408810,
+        "gt1": 179921,
+        "ltNegEps": 408810,
+        "gt1PlusEps": 179921,
+        "essentially01": false,
+        "quantiles": {
+          "p0001": -20.6875,
+          "p001": -19.921875,
+          "p01": -18.109375,
+          "p05": -17.328125,
+          "p25": -15.8046875,
+          "p50": -13.7421875,
+          "p75": 13.4296875,
+          "p95": 16.53125,
+          "p99": 17.625,
+          "p999": 18.390625
+        },
+        "sampleCount": 294912
+      },
+      "alphas": {
+        "sigmoid": {
+          "mode": "sigmoid",
+          "applied": "sigmoid",
+          "outStats": {
+            "min": 7.946455160556809e-10,
+            "max": 1,
+            "mean": 0.3068242949950906,
+            "coverage_gt_0_5": 0.3068949381510417,
+            "coverage_gt_0_05": 0.3121015760633681,
+            "soft_fraction": 0.010776095920138888,
+            "quantiles": {
+              "p01": 1.3652065256053447e-8,
+              "p05": 2.981885316444277e-8,
+              "p50": 0.0000010760769555417937,
+              "p95": 0.9999999403953552,
+              "p99": 1
+            }
+          },
+          "resizedStats": {
+            "min": 0,
+            "max": 1,
+            "mean": 0.3068247005520292,
+            "coverage_gt_0_5": 0.30688923611111113,
+            "coverage_gt_0_05": 0.31262274305555554,
+            "soft_fraction": 0.011784548611111112,
+            "quantiles": {
+              "p01": 0,
+              "p05": 0,
+              "p50": 0,
+              "p95": 1,
+              "p99": 1
+            }
+          },
+          "resizedDims": [
+            3200,
+            1800
+          ],
+          "postMs": 462.44999999925494,
+          "saved": [
+            {
+              "name": "sweep__birefnet-2k__L1024__1024x576__webgpu__mask.png",
+              "bytes": 323156,
+              "serverPath": "remove-bg\\qa\\model-research\\results\\sweep\\sweep__birefnet-2k__L1024__1024x576__webgpu__mask.png"
+            },
+            {
+              "name": "sweep__birefnet-2k__L1024__1024x576__webgpu__cutout.png",
+              "bytes": 3202152,
+              "serverPath": "remove-bg\\qa\\model-research\\results\\sweep\\sweep__birefnet-2k__L1024__1024x576__webgpu__cutout.png"
+            },
+            {
+              "name": "sweep__birefnet-2k__L1024__1024x576__webgpu__preview.png",
+              "bytes": 3151217,
+              "serverPath": "remove-bg\\qa\\model-research\\results\\sweep\\sweep__birefnet-2k__L1024__1024x576__webgpu__preview.png"
+            }
+          ]
+        },
+        "sigmoid-minmax": {
+          "mode": "sigmoid-minmax",
+          "applied": "sigmoid then minmax",
+          "outStats": {
+            "min": 0,
+            "max": 1,
+            "mean": 0.3068242944500082,
+            "coverage_gt_0_5": 0.3068949381510417,
+            "coverage_gt_0_05": 0.3121015760633681,
+            "soft_fraction": 0.010776095920138888,
+            "quantiles": {
+              "p01": 1.2857420017553522e-8,
+              "p05": 2.9024207037764427e-8,
+              "p50": 0.0000010752822845461196,
+              "p95": 0.9999999403953552,
+              "p99": 1
+            }
+          },
+          "resizedStats": {
+            "min": 0,
+            "max": 1,
+            "mean": 0.3068247005520292,
+            "coverage_gt_0_5": 0.30688923611111113,
+            "coverage_gt_0_05": 0.31262274305555554,
+            "soft_fraction": 0.011784548611111112,
+            "quantiles": {
+              "p01": 0,
+              "p05": 0,
+              "p50": 0,
+              "p95": 1,
+              "p99": 1
+            }
+          },
+          "resizedDims": [
+            3200,
+            1800
+          ],
+          "postMs": 496.14000000059605
+        }
+      },
+      "ok": true,
+      "totalMs": 21754.789999999106,
+      "wallTimeMs": 21763,
+      "consoleEvents": [
+        {
+          "t": 1798697387682,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 14:09:47.681299 [W:onnxruntime:, session_state.cc:1598 VerifyEachNodeIsAssignedToAnEp] Some nodes were not assigned to the preferred execution providers which may or may not have an negative impact on performance. e.g. ORT explicitly assigns shape related ops to CPU to improve perf.\u001b[m"
+        },
+        {
+          "t": 1798697387683,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 14:09:47.682174 [W:onnxruntime:, session_state.cc:1600 VerifyEachNodeIsAssignedToAnEp] Rerunning with verbose output on a non-minimal build will show node assignments.\u001b[m"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "id": "birefnet-2k__sweep-L1536-1536x896__webgpu",
+      "modelId": "birefnet-lite-2k",
+      "ep": "webgpu",
+      "image": "/img/general-16x9-3200.jpg",
+      "target": {
+        "width": 1536,
+        "height": 896
+      },
+      "prep": {
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "scale": 0.00392156862745098
+      },
+      "post": "sigmoid",
+      "compare": null,
+      "steps": {
+        "prepMs": 68.04000000283122
+      },
+      "saved": [
+        {
+          "name": "sweep__birefnet-2k__L1536__1536x896__webgpu__mask.png",
+          "bytes": 328836,
+          "serverPath": "remove-bg\\qa\\model-research\\results\\sweep\\sweep__birefnet-2k__L1536__1536x896__webgpu__mask.png"
+        },
+        {
+          "name": "sweep__birefnet-2k__L1536__1536x896__webgpu__cutout.png",
+          "bytes": 3178855,
+          "serverPath": "remove-bg\\qa\\model-research\\results\\sweep\\sweep__birefnet-2k__L1536__1536x896__webgpu__cutout.png"
+        },
+        {
+          "name": "sweep__birefnet-2k__L1536__1536x896__webgpu__preview.png",
+          "bytes": 3133755,
+          "serverPath": "remove-bg\\qa\\model-research\\results\\sweep\\sweep__birefnet-2k__L1536__1536x896__webgpu__preview.png"
+        },
+        {
+          "name": "sweep__birefnet-2k__L1536__1536x896__webgpu__small.png",
+          "bytes": 712878,
+          "serverPath": "remove-bg\\qa\\model-research\\results\\sweep\\sweep__birefnet-2k__L1536__1536x896__webgpu__small.png"
+        }
+      ],
+      "imageInfo": {
+        "width": 3200,
+        "height": 1800,
+        "type": "image/jpeg",
+        "bytes": 1084268
+      },
+      "input": {
+        "dims": [
+          1,
+          3,
+          896,
+          1536
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "scale": 0.00392156862745098,
+        "min": null,
+        "max": null
+      },
+      "logs": [
+        {
+          "t": 103,
+          "stage": "init",
+          "data": {
+            "ortVersion": "1.31.1",
+            "crossOriginIsolated": true,
+            "wasmThreads": 4,
+            "gpu": {
+              "vendor": "nvidia",
+              "architecture": "ampere",
+              "device": null,
+              "description": null,
+              "isFallbackAdapter": null,
+              "features": [
+                "depth32float-stencil8",
+                "rg11b10ufloat-renderable",
+                "texture-formats-tier1",
+                "bgra8unorm-storage",
+                "texture-compression-bc",
+                "dual-source-blending",
+                "core-features-and-limits",
+                "float32-filterable",
+                "indirect-first-instance",
+                "float32-blendable",
+                "depth-clip-control",
+                "texture-compression-bc-sliced-3d",
+                "timestamp-query",
+                "texture-formats-tier2",
+                "shader-f16",
+                "clip-distances",
+                "primitive-index",
+                "texture-component-swizzle",
+                "subgroups"
+              ]
+            }
+          }
+        },
+        {
+          "t": 12319,
+          "stage": "create",
+          "data": {
+            "ep": "webgpu",
+            "createMs": 12033,
+            "inputs": [
+              "input_image"
+            ],
+            "outputs": [
+              "output_image"
+            ]
+          }
+        }
+      ],
+      "env": {
+        "ortVersion": "1.31.1",
+        "versions": {
+          "common": "1.31.1",
+          "web": "1.31.1"
+        },
+        "crossOriginIsolated": true,
+        "hardwareConcurrency": 16,
+        "wasmThreadsRequested": 4,
+        "wasmThreadsEffective": 4,
+        "wasmPaths": {
+          "mjs": "/ort/ort-wasm-simd-threaded.asyncify.mjs",
+          "wasm": "/ort/ort-wasm-simd-threaded.asyncify.wasm"
+        },
+        "gpu": {
+          "present": true,
+          "adapter": {
+            "vendor": "nvidia",
+            "architecture": "ampere",
+            "device": null,
+            "description": null,
+            "isFallbackAdapter": null,
+            "features": [
+              "depth32float-stencil8",
+              "rg11b10ufloat-renderable",
+              "texture-formats-tier1",
+              "bgra8unorm-storage",
+              "texture-compression-bc",
+              "dual-source-blending",
+              "core-features-and-limits",
+              "float32-filterable",
+              "indirect-first-instance",
+              "float32-blendable",
+              "depth-clip-control",
+              "texture-compression-bc-sliced-3d",
+              "timestamp-query",
+              "texture-formats-tier2",
+              "shader-f16",
+              "clip-distances",
+              "primitive-index",
+              "texture-component-swizzle",
+              "subgroups"
+            ]
+          },
+          "error": null
+        },
+        "initMs": 97.9400000013411
+      },
+      "initMs": 119.51000000163913,
+      "session": {
+        "ok": true,
+        "ep": "webgpu",
+        "modelBytes": 91435003,
+        "fetchMs": 182.32499999925494,
+        "createMs": 12032.88500000164,
+        "inputNames": [
+          "input_image"
+        ],
+        "outputNames": [
+          "output_image"
+        ],
+        "inputMetadata": [
+          {
+            "name": "input_image",
+            "isTensor": true,
+            "type": "float32",
+            "shape": [
+              1,
+              3,
+              "h",
+              "w"
+            ]
+          }
+        ],
+        "outputMetadata": [
+          {
+            "name": "output_image",
+            "isTensor": true,
+            "type": "float32",
+            "shape": [
+              "Addoutput_image_dim_0",
+              "Addoutput_image_dim_1",
+              "h",
+              "w"
+            ]
+          }
+        ],
+        "webgpuDeviceSet": true
+      },
+      "createWallMs": 12215.559999998659,
+      "runs": [
+        {
+          "ok": true,
+          "ms": 12193.60000000149,
+          "wallMs": 12218.76499999687,
+          "dims": [
+            1,
+            1,
+            896,
+            1536
+          ],
+          "inputName": "input_image",
+          "inputDims": [
+            1,
+            3,
+            896,
+            1536
+          ]
+        },
+        {
+          "ok": true,
+          "ms": 10939.63500000164,
+          "wallMs": 10942.335000000894,
+          "dims": [
+            1,
+            1,
+            896,
+            1536
+          ],
+          "inputName": "input_image",
+          "inputDims": [
+            1,
+            3,
+            896,
+            1536
+          ]
+        }
+      ],
+      "outputsSeen": [
+        {
+          "name": "output_image",
+          "dims": [
+            1,
+            1,
+            896,
+            1536
+          ],
+          "type": "float32",
+          "length": 1376256
+        }
+      ],
+      "outputLayout": {
+        "n": 1,
+        "c": 1,
+        "h": 896,
+        "w": 1536
+      },
+      "rawStats": {
+        "n": 1376256,
+        "min": -22.3125,
+        "max": 21.515625,
+        "mean": -5.724782042781866,
+        "std": 14.689271167988448,
+        "nan": 0,
+        "lt0": 955663,
+        "gt1": 418408,
+        "ltNegEps": 955663,
+        "gt1PlusEps": 418408,
+        "essentially01": false,
+        "quantiles": {
+          "p0001": -22.125,
+          "p001": -21.84375,
+          "p01": -20.828125,
+          "p05": -19.03125,
+          "p25": -16.21875,
+          "p50": -13.8828125,
+          "p75": 14.5546875,
+          "p95": 18.265625,
+          "p99": 19.421875,
+          "p999": 20.21875
+        },
+        "sampleCount": 229376
+      },
+      "alphas": {
+        "sigmoid": {
+          "mode": "sigmoid",
+          "applied": "sigmoid",
+          "outStats": {
+            "min": 2.0408184864262324e-10,
+            "max": 1,
+            "mean": 0.30559641301013474,
+            "coverage_gt_0_5": 0.3056066603887649,
+            "coverage_gt_0_05": 0.31031726655505953,
+            "soft_fraction": 0.009509132021949404,
+            "quantiles": {
+              "p01": 9.004513246146928e-10,
+              "p05": 5.430416560869844e-9,
+              "p50": 9.349120091428631e-7,
+              "p95": 1,
+              "p99": 1
+            }
+          },
+          "resizedStats": {
+            "min": 0,
+            "max": 1,
+            "mean": 0.3055949102295438,
+            "coverage_gt_0_5": 0.3055998263888889,
+            "coverage_gt_0_05": 0.3106404513888889,
+            "soft_fraction": 0.010138020833333334,
+            "quantiles": {
+              "p01": 0,
+              "p05": 0,
+              "p50": 0,
+              "p95": 1,
+              "p99": 1
+            }
+          },
+          "resizedDims": [
+            3200,
+            1800
+          ],
+          "postMs": 437.4049999974668,
+          "saved": [
+            {
+              "name": "sweep__birefnet-2k__L1536__1536x896__webgpu__mask.png",
+              "bytes": 328836,
+              "serverPath": "remove-bg\\qa\\model-research\\results\\sweep\\sweep__birefnet-2k__L1536__1536x896__webgpu__mask.png"
+            },
+            {
+              "name": "sweep__birefnet-2k__L1536__1536x896__webgpu__cutout.png",
+              "bytes": 3178855,
+              "serverPath": "remove-bg\\qa\\model-research\\results\\sweep\\sweep__birefnet-2k__L1536__1536x896__webgpu__cutout.png"
+            },
+            {
+              "name": "sweep__birefnet-2k__L1536__1536x896__webgpu__preview.png",
+              "bytes": 3133755,
+              "serverPath": "remove-bg\\qa\\model-research\\results\\sweep\\sweep__birefnet-2k__L1536__1536x896__webgpu__preview.png"
+            }
+          ]
+        },
+        "sigmoid-minmax": {
+          "mode": "sigmoid-minmax",
+          "applied": "sigmoid then minmax",
+          "outStats": {
+            "min": 0,
+            "max": 1,
+            "mean": 0.3055964128700693,
+            "coverage_gt_0_5": 0.3056066603887649,
+            "coverage_gt_0_05": 0.31031726655505953,
+            "soft_fraction": 0.009509132021949404,
+            "quantiles": {
+              "p01": 6.963694620942817e-10,
+              "p05": 5.226334920394038e-9,
+              "p50": 9.347079412691528e-7,
+              "p95": 1,
+              "p99": 1
+            }
+          },
+          "resizedStats": {
+            "min": 0,
+            "max": 1,
+            "mean": 0.3055949102295438,
+            "coverage_gt_0_5": 0.3055998263888889,
+            "coverage_gt_0_05": 0.3106404513888889,
+            "soft_fraction": 0.010138020833333334,
+            "quantiles": {
+              "p01": 0,
+              "p05": 0,
+              "p50": 0,
+              "p95": 1,
+              "p99": 1
+            }
+          },
+          "resizedDims": [
+            3200,
+            1800
+          ],
+          "postMs": 439.9050000011921
+        }
+      },
+      "ok": true,
+      "totalMs": 37660.390000000596,
+      "wallTimeMs": 37668,
+      "consoleEvents": [
+        {
+          "t": 1798697411316,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 14:10:11.313623 [W:onnxruntime:, session_state.cc:1598 VerifyEachNodeIsAssignedToAnEp] Some nodes were not assigned to the preferred execution providers which may or may not have an negative impact on performance. e.g. ORT explicitly assigns shape related ops to CPU to improve perf.\u001b[m"
+        },
+        {
+          "t": 1798697411316,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 14:10:11.315683 [W:onnxruntime:, session_state.cc:1600 VerifyEachNodeIsAssignedToAnEp] Rerunning with verbose output on a non-minimal build will show node assignments.\u001b[m"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "id": "birefnet-2k__sweep-L2048-2048x1152__webgpu",
+      "modelId": "birefnet-lite-2k",
+      "ep": "webgpu",
+      "image": "/img/general-16x9-3200.jpg",
+      "target": {
+        "width": 2048,
+        "height": 1152
+      },
+      "prep": {
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "scale": 0.00392156862745098
+      },
+      "post": "sigmoid",
+      "compare": null,
+      "steps": {
+        "prepMs": 431.86500000208616
+      },
+      "saved": [
+        {
+          "name": "sweep__birefnet-2k__L2048__2048x1152__webgpu__mask.png",
+          "bytes": 2356258,
+          "serverPath": "remove-bg\\qa\\model-research\\results\\sweep\\sweep__birefnet-2k__L2048__2048x1152__webgpu__mask.png"
+        },
+        {
+          "name": "sweep__birefnet-2k__L2048__2048x1152__webgpu__cutout.png",
+          "bytes": 8130609,
+          "serverPath": "remove-bg\\qa\\model-research\\results\\sweep\\sweep__birefnet-2k__L2048__2048x1152__webgpu__cutout.png"
+        },
+        {
+          "name": "sweep__birefnet-2k__L2048__2048x1152__webgpu__preview.png",
+          "bytes": 6748638,
+          "serverPath": "remove-bg\\qa\\model-research\\results\\sweep\\sweep__birefnet-2k__L2048__2048x1152__webgpu__preview.png"
+        },
+        {
+          "name": "sweep__birefnet-2k__L2048__2048x1152__webgpu__small.png",
+          "bytes": 1665221,
+          "serverPath": "remove-bg\\qa\\model-research\\results\\sweep\\sweep__birefnet-2k__L2048__2048x1152__webgpu__small.png"
+        }
+      ],
+      "imageInfo": {
+        "width": 3200,
+        "height": 1800,
+        "type": "image/jpeg",
+        "bytes": 1084268
+      },
+      "input": {
+        "dims": [
+          1,
+          3,
+          1152,
+          2048
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "scale": 0.00392156862745098,
+        "min": null,
+        "max": null
+      },
+      "logs": [
+        {
+          "t": 102,
+          "stage": "init",
+          "data": {
+            "ortVersion": "1.31.1",
+            "crossOriginIsolated": true,
+            "wasmThreads": 4,
+            "gpu": {
+              "vendor": "nvidia",
+              "architecture": "ampere",
+              "device": null,
+              "description": null,
+              "isFallbackAdapter": null,
+              "features": [
+                "depth32float-stencil8",
+                "rg11b10ufloat-renderable",
+                "texture-formats-tier1",
+                "bgra8unorm-storage",
+                "texture-compression-bc",
+                "dual-source-blending",
+                "core-features-and-limits",
+                "float32-filterable",
+                "indirect-first-instance",
+                "float32-blendable",
+                "depth-clip-control",
+                "texture-compression-bc-sliced-3d",
+                "timestamp-query",
+                "texture-formats-tier2",
+                "shader-f16",
+                "clip-distances",
+                "primitive-index",
+                "texture-component-swizzle",
+                "subgroups"
+              ]
+            }
+          }
+        },
+        {
+          "t": 12799,
+          "stage": "create",
+          "data": {
+            "ep": "webgpu",
+            "createMs": 12530,
+            "inputs": [
+              "input_image"
+            ],
+            "outputs": [
+              "output_image"
+            ]
+          }
+        }
+      ],
+      "env": {
+        "ortVersion": "1.31.1",
+        "versions": {
+          "common": "1.31.1",
+          "web": "1.31.1"
+        },
+        "crossOriginIsolated": true,
+        "hardwareConcurrency": 16,
+        "wasmThreadsRequested": 4,
+        "wasmThreadsEffective": 4,
+        "wasmPaths": {
+          "mjs": "/ort/ort-wasm-simd-threaded.asyncify.mjs",
+          "wasm": "/ort/ort-wasm-simd-threaded.asyncify.wasm"
+        },
+        "gpu": {
+          "present": true,
+          "adapter": {
+            "vendor": "nvidia",
+            "architecture": "ampere",
+            "device": null,
+            "description": null,
+            "isFallbackAdapter": null,
+            "features": [
+              "depth32float-stencil8",
+              "rg11b10ufloat-renderable",
+              "texture-formats-tier1",
+              "bgra8unorm-storage",
+              "texture-compression-bc",
+              "dual-source-blending",
+              "core-features-and-limits",
+              "float32-filterable",
+              "indirect-first-instance",
+              "float32-blendable",
+              "depth-clip-control",
+              "texture-compression-bc-sliced-3d",
+              "timestamp-query",
+              "texture-formats-tier2",
+              "shader-f16",
+              "clip-distances",
+              "primitive-index",
+              "texture-component-swizzle",
+              "subgroups"
+            ]
+          },
+          "error": null
+        },
+        "initMs": 94.84999999776483
+      },
+      "initMs": 106.17000000178814,
+      "session": {
+        "ok": true,
+        "ep": "webgpu",
+        "modelBytes": 91435003,
+        "fetchMs": 167.29999999701977,
+        "createMs": 12529.539999999106,
+        "inputNames": [
+          "input_image"
+        ],
+        "outputNames": [
+          "output_image"
+        ],
+        "inputMetadata": [
+          {
+            "name": "input_image",
+            "isTensor": true,
+            "type": "float32",
+            "shape": [
+              1,
+              3,
+              "h",
+              "w"
+            ]
+          }
+        ],
+        "outputMetadata": [
+          {
+            "name": "output_image",
+            "isTensor": true,
+            "type": "float32",
+            "shape": [
+              "Addoutput_image_dim_0",
+              "Addoutput_image_dim_1",
+              "h",
+              "w"
+            ]
+          }
+        ],
+        "webgpuDeviceSet": true
+      },
+      "createWallMs": 12697.204999998212,
+      "runs": [
+        {
+          "ok": true,
+          "ms": 10681.629999998957,
+          "wallMs": 10725.269999999553,
+          "dims": [
+            1,
+            1,
+            1152,
+            2048
+          ],
+          "inputName": "input_image",
+          "inputDims": [
+            1,
+            3,
+            1152,
+            2048
+          ]
+        },
+        {
+          "ok": true,
+          "ms": 8990.370000001043,
+          "wallMs": 8995.070000000298,
+          "dims": [
+            1,
+            1,
+            1152,
+            2048
+          ],
+          "inputName": "input_image",
+          "inputDims": [
+            1,
+            3,
+            1152,
+            2048
+          ]
+        }
+      ],
+      "outputsSeen": [
+        {
+          "name": "output_image",
+          "dims": [
+            1,
+            1,
+            1152,
+            2048
+          ],
+          "type": "float32",
+          "length": 2359296
+        }
+      ],
+      "outputLayout": {
+        "n": 1,
+        "c": 1,
+        "h": 1152,
+        "w": 2048
+      },
+      "rawStats": {
+        "n": 2359296,
+        "min": -0.232666015625,
+        "max": 3.244140625,
+        "mean": 0.1456999940176805,
+        "std": 0.13236095303018192,
+        "nan": 0,
+        "lt0": 5333,
+        "gt1": 6396,
+        "ltNegEps": 5333,
+        "gt1PlusEps": 6396,
+        "essentially01": false,
+        "quantiles": {
+          "p0001": -0.06854248046875,
+          "p001": -0.02557373046875,
+          "p01": 0.02130126953125,
+          "p05": 0.03692626953125,
+          "p25": 0.06817626953125,
+          "p50": 0.11114501953125,
+          "p75": 0.208740234375,
+          "p95": 0.306396484375,
+          "p99": 0.443115234375,
+          "p999": 1.9375
+        },
+        "sampleCount": 214482
+      },
+      "alphas": {
+        "sigmoid": {
+          "mode": "sigmoid",
+          "applied": "sigmoid",
+          "outStats": {
+            "min": 0.44209447503089905,
+            "max": 0.9624620079994202,
+            "mean": 0.5359708917787631,
+            "coverage_gt_0_5": 0.9977395799424913,
+            "coverage_gt_0_05": 1,
+            "soft_fraction": 0.9999983045789931,
+            "quantiles": {
+              "p01": 0.5053251385688782,
+              "p05": 0.5092304944992065,
+              "p50": 0.5277577042579651,
+              "p95": 0.5760054588317871,
+              "p99": 0.609001100063324
+            }
+          },
+          "resizedStats": {
+            "min": 0.4470588266849518,
+            "max": 0.9607843160629272,
+            "mean": 0.5360415812543128,
+            "coverage_gt_0_5": 0.9983557291666667,
+            "coverage_gt_0_05": 1,
+            "soft_fraction": 0.9999993055555556,
+            "quantiles": {
+              "p01": 0.5058823823928833,
+              "p05": 0.5098039507865906,
+              "p50": 0.529411792755127,
+              "p95": 0.5764706134796143,
+              "p99": 0.6078431606292725
+            }
+          },
+          "resizedDims": [
+            3200,
+            1800
+          ],
+          "postMs": 518.859999999404,
+          "saved": [
+            {
+              "name": "sweep__birefnet-2k__L2048__2048x1152__webgpu__mask.png",
+              "bytes": 2356258,
+              "serverPath": "remove-bg\\qa\\model-research\\results\\sweep\\sweep__birefnet-2k__L2048__2048x1152__webgpu__mask.png"
+            },
+            {
+              "name": "sweep__birefnet-2k__L2048__2048x1152__webgpu__cutout.png",
+              "bytes": 8130609,
+              "serverPath": "remove-bg\\qa\\model-research\\results\\sweep\\sweep__birefnet-2k__L2048__2048x1152__webgpu__cutout.png"
+            },
+            {
+              "name": "sweep__birefnet-2k__L2048__2048x1152__webgpu__preview.png",
+              "bytes": 6748638,
+              "serverPath": "remove-bg\\qa\\model-research\\results\\sweep\\sweep__birefnet-2k__L2048__2048x1152__webgpu__preview.png"
+            }
+          ]
+        },
+        "sigmoid-minmax": {
+          "mode": "sigmoid-minmax",
+          "applied": "sigmoid then minmax",
+          "outStats": {
+            "min": 0,
+            "max": 1,
+            "mean": 0.180404062186306,
+            "coverage_gt_0_5": 0.002711402045355903,
+            "coverage_gt_0_05": 0.9999932183159722,
+            "soft_fraction": 0.9999915228949653,
+            "quantiles": {
+              "p01": 0.1215115487575531,
+              "p05": 0.12901654839515686,
+              "p50": 0.16462062299251556,
+              "p95": 0.2573392391204834,
+              "p99": 0.32074758410453796
+            }
+          },
+          "resizedStats": {
+            "min": 0.007843137718737125,
+            "max": 1,
+            "mean": 0.1804034351378382,
+            "coverage_gt_0_5": 0.002831076388888889,
+            "coverage_gt_0_05": 0.9999954861111111,
+            "soft_fraction": 0.9999947916666667,
+            "quantiles": {
+              "p01": 0.12156862765550613,
+              "p05": 0.12941177189350128,
+              "p50": 0.16470588743686676,
+              "p95": 0.25882354378700256,
+              "p99": 0.32156863808631897
+            }
+          },
+          "resizedDims": [
+            3200,
+            1800
+          ],
+          "postMs": 515.695000000298
+        }
+      },
+      "ok": true,
+      "totalMs": 35711.175000000745,
+      "wallTimeMs": 35716,
+      "consoleEvents": [
+        {
+          "t": 1798697449538,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 14:10:49.537568 [W:onnxruntime:, session_state.cc:1598 VerifyEachNodeIsAssignedToAnEp] Some nodes were not assigned to the preferred execution providers which may or may not have an negative impact on performance. e.g. ORT explicitly assigns shape related ops to CPU to improve perf.\u001b[m"
+        },
+        {
+          "t": 1798697449539,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 14:10:49.539354 [W:onnxruntime:, session_state.cc:1600 VerifyEachNodeIsAssignedToAnEp] Rerunning with verbose output on a non-minimal build will show node assignments.\u001b[m"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "id": "birefnet-2k__sweep-L2560-2560x1472__webgpu",
+      "modelId": "birefnet-lite-2k",
+      "ep": "webgpu",
+      "image": "/img/general-16x9-3200.jpg",
+      "target": {
+        "width": 2560,
+        "height": 1472
+      },
+      "prep": {
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "scale": 0.00392156862745098
+      },
+      "post": "sigmoid",
+      "compare": null,
+      "steps": {
+        "prepMs": 170.089999999851
+      },
+      "saved": [
+        {
+          "name": "sweep__birefnet-2k__L2560__2560x1472__webgpu__mask.png",
+          "bytes": 2558140,
+          "serverPath": "remove-bg\\qa\\model-research\\results\\sweep\\sweep__birefnet-2k__L2560__2560x1472__webgpu__mask.png"
+        },
+        {
+          "name": "sweep__birefnet-2k__L2560__2560x1472__webgpu__cutout.png",
+          "bytes": 8176769,
+          "serverPath": "remove-bg\\qa\\model-research\\results\\sweep\\sweep__birefnet-2k__L2560__2560x1472__webgpu__cutout.png"
+        },
+        {
+          "name": "sweep__birefnet-2k__L2560__2560x1472__webgpu__preview.png",
+          "bytes": 6764283,
+          "serverPath": "remove-bg\\qa\\model-research\\results\\sweep\\sweep__birefnet-2k__L2560__2560x1472__webgpu__preview.png"
+        },
+        {
+          "name": "sweep__birefnet-2k__L2560__2560x1472__webgpu__small.png",
+          "bytes": 1686292,
+          "serverPath": "remove-bg\\qa\\model-research\\results\\sweep\\sweep__birefnet-2k__L2560__2560x1472__webgpu__small.png"
+        }
+      ],
+      "imageInfo": {
+        "width": 3200,
+        "height": 1800,
+        "type": "image/jpeg",
+        "bytes": 1084268
+      },
+      "input": {
+        "dims": [
+          1,
+          3,
+          1472,
+          2560
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "scale": 0.00392156862745098,
+        "min": null,
+        "max": null
+      },
+      "logs": [
+        {
+          "t": 119,
+          "stage": "init",
+          "data": {
+            "ortVersion": "1.31.1",
+            "crossOriginIsolated": true,
+            "wasmThreads": 4,
+            "gpu": {
+              "vendor": "nvidia",
+              "architecture": "ampere",
+              "device": null,
+              "description": null,
+              "isFallbackAdapter": null,
+              "features": [
+                "depth32float-stencil8",
+                "rg11b10ufloat-renderable",
+                "texture-formats-tier1",
+                "bgra8unorm-storage",
+                "texture-compression-bc",
+                "dual-source-blending",
+                "core-features-and-limits",
+                "float32-filterable",
+                "indirect-first-instance",
+                "float32-blendable",
+                "depth-clip-control",
+                "texture-compression-bc-sliced-3d",
+                "timestamp-query",
+                "texture-formats-tier2",
+                "shader-f16",
+                "clip-distances",
+                "primitive-index",
+                "texture-component-swizzle",
+                "subgroups"
+              ]
+            }
+          }
+        },
+        {
+          "t": 12300,
+          "stage": "create",
+          "data": {
+            "ep": "webgpu",
+            "createMs": 12007,
+            "inputs": [
+              "input_image"
+            ],
+            "outputs": [
+              "output_image"
+            ]
+          }
+        }
+      ],
+      "env": {
+        "ortVersion": "1.31.1",
+        "versions": {
+          "common": "1.31.1",
+          "web": "1.31.1"
+        },
+        "crossOriginIsolated": true,
+        "hardwareConcurrency": 16,
+        "wasmThreadsRequested": 4,
+        "wasmThreadsEffective": 4,
+        "wasmPaths": {
+          "mjs": "/ort/ort-wasm-simd-threaded.asyncify.mjs",
+          "wasm": "/ort/ort-wasm-simd-threaded.asyncify.wasm"
+        },
+        "gpu": {
+          "present": true,
+          "adapter": {
+            "vendor": "nvidia",
+            "architecture": "ampere",
+            "device": null,
+            "description": null,
+            "isFallbackAdapter": null,
+            "features": [
+              "depth32float-stencil8",
+              "rg11b10ufloat-renderable",
+              "texture-formats-tier1",
+              "bgra8unorm-storage",
+              "texture-compression-bc",
+              "dual-source-blending",
+              "core-features-and-limits",
+              "float32-filterable",
+              "indirect-first-instance",
+              "float32-blendable",
+              "depth-clip-control",
+              "texture-compression-bc-sliced-3d",
+              "timestamp-query",
+              "texture-formats-tier2",
+              "shader-f16",
+              "clip-distances",
+              "primitive-index",
+              "texture-component-swizzle",
+              "subgroups"
+            ]
+          },
+          "error": null
+        },
+        "initMs": 113.33999999985099
+      },
+      "initMs": 119.35000000149012,
+      "session": {
+        "ok": true,
+        "ep": "webgpu",
+        "modelBytes": 91435003,
+        "fetchMs": 174.07000000029802,
+        "createMs": 12006.780000001192,
+        "inputNames": [
+          "input_image"
+        ],
+        "outputNames": [
+          "output_image"
+        ],
+        "inputMetadata": [
+          {
+            "name": "input_image",
+            "isTensor": true,
+            "type": "float32",
+            "shape": [
+              1,
+              3,
+              "h",
+              "w"
+            ]
+          }
+        ],
+        "outputMetadata": [
+          {
+            "name": "output_image",
+            "isTensor": true,
+            "type": "float32",
+            "shape": [
+              "Addoutput_image_dim_0",
+              "Addoutput_image_dim_1",
+              "h",
+              "w"
+            ]
+          }
+        ],
+        "webgpuDeviceSet": true
+      },
+      "createWallMs": 12181.160000000149,
+      "runs": [
+        {
+          "ok": true,
+          "ms": 15311.300000000745,
+          "wallMs": 15377.359999999404,
+          "dims": [
+            1,
+            1,
+            1472,
+            2560
+          ],
+          "inputName": "input_image",
+          "inputDims": [
+            1,
+            3,
+            1472,
+            2560
+          ]
+        },
+        {
+          "ok": true,
+          "ms": 13888.92499999702,
+          "wallMs": 13897.469999998808,
+          "dims": [
+            1,
+            1,
+            1472,
+            2560
+          ],
+          "inputName": "input_image",
+          "inputDims": [
+            1,
+            3,
+            1472,
+            2560
+          ]
+        }
+      ],
+      "outputsSeen": [
+        {
+          "name": "output_image",
+          "dims": [
+            1,
+            1,
+            1472,
+            2560
+          ],
+          "type": "float32",
+          "length": 3768320
+        }
+      ],
+      "outputLayout": {
+        "n": 1,
+        "c": 1,
+        "h": 1472,
+        "w": 2560
+      },
+      "rawStats": {
+        "n": 3768320,
+        "min": -0.158447265625,
+        "max": 3.244140625,
+        "mean": 0.1446365591948447,
+        "std": 0.12412792095743783,
+        "nan": 0,
+        "lt0": 6140,
+        "gt1": 8060,
+        "ltNegEps": 6140,
+        "gt1PlusEps": 8060,
+        "essentially01": false,
+        "quantiles": {
+          "p0001": -0.05682373046875,
+          "p001": -0.01385498046875,
+          "p01": 0.02520751953125,
+          "p05": 0.04083251953125,
+          "p25": 0.06817626953125,
+          "p50": 0.11114501953125,
+          "p75": 0.208740234375,
+          "p95": 0.302490234375,
+          "p99": 0.427490234375,
+          "p999": 1.8984375
+        },
+        "sampleCount": 209352
+      },
+      "alphas": {
+        "sigmoid": {
+          "mode": "sigmoid",
+          "applied": "sigmoid",
+          "outStats": {
+            "min": 0.46047085523605347,
+            "max": 0.9624620079994202,
+            "mean": 0.535772693594576,
+            "coverage_gt_0_5": 0.9983706266983695,
+            "coverage_gt_0_05": 1,
+            "soft_fraction": 0.9999989385190218,
+            "quantiles": {
+              "p01": 0.5063015222549438,
+              "p05": 0.5102066993713379,
+              "p50": 0.5277577042579651,
+              "p95": 0.5750511884689331,
+              "p99": 0.6052742004394531
+            }
+          },
+          "resizedStats": {
+            "min": 0.4627451002597809,
+            "max": 0.95686274766922,
+            "mean": 0.5358466105509964,
+            "coverage_gt_0_5": 0.9986732638888889,
+            "coverage_gt_0_05": 1,
+            "soft_fraction": 0.9999993055555556,
+            "quantiles": {
+              "p01": 0.5058823823928833,
+              "p05": 0.5098039507865906,
+              "p50": 0.529411792755127,
+              "p95": 0.5764706134796143,
+              "p99": 0.6078431606292725
+            }
+          },
+          "resizedDims": [
+            3200,
+            1800
+          ],
+          "postMs": 596.4149999991059,
+          "saved": [
+            {
+              "name": "sweep__birefnet-2k__L2560__2560x1472__webgpu__mask.png",
+              "bytes": 2558140,
+              "serverPath": "remove-bg\\qa\\model-research\\results\\sweep\\sweep__birefnet-2k__L2560__2560x1472__webgpu__mask.png"
+            },
+            {
+              "name": "sweep__birefnet-2k__L2560__2560x1472__webgpu__cutout.png",
+              "bytes": 8176769,
+              "serverPath": "remove-bg\\qa\\model-research\\results\\sweep\\sweep__birefnet-2k__L2560__2560x1472__webgpu__cutout.png"
+            },
+            {
+              "name": "sweep__birefnet-2k__L2560__2560x1472__webgpu__preview.png",
+              "bytes": 6764283,
+              "serverPath": "remove-bg\\qa\\model-research\\results\\sweep\\sweep__birefnet-2k__L2560__2560x1472__webgpu__preview.png"
+            }
+          ]
+        },
+        "sigmoid-minmax": {
+          "mode": "sigmoid-minmax",
+          "applied": "sigmoid then minmax",
+          "outStats": {
+            "min": 0,
+            "max": 1,
+            "mean": 0.1500063055591979,
+            "coverage_gt_0_5": 0.002138884171195652,
+            "coverage_gt_0_05": 0.9999073857846468,
+            "soft_fraction": 0.9999063243036684,
+            "quantiles": {
+              "p01": 0.09129776060581207,
+              "p05": 0.09907713532447815,
+              "p50": 0.13403990864753723,
+              "p95": 0.22825169563293457,
+              "p99": 0.2884579598903656
+            }
+          },
+          "resizedStats": {
+            "min": 0.003921568859368563,
+            "max": 0.9960784316062927,
+            "mean": 0.15006817611623272,
+            "coverage_gt_0_5": 0.0017706597222222223,
+            "coverage_gt_0_05": 0.9999751736111111,
+            "soft_fraction": 0.9999744791666667,
+            "quantiles": {
+              "p01": 0.09019608050584793,
+              "p05": 0.09803921729326248,
+              "p50": 0.13333334028720856,
+              "p95": 0.22745098173618317,
+              "p99": 0.29019609093666077
+            }
+          },
+          "resizedDims": [
+            3200,
+            1800
+          ],
+          "postMs": 576.445000000298
+        }
+      },
+      "ok": true,
+      "totalMs": 44680.18000000343,
+      "wallTimeMs": 44685,
+      "consoleEvents": [
+        {
+          "t": 1798697484831,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 14:11:24.827514 [W:onnxruntime:, session_state.cc:1598 VerifyEachNodeIsAssignedToAnEp] Some nodes were not assigned to the preferred execution providers which may or may not have an negative impact on performance. e.g. ORT explicitly assigns shape related ops to CPU to improve perf.\u001b[m"
+        },
+        {
+          "t": 1798697484831,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 14:11:24.830115 [W:onnxruntime:, session_state.cc:1600 VerifyEachNodeIsAssignedToAnEp] Rerunning with verbose output on a non-minimal build will show node assignments.\u001b[m"
+        }
+      ],
+      "pageErrors": []
+    }
+  ]
+}

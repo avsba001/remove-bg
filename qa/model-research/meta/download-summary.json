@@ -1,0 +1,267 @@
+[
+  {
+    "id": "birefnet-lite-2k",
+    "repo": "anudit/BiRefNet_lite-2K-ONNX",
+    "file": "onnx/model_fp16.onnx",
+    "bytes": 91435003,
+    "expectedBytes": 91435003,
+    "sha256": "30359ab09268c342c71308f836db45485c5f8ac4f4b55c268dce99cf174bc25b",
+    "commit": "fddd2c2081fc0b0b595b88d8d6e89f649994d6cb",
+    "lastModified": "2026-11-19T17:55:44.000Z",
+    "private": false,
+    "cardData": {
+      "license": "mit",
+      "tags": [
+        "background-removal",
+        "dichotomous-image-segmentation",
+        "onnx",
+        "webgpu",
+        "birefnet"
+      ],
+      "pipeline_tag": "image-segmentation",
+      "library_name": "onnx",
+      "base_model": "ZhengPeng7/BiRefNet_lite-2K"
+    },
+    "tags": [
+      "onnx",
+      "background-removal",
+      "dichotomous-image-segmentation",
+      "webgpu",
+      "birefnet",
+      "image-segmentation",
+      "base_model:ZhengPeng7/BiRefNet_lite-2K",
+      "base_model:quantized:ZhengPeng7/BiRefNet_lite-2K",
+      "license:mit",
+      "region:us"
+    ],
+    "tree": [
+      {
+        "path": "onnx",
+        "size": 0,
+        "type": "directory"
+      },
+      {
+        "path": ".gitattributes",
+        "size": 1519,
+        "type": "file"
+      },
+      {
+        "path": "README.md",
+        "size": 2719,
+        "type": "file"
+      },
+      {
+        "path": "onnx/model_fp16.onnx",
+        "size": 91435003,
+        "type": "file",
+        "lfs": {
+          "sha256": "30359ab09268c342c71308f836db45485c5f8ac4f4b55c268dce99cf174bc25b",
+          "size": 91435003
+        }
+      }
+    ]
+  },
+  {
+    "id": "isnet-general-use",
+    "repo": "Ko033/isnet-general-use-onnx",
+    "file": "onnx/model_fp16.onnx",
+    "bytes": 88141111,
+    "expectedBytes": 88141111,
+    "sha256": "0857167263ad816d67c26852b99c2861e46a86c9a889527061a5eb2a6f90d32c",
+    "commit": "5349b617911fd60c619b52f32e2b593517b78df3",
+    "lastModified": "2026-07-19T06:38:41.000Z",
+    "private": false,
+    "cardData": {
+      "license": "apache-2.0",
+      "tags": [
+        "onnx",
+        "background-removal",
+        "dichotomous-image-segmentation"
+      ],
+      "pipeline_tag": "image-segmentation",
+      "library_name": "transformers.js"
+    },
+    "tags": [
+      "transformers.js",
+      "onnx",
+      "custom",
+      "background-removal",
+      "dichotomous-image-segmentation",
+      "image-segmentation",
+      "license:apache-2.0",
+      "region:us"
+    ],
+    "tree": [
+      {
+        "path": "onnx",
+        "size": 0,
+        "type": "directory"
+      },
+      {
+        "path": ".gitattributes",
+        "size": 1519,
+        "type": "file"
+      },
+      {
+        "path": "README.md",
+        "size": 1291,
+        "type": "file"
+      },
+      {
+        "path": "config.json",
+        "size": 60,
+        "type": "file"
+      },
+      {
+        "path": "onnx/model_fp16.onnx",
+        "size": 88141111,
+        "type": "file",
+        "lfs": {
+          "sha256": "0857167263ad816d67c26852b99c2861e46a86c9a889527061a5eb2a6f90d32c",
+          "size": 88141111
+        }
+      },
+      {
+        "path": "onnx/model_quantized.onnx",
+        "size": 45902969,
+        "type": "file",
+        "lfs": {
+          "sha256": "5039225b9a4ac3df55f185d24b7a92d640c86cc4747002d7f23351e394de03a6",
+          "size": 45902969
+        }
+      },
+      {
+        "path": "preprocessor_config.json",
+        "size": 380,
+        "type": "file"
+      }
+    ]
+  },
+  {
+    "id": "modnet",
+    "repo": "Xenova/modnet",
+    "file": "onnx/model_fp16.onnx",
+    "bytes": 12984781,
+    "expectedBytes": 12984781,
+    "sha256": "25f165da9bfd30830a575f1f0490f1acd995975cb349bc02f3d79332e1fe5cf6",
+    "commit": "fa2fa546052fba4c08921230a26cc69a333fca12",
+    "lastModified": "2025-10-26T21:25:48.000Z",
+    "private": false,
+    "cardData": {
+      "license": "apache-2.0",
+      "tags": [
+        "vision",
+        "background-removal",
+        "portrait-matting"
+      ],
+      "pipeline_tag": "image-segmentation",
+      "library_name": "transformers.js"
+    },
+    "tags": [
+      "transformers.js",
+      "onnx",
+      "modnet",
+      "vision",
+      "background-removal",
+      "portrait-matting",
+      "image-segmentation",
+      "license:apache-2.0",
+      "region:us"
+    ],
+    "tree": [
+      {
+        "path": "onnx",
+        "size": 0,
+        "type": "directory"
+      },
+      {
+        "path": ".gitattributes",
+        "size": 1519,
+        "type": "file"
+      },
+      {
+        "path": "README.md",
+        "size": 2793,
+        "type": "file"
+      },
+      {
+        "path": "config.json",
+        "size": 83,
+        "type": "file"
+      },
+      {
+        "path": "onnx/model.onnx",
+        "size": 25888640,
+        "type": "file",
+        "lfs": {
+          "sha256": "07c308cf0fc7e6e8b2065a12ed7fc07e1de8febb7dc7839d7b7f15dd66584df9",
+          "size": 25888640
+        }
+      },
+      {
+        "path": "onnx/model_bnb4.onnx",
+        "size": 23080899,
+        "type": "file",
+        "lfs": {
+          "sha256": "acfa94a3b90259d00aed9355be69def816837476307adf59cb5631006946a461",
+          "size": 23080899
+        }
+      },
+      {
+        "path": "onnx/model_fp16.onnx",
+        "size": 12984781,
+        "type": "file",
+        "lfs": {
+          "sha256": "25f165da9bfd30830a575f1f0490f1acd995975cb349bc02f3d79332e1fe5cf6",
+          "size": 12984781
+        }
+      },
+      {
+        "path": "onnx/model_q4.onnx",
+        "size": 23132083,
+        "type": "file",
+        "lfs": {
+          "sha256": "74b7b569f8697e220b82986ca85c2226bec93c67e748276e2cec4e8e742a312a",
+          "size": 23132083
+        }
+      },
+      {
+        "path": "onnx/model_q4f16.onnx",
+        "size": 11801931,
+        "type": "file",
+        "lfs": {
+          "sha256": "f582407530e8c5f2f4adc969d894cce82a2ae3a6b6b0571fe25ebb4c5a8ffa5c",
+          "size": 11801931
+        }
+      },
+      {
+        "path": "onnx/model_quantized.onnx",
+        "size": 6632188,
+        "type": "file",
+        "lfs": {
+          "sha256": "92e49898c3e05a6d7a944fc67a8cb87c4aad754ffb6ebd949528c7d1105fee3a",
+          "size": 6632188
+        }
+      },
+      {
+        "path": "onnx/model_uint8.onnx",
+        "size": 6627048,
+        "type": "file",
+        "lfs": {
+          "sha256": "7bad6522b3cde60246e69e234b7786337ef9c88abc790ee5c1aaa6e535b0c61d",
+          "size": 6627048
+        }
+      },
+      {
+        "path": "preprocessor_config.json",
+        "size": 365,
+        "type": "file"
+      },
+      {
+        "path": "quantize_config.json",
+        "size": 718,
+        "type": "file"
+      }
+    ]
+  }
+]
