@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { toast } from "sonner";
 import HomepageImage1 from "@/components/images/homepage-image-1";
 import HomepageImage2 from "@/components/images/homepage-image-2";
@@ -8,68 +8,67 @@ import { ImageUploader } from "@/components/ImageUploader";
 import { ProcessingLoader } from "@/components/ProcessingLoader";
 import { ImageCompareResult } from "@/components/ImageCompareResult";
 import { ProcessingError } from "@/components/ProcessingError";
-import { fileToDataUrl, processImageBackground } from "@/lib/backgroundRemoval";
+import { processImageBackground } from "@/lib/backgroundRemoval";
+
+import { runBiRefNet } from "@/lib/birefnet";
+
+const labels = { imgly: "IMG.LY", birefnet: "BiRefNet Lite FP16" };
+type Engine = keyof typeof labels;
 
 export default function Home() {
+  const [engine, setEngine] = useState<Engine>("imgly");
   const [selectedImage, setSelectedImage] = useState<File | null>(null);
-  const [originalImageDataUrl, setOriginalImageDataUrl] = useState<
-    string | null
-  >(null);
-  const [processedImage, setProcessedImage] = useState<string | null>(null);
-  const [isLoading, setIsLoading] = useState<boolean>(false);
+  const [originalUrl, setOriginalUrl] = useState("");
+  const [results, setResults] = useState<Partial<Record<Engine, string>>>({});
+  const [isLoading, setIsLoading] = useState(false);
+  const [compare, setCompare] = useState(false);
+  const active = useRef<AbortController | null>(null);
+  const urls = useRef(new Set<string>());
+  const processedImage = results[engine];
+  const other = engine === "imgly" ? "birefnet" : "imgly";
 
-  // 清理URL对象，防止内存泄漏
-  useEffect(() => {
-    return () => {
-      if (processedImage && processedImage.startsWith("blob:")) {
-        URL.revokeObjectURL(processedImage);
-      }
-    };
-  }, [processedImage]);
+  const clear = () => {
+    active.current?.abort();
+    urls.current.forEach((url) => URL.revokeObjectURL(url));
+    urls.current.clear();
+  };
+  useEffect(() => clear, []);
 
-  const handleFileChange = async (file: File | null) => {
+  const processFile = async (file: File, target: Engine) => {
+    const task = new AbortController();
+    active.current = task;
+    setIsLoading(true);
     try {
-      // 清理之前的状态
-      setIsLoading(false);
-      if (processedImage && processedImage.startsWith("blob:")) {
-        URL.revokeObjectURL(processedImage);
-        setProcessedImage(null);
+      const url =
+        target === "imgly"
+          ? await processImageBackground(file)
+          : await runBiRefNet(file, task.signal);
+      if (task.signal.aborted) return URL.revokeObjectURL(url);
+      urls.current.add(url);
+      setResults((prev) => ({ ...prev, [target]: url }));
+    } catch (error) {
+      if (!task.signal.aborted) {
+        console.error(error);
+        toast.error(labels[target] + " 处理失败，请重试或切换引擎");
       }
-      setOriginalImageDataUrl(null);
-
-      if (!file) {
-        setSelectedImage(null);
-        return;
-      }
-
-      // 将文件转换为 Data URL (不会过期)
-      const dataUrl = await fileToDataUrl(file);
-      setSelectedImage(file);
-      setOriginalImageDataUrl(dataUrl);
-      setIsLoading(true);
-
-      try {
-        // 处理图片
-        const processedUrl = await processImageBackground(
-          file,
-        );
-        setProcessedImage(processedUrl);
-      } catch (e) {
-        console.error("背景移除失败:", e);
-        toast.error("背景移除失败，请检查图片或稍后再试。");
-      } finally {
-        setIsLoading(false);
-      }
-    } catch (err) {
-      console.error("处理图片时出错:", err);
-      toast.error("处理图片时出错，请重试。");
-      setIsLoading(false);
+    } finally {
+      if (!task.signal.aborted) setIsLoading(false);
     }
   };
 
-  const resetSelection = () => {
-    handleFileChange(null);
+  const handleFileChange = (file: File | null) => {
+    clear();
+    setCompare(false);
+    setResults({});
+    setSelectedImage(file);
+    const url = file ? URL.createObjectURL(file) : "";
+    if (url) urls.current.add(url);
+    setOriginalUrl(url);
+    setIsLoading(false);
+    if (file) void processFile(file, engine);
   };
+
+  const resetSelection = () => handleFileChange(null);
 
   return (
     <div className="mx-auto max-w-3xl px-4">
@@ -90,7 +89,62 @@ export default function Home() {
             <HomepageImage2 />
           </div>
 
-          {!originalImageDataUrl && !isLoading ? (
+          <div className="relative mb-4 rounded-xl bg-white p-3 shadow-sm">
+            <div className="flex gap-2" role="group" aria-label="抠图引擎">
+              {(["imgly", "birefnet"] as const).map((id) => (
+                <button
+                  key={id}
+                  type="button"
+                  aria-pressed={engine === id}
+                  disabled={isLoading}
+                  className="flex-1 rounded-lg bg-gray-100 py-2 text-sm font-medium disabled:opacity-70 aria-pressed:bg-blue-600 aria-pressed:text-white"
+                  onClick={() => {
+                    setEngine(id);
+                    if (selectedImage && !results[id])
+                      void processFile(selectedImage, id);
+                  }}
+                >
+                  {labels[id]}
+                </button>
+              ))}
+            </div>
+            <p className="mt-2 text-center text-xs text-gray-600">
+              {engine === "birefnet"
+                ? "首次下载约 98 MB，优先使用 WebGPU"
+                : "切换引擎可用同一张图片对比效果"}
+            </p>
+            {results.imgly && results.birefnet && (
+              <label className="mt-3 block text-center text-sm">
+                <input
+                  type="checkbox"
+                  checked={compare}
+                  onChange={(e) => setCompare(e.target.checked)}
+                />{" "}
+                并排滑动对比两个引擎
+              </label>
+            )}
+            {processedImage && (
+              <p className="mt-2 text-center text-sm">
+                左侧 {compare ? labels[other] : "原图"} · 右侧及下载{" "}
+                {labels[engine]}
+              </p>
+            )}
+            {isLoading && engine === "birefnet" && (
+              <button
+                className="mt-2 w-full text-sm text-blue-600"
+                onClick={() => {
+                  active.current?.abort();
+                  setIsLoading(false);
+                  if (results.imgly) setEngine("imgly");
+                  else resetSelection();
+                }}
+              >
+                取消处理
+              </button>
+            )}
+          </div>
+
+          {!originalUrl && !isLoading ? (
             <ImageUploader onImageSelected={handleFileChange} />
           ) : (
             <>
@@ -98,19 +152,19 @@ export default function Home() {
               {isLoading && <ProcessingLoader />}
 
               {/* 处理结果 */}
-              {!isLoading && processedImage && originalImageDataUrl && (
+              {!isLoading && processedImage && originalUrl && (
                 <ImageCompareResult
-                  originalImage={originalImageDataUrl}
+                  originalImage={(compare && results[other]) || originalUrl}
                   processedImage={processedImage}
-                  fileName={selectedImage?.name}
+                  fileName={engine + "-" + selectedImage?.name}
                   onReset={resetSelection}
                 />
               )}
 
               {/* 处理失败 */}
-              {!isLoading && !processedImage && originalImageDataUrl && (
+              {!isLoading && !processedImage && originalUrl && (
                 <ProcessingError
-                  imageUrl={originalImageDataUrl}
+                  imageUrl={originalUrl}
                   onReset={resetSelection}
                 />
               )}

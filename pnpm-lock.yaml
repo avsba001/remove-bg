@@ -47,6 +47,9 @@ importers:
       next-plausible:
         specifier: ^3.12.4
         version: 3.12.4(next@15.3.8(@opentelemetry/api@1.9.0)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      onnxruntime-web:
+        specifier: 1.21.0-dev.20250206-d981b153d3
+        version: 1.21.0-dev.20250206-d981b153d3
       react:
         specifier: 19.1.0
         version: 19.1.0
