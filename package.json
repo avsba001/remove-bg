@@ -2,6 +2,7 @@
   "name": "remove-bg",
   "version": "0.1.0",
   "private": true,
+  "packageManager": "pnpm@9.15.9",
   "scripts": {
     "dev": "node scripts/prepare-models.mjs && node scripts/prepare-runtime.mjs && next dev",
     "build": "node scripts/prepare-models.mjs && node scripts/prepare-runtime.mjs && next build",
