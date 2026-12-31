@@ -2,7 +2,7 @@
 
 - 日期：2026-12-31
 - 分支：`feat/p2-small-models`（自 P1 提交 `c07b59f` 起）
-- 状态：**已推送至 GitHub PR #1（提交 `e350766`）；首轮 Cloudflare 构建因 Next 额外打包的 27.4 MiB ORT wasm 超过 Pages 25 MiB 限制而失败，已定位并修复（见 §3.9），修复提交推送后等待部署验证。** 本地实现、生产构建和浏览器自动化验证通过；旧公网预览仍是修复前版本。
+- 状态：**已推送至 GitHub PR #1（功能代码提交 `b478b9e`）；Cloudflare Pages 部署成功，分支预览 https://feat-birefnet-lite-compare.remove-bg-5my.pages.dev 已更新。** 线上已验证默认 IMG.LY 与本地 BiRefNet Lite 512；其余模型生产（本机）验证见 §0/§3。2K 额外线上重测受本机到 Cloudflare 的 QUIC 网络错误影响未完成（见 §5）。生产域名仍为旧 P0 构建，需合并后更新。
 - 范围：新增 BiRefNet Lite 2K、IS-Net、MODNet 三个 <100MB 本地模型；保留 IMG.LY 默认入口、同图双引擎对比、P1 的全部可观测性/缓存/复用/取消/重试行为。
 - 未做：RMBG-2.0、BiRefNet 完整版/Portrait 等大模型；默认引擎改动；P2 的 30 张系统画质评测；移动端低内存适配。
 
@@ -132,6 +132,13 @@
 - 修复：Worker 改为 `import(/* webpackIgnore: true */ "/ort/onnxruntime/1.31.1/ort.webgpu.bundle.min.mjs")` 动态加载 ORT；`scripts/prepare-runtime.mjs` 增加复制该 122 KB bundle；wasm 仍从缓存校验后的 16 MiB + 11.4 MiB 分片加载。
 - 验证：重建后 `.next/static/media` 中不再有 `ort-wasm-simd-threaded.asyncify*.wasm`（仅剩 IMG.LY 使用的约 22 MiB jsep wasm，低于限制）；生产构建四模型（WebGPU）全部通过：Lite 512 12.7s、Lite 2K 21.6s、IS-Net 3.7s、MODNet 2.6s。完整 Cloudflare 构建日志摘录见 `qa/p2-evidence/cloudflare-build-failure.md`。
 
+### 3.10 线上验证中的额外修复（Worker COEP / 运行时对齐）
+
+- 部署 `dacc93b` 后 512 资源已同源可用，但线上 Worker chunk 缺少 COEP，浏览器报 `net::ERR_BLOCKED_BY_RESPONSE`；部署的 `_headers` 已含规则且 Cloudflare 显示 “Parsed 2 valid header rules”。
+- 修复提交 `1f02e90`：`public/_headers` 增加更具体的 `/_next/static/chunks/*` COEP/CORP 规则，`next.config.ts` 增加 `/_next/static/:path*` headers。重新部署后静态 chunk 实测带 `Cross-Origin-Embedder-Policy: require-corp`、`Cross-Origin-Resource-Policy: same-origin`。
+- 运行时对齐：Cloudflare 默认 pnpm 8.7.1 忽略 v9 lockfile；固定 `packageManager: pnpm@9.15.9` 又在 Node 20.12.1 下触发 Corepack `URL.parse is not a function`。提交 `b478b9e` 将 `.node-version` 升至 22.24.0（与 engines 一致），随后部署成功。
+- 线上验证（部署 `9585fbc3…`，提交 `b478b9e`）：默认 IMG.LY 54.6 s（输出 768×512，alpha 均值 27.734）；本地 512 97.9 s（alpha 均值 37.287），无页面/Worker/资源加载错误，模型与运行库均走同源。2K 线上另测遇 `net::ERR_QUIC_PROTOCOL_ERROR`，回退 HF 也被中止，未完成，详见 `qa/p2-evidence/cloudflare-deploy-verification.md`。
+
 ## 4. 证据路径
 
 - `qa/p2-evidence/`：生产四模型日志、切换/失败/WASM/Worker 日志、内存 CSV、2K 修复前后与最终输出 PNG、失败截图、生产截图。
@@ -141,7 +148,7 @@
 
 ## 5. 未验证与限制
 
-1. **未部署**：`https://ade8b7d0.remove-bg-5my.pages.dev` 仍是修复前的 P0 构建（COEP 阻断 BiRefNet、无 P2 模型）。上线必须部署本分支，并先用 `qa/p0` 脚本复测 `_headers` 传播、自托管分片与真实 CDN 首载耗时。
+1. **部署/线上覆盖**：PR #1 分支预览已更新并通过默认 IMG.LY + 本地 512 线上验证；完整四模型生产（本机）验证见 §0/§3.10。生产域名 `https://rmbg.hellokaton.me` 与旧地址 `https://ade8b7d0.remove-bg-5my.pages.dev` 仍是旧 P0 构建，需要合并/重新部署生产才会更新。2K 额外线上重测因本机到 Cloudflare 的 `ERR_QUIC_PROTOCOL_ERROR` 未完成，需要在稳定网络下复测。
 2. **画质评估不足**：P2 的 30 张六类样本画质/边界评测没有完成；目前为冒烟 + 少量真实图片目检 + alpha 统计。2K、IS-Net、MODNet 各自的适用场景需要系统对比后再决定入口文案或推荐策略。
 3. **2K 上限 1536**：2048/2560 的 WebGPU 结果不可用；原图很大时仍会在 1536 长边推理后放大。
 4. **内存与移动端**：GB 级内存，未做低内存设备检测/禁用、未做移动端验证；MODNet 是唯一轻量模型，但当前应用仍加载 ORT 运行库与 4 线程 WASM，非移动端低内存方案。

@@ -2,7 +2,7 @@
 
 浏览器端 AI 抠图应用。图片在本地处理，不上传服务器。默认引擎保持 **IMG.LY**；可切换到 **本地 AI**，用同一张图与 IMG.LY 对比，并在 4 个本地模型之间切换。
 
-预览：https://rmbg.hellokaton.me （P0 预览构建早于本轮修复，需重新部署后复测）
+预览（PR #1 分支，2026-12-31 已验证默认 IMG.LY + 本地 BiRefNet Lite 512）：https://feat-birefnet-lite-compare.remove-bg-5my.pages.dev ｜ 生产域名 https://rmbg.hellokaton.me 仍需合并后重新部署。
 
 ## 功能
 
@@ -56,8 +56,9 @@ pnpm start
 
 ## 部署注意事项（Cloudflare Pages）
 
-- 单文件上限 25 MiB：模型按 24 MiB 分片；wasm 按 16 MiB 分片。
-- `public/_headers` 必须随静态产物部署：为 `/_next/static/*` 增加 `Cross-Origin-Embedder-Policy: require-corp` 与 `Cross-Origin-Resource-Policy: same-origin`。否则跨源隔离页面会拦截 Worker 分片（P0 在旧预览上已复现 `coep-frame-resource-needs-coep-header`）。
+- 单文件上限 25 MiB：模型按 24 MiB 分片；wasm 按 16 MiB 分片。当前 Cloudflare Pages 构建命令为 `npx @cloudflare/next-on-pages@1`；`.node-version` 固定 Node 22.24.0，`package.json` 固定 `packageManager: pnpm@9.15.9` 以读取 lockfile v9。不要把 Node 降回 20，也不要移除 packageManager。
+- **不要静态 import `onnxruntime-web-birefnet`**：webpack 会把 27.4 MiB 的 asyncify wasm 发到 `_next/static/media`，超过 Pages 单文件限制。当前 Worker 以 `webpackIgnore` 动态加载 `/ort/onnxruntime/1.31.1/ort.webgpu.bundle.min.mjs`（`prepare-runtime.mjs` 复制），wasm 仍用校验后的同源分片。
+- COEP/CORP：`public/_headers` 同时覆盖 `/_next/static/*` 与更具体的 `/_next/static/chunks/*`；`next.config.ts` 也为 `/_next/static/:path*` 输出相同头。仅依赖通用 `_headers` 时，线上 Worker chunk 仍缺 COEP（实测被 Chrome 拦截）。
 - 部署平台若使用自定义构建命令，需保证先运行上述两个 prepare 脚本（或直接使用 `pnpm build`）。
 - 静态资源总量：模型约 291 MB + 运行库约 28.8 MB。用户只下载当前所选模型；首次选择某模型时下载它和运行库，后续命中 Cache Storage。
 
