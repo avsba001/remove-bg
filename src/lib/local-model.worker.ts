@@ -1,6 +1,5 @@
 // The local runtime needs a newer ORT than IMG.LY's pinned peer dependency;
 // 1.31.1 fixes WebGPU WGSL validation failures that silently produced empty masks.
-import * as ort from "onnxruntime-web-birefnet/webgpu";
 import type * as OrtTypes from "onnxruntime-web-birefnet/webgpu";
 import {
   getModelAsset,
@@ -38,6 +37,26 @@ import type {
 
 const HEADER_TIMEOUT_MS = 8_000;
 const STALL_TIMEOUT_MS = 20_000;
+
+// Load ORT's self-hosted WebGPU bundle at runtime instead of letting webpack
+// emit the 27.4 MiB asyncify wasm into Next's static/media output, which
+// exceeds Cloudflare Pages's 25 MiB per-file limit.
+type OrtModule = typeof OrtTypes;
+let ort!: OrtModule;
+let ortPromise: Promise<OrtModule> | null = null;
+
+async function ensureOrt(): Promise<OrtModule> {
+  if (ort) return ort;
+  ortPromise ??= import(
+    /* webpackIgnore: true */
+    new URL(
+      `/ort/onnxruntime/${LOCAL_RUNTIME_VERSION}/ort.webgpu.bundle.min.mjs`,
+      self.location.origin,
+    ).href
+  ) as Promise<OrtModule>;
+  ort = await ortPromise;
+  return ort;
+}
 
 interface AssetSource {
   label: string;
@@ -413,8 +432,9 @@ async function loadAssets(
   };
 }
 
-function configureRuntime() {
+async function configureRuntime() {
   if (runtimeConfigured || !assets) return;
+  ort = await ensureOrt();
   const [mjs, wasm] = assets.runtime;
   const mjsUrl = URL.createObjectURL(
     new Blob([mjs], { type: "text/javascript" }),
@@ -595,7 +615,7 @@ async function remove(
       } finally {
         diagnostics.timings.downloadMs = performance.now() - assetStarted;
       }
-      configureRuntime();
+      await configureRuntime();
     } else {
       diagnostics.cache = {
         ...assets.cache,

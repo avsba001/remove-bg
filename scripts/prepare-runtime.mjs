@@ -33,6 +33,7 @@ const SOURCE_DIR = path.join(
   "dist",
 );
 const OUT_DIR = path.join(ROOT, "public", RUNTIME.publicPrefix);
+const BUNDLE_NAME = "ort.webgpu.bundle.min.mjs";
 const STRICT =
   process.argv.includes("--strict") ||
   process.env.LOCAL_RUNTIME_STRICT === "1" ||
@@ -129,6 +130,20 @@ function main() {
     } catch (error) {
       errors.push(`${file.name}: ${error.message}`);
     }
+  }
+  const bundleSource = path.join(SOURCE_DIR, BUNDLE_NAME);
+  const bundleTarget = path.join(OUT_DIR, BUNDLE_NAME);
+  if (existsSync(bundleSource)) {
+    const bundle = readFileSync(bundleSource);
+    if (
+      !existsSync(bundleTarget) ||
+      !readFileSync(bundleTarget).equals(bundle)
+    ) {
+      mkdirSync(OUT_DIR, { recursive: true });
+      writeFileSync(bundleTarget, bundle);
+    }
+  } else if (!existsSync(bundleTarget)) {
+    errors.push(`${BUNDLE_NAME}: missing ${bundleSource}`);
   }
   if (errors.length) {
     throw new Error(errors.join("\n  "));

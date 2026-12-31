@@ -2,7 +2,7 @@
 
 - 日期：2026-12-31
 - 分支：`feat/p2-small-models`（自 P1 提交 `c07b59f` 起）
-- 状态：**本地实现、生产构建和浏览器自动化验证完成；未推送、未部署。** 旧公网预览仍含 P0 阻断，P2 上线前必须先部署本分支并重跑 P0 的预览验证。
+- 状态：**已推送至 GitHub PR #1（提交 `e350766`）；首轮 Cloudflare 构建因 Next 额外打包的 27.4 MiB ORT wasm 超过 Pages 25 MiB 限制而失败，已定位并修复（见 §3.9），修复提交推送后等待部署验证。** 本地实现、生产构建和浏览器自动化验证通过；旧公网预览仍是修复前版本。
 - 范围：新增 BiRefNet Lite 2K、IS-Net、MODNet 三个 <100MB 本地模型；保留 IMG.LY 默认入口、同图双引擎对比、P1 的全部可观测性/缓存/复用/取消/重试行为。
 - 未做：RMBG-2.0、BiRefNet 完整版/Portrait 等大模型；默认引擎改动；P2 的 30 张系统画质评测；移动端低内存适配。
 
@@ -122,6 +122,15 @@
 - 各模型输入/输出张量名、归一化、后处理语义、许可与 revision 已从来源复核；详见报告。
 - 2K 2048/2560 WebGPU 输出异常、1024/1536 正常；WASM 1024×768 正常。
 - IS-Net 输出为概率（非 logits），需 min-max；MODNet 输出为概率，且输入需为 32 的倍数（760×512 失败，768×512 成功）。
+
+### 3.9 Cloudflare Pages 首轮构建失败（已定位并修复）
+
+- PR 推送 `e350766` 后，Cloudflare Pages（构建命令 `npx @cloudflare/next-on-pages@1` → `vercel build` → `pnpm run build`）在最后校验静态资产时失败：
+  - `ERROR: Pages only supports files up to 25 MiB in size`
+  - `_next/static/media/ort-wasm-simd-threaded.asyncify.358b03c0.wasm is 27.4 MiB in size`
+- 根因：Worker 静态 `import * as ort from "onnxruntime-web-birefnet/webgpu"` 使 webpack 把 ORT 自带的 27.4 MiB asyncify wasm 作为 Next 静态资源输出，即使运行时实际使用的是 `public/ort` 下已拆分并校验的同源运行库。
+- 修复：Worker 改为 `import(/* webpackIgnore: true */ "/ort/onnxruntime/1.31.1/ort.webgpu.bundle.min.mjs")` 动态加载 ORT；`scripts/prepare-runtime.mjs` 增加复制该 122 KB bundle；wasm 仍从缓存校验后的 16 MiB + 11.4 MiB 分片加载。
+- 验证：重建后 `.next/static/media` 中不再有 `ort-wasm-simd-threaded.asyncify*.wasm`（仅剩 IMG.LY 使用的约 22 MiB jsep wasm，低于限制）；生产构建四模型（WebGPU）全部通过：Lite 512 12.7s、Lite 2K 21.6s、IS-Net 3.7s、MODNet 2.6s。完整 Cloudflare 构建日志摘录见 `qa/p2-evidence/cloudflare-build-failure.md`。
 
 ## 4. 证据路径
 
