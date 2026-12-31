@@ -1,0 +1,497 @@
+[
+  {
+    "ts": "2026-12-31T04:21:46.922Z",
+    "ms": 11492,
+    "type": "warning",
+    "text": "No available adapters.",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/",
+      "lineNumber": 0,
+      "columnNumber": 0
+    }
+  },
+  {
+    "ts": "2026-12-31T04:21:47.026Z",
+    "ms": 11597,
+    "type": "log",
+    "text": "Config: {publicPath: https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/, debug: true, rescale: true, device: cpu, proxyToWorker: false}",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/a4d253b2-e273ef518ec3f7e7.js",
+      "lineNumber": 0,
+      "columnNumber": 78746
+    }
+  },
+  {
+    "ts": "2026-12-31T04:21:47.027Z",
+    "ms": 11597,
+    "type": "debug",
+    "text": "Loading model... isnet_fp16",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/a4d253b2-e273ef518ec3f7e7.js",
+      "lineNumber": 0,
+      "columnNumber": 79151
+    }
+  },
+  {
+    "ts": "2026-12-31T04:21:48.283Z",
+    "ms": 12853,
+    "type": "log",
+    "text": "处理进度: fetch:/models/isnet_fp16 0%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:21:51.188Z",
+    "ms": 15758,
+    "type": "log",
+    "text": "处理进度: fetch:/models/isnet_fp16 5%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:21:51.885Z",
+    "ms": 16455,
+    "type": "log",
+    "text": "处理进度: fetch:/models/isnet_fp16 10%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:21:54.004Z",
+    "ms": 18574,
+    "type": "log",
+    "text": "处理进度: fetch:/models/isnet_fp16 14%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:21:54.659Z",
+    "ms": 19229,
+    "type": "log",
+    "text": "处理进度: fetch:/models/isnet_fp16 19%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:21:56.010Z",
+    "ms": 20580,
+    "type": "log",
+    "text": "处理进度: fetch:/models/isnet_fp16 24%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:21:57.100Z",
+    "ms": 21671,
+    "type": "log",
+    "text": "处理进度: fetch:/models/isnet_fp16 29%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:21:57.717Z",
+    "ms": 22287,
+    "type": "log",
+    "text": "处理进度: fetch:/models/isnet_fp16 33%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:21:58.399Z",
+    "ms": 22969,
+    "type": "log",
+    "text": "处理进度: fetch:/models/isnet_fp16 38%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:21:58.612Z",
+    "ms": 23182,
+    "type": "log",
+    "text": "处理进度: fetch:/models/isnet_fp16 43%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:21:59.246Z",
+    "ms": 23816,
+    "type": "log",
+    "text": "处理进度: fetch:/models/isnet_fp16 48%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:21:59.447Z",
+    "ms": 24017,
+    "type": "log",
+    "text": "处理进度: fetch:/models/isnet_fp16 52%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:22:00.669Z",
+    "ms": 25239,
+    "type": "log",
+    "text": "处理进度: fetch:/models/isnet_fp16 57%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:22:01.441Z",
+    "ms": 26011,
+    "type": "log",
+    "text": "处理进度: fetch:/models/isnet_fp16 62%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:22:02.556Z",
+    "ms": 27126,
+    "type": "log",
+    "text": "处理进度: fetch:/models/isnet_fp16 67%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:22:03.470Z",
+    "ms": 28040,
+    "type": "log",
+    "text": "处理进度: fetch:/models/isnet_fp16 71%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:22:04.203Z",
+    "ms": 28773,
+    "type": "log",
+    "text": "处理进度: fetch:/models/isnet_fp16 76%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:22:04.991Z",
+    "ms": 29561,
+    "type": "log",
+    "text": "处理进度: fetch:/models/isnet_fp16 81%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:22:05.761Z",
+    "ms": 30331,
+    "type": "log",
+    "text": "处理进度: fetch:/models/isnet_fp16 86%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:22:06.387Z",
+    "ms": 30957,
+    "type": "log",
+    "text": "处理进度: fetch:/models/isnet_fp16 90%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:22:07.086Z",
+    "ms": 31656,
+    "type": "log",
+    "text": "处理进度: fetch:/models/isnet_fp16 95%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:22:07.667Z",
+    "ms": 32237,
+    "type": "log",
+    "text": "处理进度: fetch:/models/isnet_fp16 100%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:22:07.945Z",
+    "ms": 32515,
+    "type": "debug",
+    "text": "\tUsing WebGPU: false",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/a4d253b2-e273ef518ec3f7e7.js",
+      "lineNumber": 0,
+      "columnNumber": 15749
+    }
+  },
+  {
+    "ts": "2026-12-31T04:22:07.945Z",
+    "ms": 32515,
+    "type": "debug",
+    "text": "\tProxy to Worker: false",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/a4d253b2-e273ef518ec3f7e7.js",
+      "lineNumber": 0,
+      "columnNumber": 15783
+    }
+  },
+  {
+    "ts": "2026-12-31T04:22:09.016Z",
+    "ms": 33586,
+    "type": "log",
+    "text": "处理进度: fetch:/onnxruntime-web/ort-wasm-simd-threaded.wasm 35%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:22:11.114Z",
+    "ms": 35684,
+    "type": "log",
+    "text": "处理进度: fetch:/onnxruntime-web/ort-wasm-simd-threaded.wasm 71%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:22:11.335Z",
+    "ms": 35905,
+    "type": "log",
+    "text": "处理进度: fetch:/onnxruntime-web/ort-wasm-simd-threaded.wasm 100%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:22:11.881Z",
+    "ms": 36451,
+    "type": "log",
+    "text": "处理进度: fetch:/onnxruntime-web/ort-wasm-simd-threaded.mjs 100%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:22:11.882Z",
+    "ms": 36452,
+    "type": "debug",
+    "text": "ort.env.wasm: {numThreads: 16, proxy: false, wasmPaths: Object}",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/a4d253b2-e273ef518ec3f7e7.js",
+      "lineNumber": 0,
+      "columnNumber": 16107
+    }
+  },
+  {
+    "ts": "2026-12-31T04:22:12.673Z",
+    "ms": 37243,
+    "type": "log",
+    "text": "处理进度: compute:decode 0%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:22:13.062Z",
+    "ms": 37632,
+    "type": "log",
+    "text": "处理进度: compute:inference 25%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:22:24.640Z",
+    "ms": 49210,
+    "type": "log",
+    "text": "处理进度: compute:mask 50%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:22:24.657Z",
+    "ms": 49227,
+    "type": "log",
+    "text": "处理进度: compute:encode 75%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:22:25.109Z",
+    "ms": 49679,
+    "type": "log",
+    "text": "处理进度: compute:encode 100%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:22:28.425Z",
+    "ms": 52995,
+    "type": "error",
+    "text": "Error\n    at l.onerror (https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js:1:76487)",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/647-540f80a5ce6abb3c.js",
+      "lineNumber": 0,
+      "columnNumber": 4160
+    }
+  },
+  {
+    "ts": "2026-12-31T04:22:33.876Z",
+    "ms": 58446,
+    "type": "error",
+    "text": "Error\n    at l.onerror (https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js:1:76487)",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/647-540f80a5ce6abb3c.js",
+      "lineNumber": 0,
+      "columnNumber": 4160
+    }
+  },
+  {
+    "ts": "2026-12-31T04:23:07.331Z",
+    "ms": 91901,
+    "type": "log",
+    "text": "处理进度: compute:decode 0%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:23:07.690Z",
+    "ms": 92260,
+    "type": "log",
+    "text": "处理进度: compute:inference 25%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:23:20.835Z",
+    "ms": 105405,
+    "type": "log",
+    "text": "处理进度: compute:mask 50%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:23:20.854Z",
+    "ms": 105424,
+    "type": "log",
+    "text": "处理进度: compute:encode 75%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:23:21.232Z",
+    "ms": 105802,
+    "type": "log",
+    "text": "处理进度: compute:encode 100%",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "lineNumber": 0,
+      "columnNumber": 75612
+    }
+  },
+  {
+    "ts": "2026-12-31T04:24:01.119Z",
+    "ms": 145689,
+    "type": "error",
+    "text": "Error\n    at l.onerror (https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js:1:76487)",
+    "location": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/647-540f80a5ce6abb3c.js",
+      "lineNumber": 0,
+      "columnNumber": 4160
+    }
+  }
+]

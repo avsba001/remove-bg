@@ -1,0 +1,161 @@
+{
+  "at": "2026-12-31",
+  "downloads": [
+    {
+      "path": "remove-bg/qa/p0/downloads/imgly-bg-removed-imgly-og.png.png",
+      "bytes": 3252744,
+      "sha256": "241e1551c833e3c54fa5a0200ab260b82e5fbdfcc5fac253c81a5cd3349ee5da",
+      "format": "PNG",
+      "size": [
+        3984,
+        2442
+      ],
+      "mode": "RGBA",
+      "alpha": {
+        "min": 0,
+        "max": 254,
+        "zero": 3237152,
+        "full255": 0,
+        "semi": 6491776,
+        "gt128": 866282,
+        "total": 9728928,
+        "zeroPct": 33.27,
+        "semiPct": 66.73,
+        "gt128Pct": 8.9,
+        "bbox": [
+          0,
+          0,
+          3984,
+          2442
+        ]
+      }
+    },
+    {
+      "path": "remove-bg/qa/p0/downloads/imgly-switchback-bg-removed-imgly-og.png.png",
+      "bytes": 3252744,
+      "sha256": "241e1551c833e3c54fa5a0200ab260b82e5fbdfcc5fac253c81a5cd3349ee5da",
+      "format": "PNG",
+      "size": [
+        3984,
+        2442
+      ],
+      "mode": "RGBA",
+      "alpha": {
+        "min": 0,
+        "max": 254,
+        "zero": 3237152,
+        "full255": 0,
+        "semi": 6491776,
+        "gt128": 866282,
+        "total": 9728928,
+        "zeroPct": 33.27,
+        "semiPct": 66.73,
+        "gt128Pct": 8.9,
+        "bbox": [
+          0,
+          0,
+          3984,
+          2442
+        ]
+      }
+    },
+    {
+      "path": "remove-bg/qa/p0/downloads/recovery-baseline-bg-removed-imgly-og.png.png",
+      "bytes": 3252744,
+      "sha256": "241e1551c833e3c54fa5a0200ab260b82e5fbdfcc5fac253c81a5cd3349ee5da",
+      "format": "PNG",
+      "size": [
+        3984,
+        2442
+      ],
+      "mode": "RGBA",
+      "alpha": {
+        "min": 0,
+        "max": 254,
+        "zero": 3237152,
+        "full255": 0,
+        "semi": 6491776,
+        "gt128": 866282,
+        "total": 9728928,
+        "zeroPct": 33.27,
+        "semiPct": 66.73,
+        "gt128Pct": 8.9,
+        "bbox": [
+          0,
+          0,
+          3984,
+          2442
+        ]
+      }
+    },
+    {
+      "path": "remove-bg/qa/p0/downloads/recovery-imgly-again-bg-removed-imgly-og.png.png",
+      "bytes": 3252744,
+      "sha256": "241e1551c833e3c54fa5a0200ab260b82e5fbdfcc5fac253c81a5cd3349ee5da",
+      "format": "PNG",
+      "size": [
+        3984,
+        2442
+      ],
+      "mode": "RGBA",
+      "alpha": {
+        "min": 0,
+        "max": 254,
+        "zero": 3237152,
+        "full255": 0,
+        "semi": 6491776,
+        "gt128": 866282,
+        "total": 9728928,
+        "zeroPct": 33.27,
+        "semiPct": 66.73,
+        "gt128Pct": 8.9,
+        "bbox": [
+          0,
+          0,
+          3984,
+          2442
+        ]
+      }
+    },
+    {
+      "path": "remove-bg/qa/p0/downloads/recovery-switchback-bg-removed-imgly-og.png.png",
+      "bytes": 3252744,
+      "sha256": "241e1551c833e3c54fa5a0200ab260b82e5fbdfcc5fac253c81a5cd3349ee5da",
+      "format": "PNG",
+      "size": [
+        3984,
+        2442
+      ],
+      "mode": "RGBA",
+      "alpha": {
+        "min": 0,
+        "max": 254,
+        "zero": 3237152,
+        "full255": 0,
+        "semi": 6491776,
+        "gt128": 866282,
+        "total": 9728928,
+        "zeroPct": 33.27,
+        "semiPct": 66.73,
+        "gt128Pct": 8.9,
+        "bbox": [
+          0,
+          0,
+          3984,
+          2442
+        ]
+      }
+    }
+  ],
+  "source": {
+    "path": "remove-bg/public/og.png",
+    "size": [
+      3984,
+      2442
+    ],
+    "mode": "P"
+  },
+  "unique_sha256": [
+    "241e1551c833e3c54fa5a0200ab260b82e5fbdfcc5fac253c81a5cd3349ee5da"
+  ]
+}

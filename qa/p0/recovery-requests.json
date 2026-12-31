@@ -1,0 +1,478 @@
+[
+  {
+    "ts": "2026-12-31T04:37:21.619Z",
+    "ms": 179,
+    "url": "https://ade8b7d0.remove-bg-5my.pages.dev/",
+    "resourceType": "document"
+  },
+  {
+    "ts": "2026-12-31T04:37:22.078Z",
+    "ms": 638,
+    "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/media/22a5144ee8d83bca-s.p.woff2",
+    "resourceType": "font"
+  },
+  {
+    "ts": "2026-12-31T04:37:22.078Z",
+    "ms": 638,
+    "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/media/780e62dd06e3be92-s.p.ttf",
+    "resourceType": "font"
+  },
+  {
+    "ts": "2026-12-31T04:37:22.078Z",
+    "ms": 638,
+    "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/media/7d4881bb7e1bf84d-s.p.woff2",
+    "resourceType": "font"
+  },
+  {
+    "ts": "2026-12-31T04:37:22.078Z",
+    "ms": 638,
+    "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/css/13f5159a2f95aa34.css",
+    "resourceType": "stylesheet"
+  },
+  {
+    "ts": "2026-12-31T04:37:22.079Z",
+    "ms": 639,
+    "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/webpack-f82bad7562196fdb.js",
+    "resourceType": "script"
+  },
+  {
+    "ts": "2026-12-31T04:37:22.079Z",
+    "ms": 639,
+    "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/4260f46d-83db15b8f45f3339.js",
+    "resourceType": "script"
+  },
+  {
+    "ts": "2026-12-31T04:37:22.079Z",
+    "ms": 639,
+    "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/647-540f80a5ce6abb3c.js",
+    "resourceType": "script"
+  },
+  {
+    "ts": "2026-12-31T04:37:22.080Z",
+    "ms": 640,
+    "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/main-app-4171c93e8a551660.js",
+    "resourceType": "script"
+  },
+  {
+    "ts": "2026-12-31T04:37:22.080Z",
+    "ms": 640,
+    "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/506-a84d75e934b6d222.js",
+    "resourceType": "script"
+  },
+  {
+    "ts": "2026-12-31T04:37:22.080Z",
+    "ms": 640,
+    "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/811-0c9028f9c4155fae.js",
+    "resourceType": "script"
+  },
+  {
+    "ts": "2026-12-31T04:37:22.080Z",
+    "ms": 641,
+    "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/layout-1cef639e8e238202.js",
+    "resourceType": "script"
+  },
+  {
+    "ts": "2026-12-31T04:37:22.081Z",
+    "ms": 641,
+    "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/a4d253b2-e273ef518ec3f7e7.js",
+    "resourceType": "script"
+  },
+  {
+    "ts": "2026-12-31T04:37:22.081Z",
+    "ms": 641,
+    "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/234-ba798e159233ccc6.js",
+    "resourceType": "script"
+  },
+  {
+    "ts": "2026-12-31T04:37:22.081Z",
+    "ms": 641,
+    "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+    "resourceType": "script"
+  },
+  {
+    "ts": "2026-12-31T04:37:22.605Z",
+    "ms": 1165,
+    "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/image?url=%2Ficon.png&w=32&q=75",
+    "resourceType": "image"
+  },
+  {
+    "ts": "2026-12-31T04:37:23.822Z",
+    "ms": 2382,
+    "url": "https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/resources.json",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:37:25.453Z",
+    "ms": 4013,
+    "url": "https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/a2a1f2d68cd58b5a6262755e434dee496fc0f27c0ba8fcbb5d57c56ffa1bb15f",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:37:25.453Z",
+    "ms": 4013,
+    "url": "https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/26a663c5a768f39155009f52e0f66815f36983ae275eec676365f7d09ef97edd",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:37:25.453Z",
+    "ms": 4013,
+    "url": "https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/a984abd436e7a8119dc170730260a37436ce0d0542984b71c5a1a386777ab7fd",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:37:25.453Z",
+    "ms": 4013,
+    "url": "https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/90741e8ae8b47de7666ae4163ba26087500d534973a853bbd02cea715f24b5ee",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:37:25.453Z",
+    "ms": 4013,
+    "url": "https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/cad6b95099faeba3ea1299d717990453208cc075b53332db9123a4e2bdaf160c",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:37:25.454Z",
+    "ms": 4014,
+    "url": "https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/c9f954707cb992edf62319d9aed365b4fc9ec3f08693a020db30040c0f953198",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:37:25.454Z",
+    "ms": 4014,
+    "url": "https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/f6e7e01556358ed875f260bdfb22fb6f7213ac6fd4098ed72c0e7af081f0c23c",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:37:25.454Z",
+    "ms": 4014,
+    "url": "https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/7b64520a3747dd5dcf6ac48f612504bb3b1e273a08b42b5a7efd614b9e4a397c",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:37:25.454Z",
+    "ms": 4014,
+    "url": "https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/bbf8e366b8f11bb64e60c8532fc2ffed21535fa1cf981464ac45485972107855",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:37:25.454Z",
+    "ms": 4014,
+    "url": "https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/12086412521285f855c2921ae13d3370ab243c9a250ebe340430075780f4624b",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:37:25.454Z",
+    "ms": 4014,
+    "url": "https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/ea46f83f60203065638f183fc8a5446dfc28a163d7ba1922fc3bc6cf40347fa2",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:37:25.455Z",
+    "ms": 4015,
+    "url": "https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/417316220b16ddd1c2a4730a315206ec0405aac7b64a878bdbe514e687b07b6f",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:37:25.455Z",
+    "ms": 4015,
+    "url": "https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/c1eba9d5d2ee58ba832bf98b50624ea8813f2279505643401c23674c6b326d0b",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:37:25.455Z",
+    "ms": 4015,
+    "url": "https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/378cd0ab154b324c0b1fe3136a605a8618865d4ce38824a30c938cc1e6312ce4",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:37:25.455Z",
+    "ms": 4015,
+    "url": "https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/f69890cf74d0a687904dd088c0aaadce598c8bc217366ebee6993eadd4d56208",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:37:25.455Z",
+    "ms": 4015,
+    "url": "https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/ef7fb517ae63534f48efa657702b3821fb5d59e4fd372016793edc0389341cc0",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:37:25.455Z",
+    "ms": 4015,
+    "url": "https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/dd4fad06953738263bc4d5f94974376467fc74081cba665cef18af8223894ed4",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:37:25.455Z",
+    "ms": 4015,
+    "url": "https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/fa3e4102c796fb6d1dab5417c5c0b4b5d219e6b9624d045d7361a033e7db183f",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:37:25.455Z",
+    "ms": 4015,
+    "url": "https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/9f0512f9be98be0f44ad2f9ec9fe706ae626f2037aca910df6d1396a06a30d41",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:37:25.455Z",
+    "ms": 4015,
+    "url": "https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/391ce9664d3a506e4333adb82581fc2dc6fbef0354f497ab417c050cb6eba6c4",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:37:25.455Z",
+    "ms": 4015,
+    "url": "https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/7b95dd2733643f999b985105afb755122ca36de12decadc7855ebfbdab6920e6",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:37:25.455Z",
+    "ms": 4015,
+    "url": "https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/af8fb2b72ffb03ed999778c4de73fd4ade196890be6e0253230b198dd11e9db0",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:37:45.428Z",
+    "ms": 23988,
+    "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/822009d6.62e38208aa0cae3e.js",
+    "resourceType": "script"
+  },
+  {
+    "ts": "2026-12-31T04:37:45.429Z",
+    "ms": 23989,
+    "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/247.2775a2f622f3e6a6.js",
+    "resourceType": "script"
+  },
+  {
+    "ts": "2026-12-31T04:37:45.861Z",
+    "ms": 24421,
+    "url": "https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/resources.json",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:37:46.073Z",
+    "ms": 24633,
+    "url": "https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/3dae4038fc722ce4ce041fbc9c63fd5c2d9864bc732a01994518f96e9ec2f357",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:37:46.073Z",
+    "ms": 24633,
+    "url": "https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/ff8e86f29887739d249494309ca84dff33bef456c0346c2bbfcd21e3b388d87a",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:37:46.073Z",
+    "ms": 24633,
+    "url": "https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/84addde9e759e397be2ee00d49a52dbf1b1a98863df325dc1c080252cbfe5fd9",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:37:49.911Z",
+    "ms": 28471,
+    "url": "https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/resources.json",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:37:49.913Z",
+    "ms": 28473,
+    "url": "https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/aa485cf3fa61ca007b3e1ca7b65068328270f072b61cdda490b732211e1da5d9",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:37:50.100Z",
+    "ms": 28660,
+    "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/ca0305a5-5832-4582-9352-f82175a107c2",
+    "resourceType": "script"
+  },
+  {
+    "ts": "2026-12-31T04:37:50.105Z",
+    "ms": 28665,
+    "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/ca0305a5-5832-4582-9352-f82175a107c2",
+    "resourceType": "script"
+  },
+  {
+    "ts": "2026-12-31T04:37:50.106Z",
+    "ms": 28666,
+    "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/ca0305a5-5832-4582-9352-f82175a107c2",
+    "resourceType": "script"
+  },
+  {
+    "ts": "2026-12-31T04:37:50.107Z",
+    "ms": 28667,
+    "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/ca0305a5-5832-4582-9352-f82175a107c2",
+    "resourceType": "script"
+  },
+  {
+    "ts": "2026-12-31T04:37:50.108Z",
+    "ms": 28668,
+    "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/ca0305a5-5832-4582-9352-f82175a107c2",
+    "resourceType": "script"
+  },
+  {
+    "ts": "2026-12-31T04:37:50.108Z",
+    "ms": 28668,
+    "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/ca0305a5-5832-4582-9352-f82175a107c2",
+    "resourceType": "script"
+  },
+  {
+    "ts": "2026-12-31T04:37:50.109Z",
+    "ms": 28669,
+    "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/ca0305a5-5832-4582-9352-f82175a107c2",
+    "resourceType": "script"
+  },
+  {
+    "ts": "2026-12-31T04:37:50.109Z",
+    "ms": 28669,
+    "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/ca0305a5-5832-4582-9352-f82175a107c2",
+    "resourceType": "script"
+  },
+  {
+    "ts": "2026-12-31T04:37:50.110Z",
+    "ms": 28670,
+    "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/ca0305a5-5832-4582-9352-f82175a107c2",
+    "resourceType": "script"
+  },
+  {
+    "ts": "2026-12-31T04:37:50.110Z",
+    "ms": 28670,
+    "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/ca0305a5-5832-4582-9352-f82175a107c2",
+    "resourceType": "script"
+  },
+  {
+    "ts": "2026-12-31T04:37:50.110Z",
+    "ms": 28670,
+    "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/ca0305a5-5832-4582-9352-f82175a107c2",
+    "resourceType": "script"
+  },
+  {
+    "ts": "2026-12-31T04:37:50.111Z",
+    "ms": 28671,
+    "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/ca0305a5-5832-4582-9352-f82175a107c2",
+    "resourceType": "script"
+  },
+  {
+    "ts": "2026-12-31T04:37:50.111Z",
+    "ms": 28671,
+    "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/ca0305a5-5832-4582-9352-f82175a107c2",
+    "resourceType": "script"
+  },
+  {
+    "ts": "2026-12-31T04:37:50.112Z",
+    "ms": 28672,
+    "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/ca0305a5-5832-4582-9352-f82175a107c2",
+    "resourceType": "script"
+  },
+  {
+    "ts": "2026-12-31T04:37:50.113Z",
+    "ms": 28673,
+    "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/ca0305a5-5832-4582-9352-f82175a107c2",
+    "resourceType": "script"
+  },
+  {
+    "ts": "2026-12-31T04:37:50.113Z",
+    "ms": 28673,
+    "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/91f58e02-8bf8-4ca0-a1bb-482b1fb6c121",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:37:50.113Z",
+    "ms": 28673,
+    "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/ca0305a5-5832-4582-9352-f82175a107c2",
+    "resourceType": "script"
+  },
+  {
+    "ts": "2026-12-31T04:38:05.466Z",
+    "ms": 44026,
+    "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/6ae71bef-6f4c-4c02-b631-67f361228b23",
+    "resourceType": "image"
+  },
+  {
+    "ts": "2026-12-31T04:38:05.466Z",
+    "ms": 44026,
+    "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/4cfee8d3-59a6-4e8b-b6b2-ecf0adc026f3",
+    "resourceType": "image"
+  },
+  {
+    "ts": "2026-12-31T04:38:05.958Z",
+    "ms": 44518,
+    "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/4cfee8d3-59a6-4e8b-b6b2-ecf0adc026f3",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:38:06.121Z",
+    "ms": 44681,
+    "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/672.2790422c4d25a88c.js",
+    "resourceType": "script",
+    "failedMs": 44865,
+    "failure": "net::ERR_BLOCKED_BY_RESPONSE"
+  },
+  {
+    "ts": "2026-12-31T04:38:10.736Z",
+    "ms": 49296,
+    "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/4cfee8d3-59a6-4e8b-b6b2-ecf0adc026f3",
+    "resourceType": "image"
+  },
+  {
+    "ts": "2026-12-31T04:38:11.133Z",
+    "ms": 49693,
+    "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/4cfee8d3-59a6-4e8b-b6b2-ecf0adc026f3",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:38:11.256Z",
+    "ms": 49816,
+    "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/672.2790422c4d25a88c.js",
+    "resourceType": "script",
+    "failedMs": 49817,
+    "failure": "net::ERR_BLOCKED_BY_RESPONSE"
+  },
+  {
+    "ts": "2026-12-31T04:38:16.306Z",
+    "ms": 54866,
+    "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/672.2790422c4d25a88c.js",
+    "resourceType": "script",
+    "failedMs": 54866,
+    "failure": "net::ERR_BLOCKED_BY_RESPONSE"
+  },
+  {
+    "ts": "2026-12-31T04:38:16.313Z",
+    "ms": 54873,
+    "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/b45a0107-9816-466d-827e-24436d369177",
+    "resourceType": "image"
+  },
+  {
+    "ts": "2026-12-31T04:38:34.713Z",
+    "ms": 73273,
+    "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/b45a0107-9816-466d-827e-24436d369177",
+    "resourceType": "image"
+  },
+  {
+    "ts": "2026-12-31T04:38:34.713Z",
+    "ms": 73273,
+    "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/de987595-6974-4815-bf6f-d31d2ce8d874",
+    "resourceType": "image"
+  },
+  {
+    "ts": "2026-12-31T04:38:35.280Z",
+    "ms": 73840,
+    "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/de987595-6974-4815-bf6f-d31d2ce8d874",
+    "resourceType": "fetch"
+  },
+  {
+    "ts": "2026-12-31T04:38:35.444Z",
+    "ms": 74004,
+    "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/672.2790422c4d25a88c.js",
+    "resourceType": "script",
+    "failedMs": 74005,
+    "failure": "net::ERR_BLOCKED_BY_RESPONSE"
+  },
+  {
+    "ts": "2026-12-31T04:38:35.450Z",
+    "ms": 74010,
+    "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/de987595-6974-4815-bf6f-d31d2ce8d874",
+    "resourceType": "image"
+  }
+]

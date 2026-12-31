@@ -1,0 +1,367 @@
+{
+  "steps": [
+    {
+      "index": 0,
+      "expectedWidth": 600,
+      "inputMatch": true,
+      "out": "D:\\Users\\cc\\Downloads\\github\\remove-bg\\qa\\results\\stress-00.png",
+      "workerReuse": false,
+      "sessionReuse": false,
+      "expectedReuse": false,
+      "workersNow": [
+        {
+          "title": "em-pthread",
+          "url": "blob:http://127.0.0.1:3100/ea8e5203-ae2d-46d9-9257-2cca944dae23",
+          "attached": true
+        },
+        {
+          "title": "http://127.0.0.1:3100/_next/static/chunks/_app-pages-browser_src_lib_birefnet_worker_ts.js",
+          "url": "http://127.0.0.1:3100/_next/static/chunks/_app-pages-browser_src_lib_birefnet_worker_ts.js",
+          "attached": true
+        },
+        {
+          "title": "em-pthread",
+          "url": "blob:http://127.0.0.1:3100/ea8e5203-ae2d-46d9-9257-2cca944dae23",
+          "attached": true
+        },
+        {
+          "title": "em-pthread",
+          "url": "blob:http://127.0.0.1:3100/ea8e5203-ae2d-46d9-9257-2cca944dae23",
+          "attached": true
+        }
+      ],
+      "diag": "诊断信息 · 实际后端 WebGPU 模型 BiRefNet Lite · FP16 · 512×512 · 修订 a1ef059c 运行库 onnxruntime-web 1.31.1 要求 / 实际后端 WebGPU / WebGPU 输入尺寸 600×480 阶段耗时 下载 964 ms · 预处理 32 ms · 会话 5.66 s · 推理 3.91 s · 编码 14 ms · 总计 10.59 s 资源流量 下载 127.3 MB · 缓存读取 0 B · 资源总计 127.3 MB 缓存 模型未命中 · 运行库未命中 · 可持久化 复用 Worker 新建 · 会话 新建"
+    },
+    {
+      "index": 1,
+      "expectedWidth": 610,
+      "inputMatch": true,
+      "out": "D:\\Users\\cc\\Downloads\\github\\remove-bg\\qa\\results\\stress-01.png",
+      "workerReuse": true,
+      "sessionReuse": true,
+      "expectedReuse": true,
+      "workersNow": [
+        {
+          "title": "em-pthread",
+          "url": "blob:http://127.0.0.1:3100/ea8e5203-ae2d-46d9-9257-2cca944dae23",
+          "attached": true
+        },
+        {
+          "title": "http://127.0.0.1:3100/_next/static/chunks/_app-pages-browser_src_lib_birefnet_worker_ts.js",
+          "url": "http://127.0.0.1:3100/_next/static/chunks/_app-pages-browser_src_lib_birefnet_worker_ts.js",
+          "attached": true
+        },
+        {
+          "title": "em-pthread",
+          "url": "blob:http://127.0.0.1:3100/ea8e5203-ae2d-46d9-9257-2cca944dae23",
+          "attached": true
+        },
+        {
+          "title": "em-pthread",
+          "url": "blob:http://127.0.0.1:3100/ea8e5203-ae2d-46d9-9257-2cca944dae23",
+          "attached": true
+        }
+      ],
+      "diag": "诊断信息 · 实际后端 WebGPU 模型 BiRefNet Lite · FP16 · 512×512 · 修订 a1ef059c 运行库 onnxruntime-web 1.31.1 要求 / 实际后端 WebGPU / WebGPU 输入尺寸 610×480 阶段耗时 下载 0 ms · 预处理 12 ms · 会话 0 ms · 推理 2.13 s · 编码 14 ms · 总计 2.16 s 资源流量 下载 0 B · 缓存读取 0 B · 资源总计 127.3 MB 缓存 模型命中 · 运行库命中 · 可持久化 复用 Worker 复用 · 会话 复用"
+    },
+    {
+      "index": 2,
+      "expectedWidth": 620,
+      "inputMatch": true,
+      "out": "D:\\Users\\cc\\Downloads\\github\\remove-bg\\qa\\results\\stress-02.png",
+      "workerReuse": false,
+      "sessionReuse": false,
+      "expectedReuse": false,
+      "workersNow": [
+        {
+          "title": "http://127.0.0.1:3100/_next/static/chunks/_app-pages-browser_src_lib_birefnet_worker_ts.js",
+          "url": "http://127.0.0.1:3100/_next/static/chunks/_app-pages-browser_src_lib_birefnet_worker_ts.js",
+          "attached": true
+        },
+        {
+          "title": "em-pthread",
+          "url": "blob:http://127.0.0.1:3100/a287d2ba-3561-42da-8a8a-a1d7e6bd0dee",
+          "attached": true
+        },
+        {
+          "title": "em-pthread",
+          "url": "blob:http://127.0.0.1:3100/a287d2ba-3561-42da-8a8a-a1d7e6bd0dee",
+          "attached": true
+        },
+        {
+          "title": "em-pthread",
+          "url": "blob:http://127.0.0.1:3100/a287d2ba-3561-42da-8a8a-a1d7e6bd0dee",
+          "attached": true
+        }
+      ],
+      "diag": "诊断信息 · 实际后端 WebGPU 模型 BiRefNet Lite · FP16 · 512×512 · 修订 a1ef059c 运行库 onnxruntime-web 1.31.1 要求 / 实际后端 WebGPU / WebGPU 输入尺寸 620×480 阶段耗时 下载 252 ms · 预处理 25 ms · 会话 8.71 s · 推理 3.63 s · 编码 16 ms · 总计 12.65 s 资源流量 下载 0 B · 缓存读取 127.3 MB · 资源总计 127.3 MB 缓存 模型命中 · 运行库命中 · 可持久化 复用 Worker 新建 · 会话 新建"
+    },
+    {
+      "index": 3,
+      "expectedWidth": 630,
+      "inputMatch": true,
+      "out": "D:\\Users\\cc\\Downloads\\github\\remove-bg\\qa\\results\\stress-03.png",
+      "workerReuse": true,
+      "sessionReuse": true,
+      "expectedReuse": true,
+      "workersNow": [
+        {
+          "title": "http://127.0.0.1:3100/_next/static/chunks/_app-pages-browser_src_lib_birefnet_worker_ts.js",
+          "url": "http://127.0.0.1:3100/_next/static/chunks/_app-pages-browser_src_lib_birefnet_worker_ts.js",
+          "attached": true
+        },
+        {
+          "title": "em-pthread",
+          "url": "blob:http://127.0.0.1:3100/a287d2ba-3561-42da-8a8a-a1d7e6bd0dee",
+          "attached": true
+        },
+        {
+          "title": "em-pthread",
+          "url": "blob:http://127.0.0.1:3100/a287d2ba-3561-42da-8a8a-a1d7e6bd0dee",
+          "attached": true
+        },
+        {
+          "title": "em-pthread",
+          "url": "blob:http://127.0.0.1:3100/a287d2ba-3561-42da-8a8a-a1d7e6bd0dee",
+          "attached": true
+        }
+      ],
+      "diag": "诊断信息 · 实际后端 WebGPU 模型 BiRefNet Lite · FP16 · 512×512 · 修订 a1ef059c 运行库 onnxruntime-web 1.31.1 要求 / 实际后端 WebGPU / WebGPU 输入尺寸 630×480 阶段耗时 下载 0 ms · 预处理 13 ms · 会话 0 ms · 推理 2.04 s · 编码 12 ms · 总计 2.06 s 资源流量 下载 0 B · 缓存读取 0 B · 资源总计 127.3 MB 缓存 模型命中 · 运行库命中 · 可持久化 复用 Worker 复用 · 会话 复用"
+    },
+    {
+      "index": 4,
+      "expectedWidth": 640,
+      "inputMatch": true,
+      "out": "D:\\Users\\cc\\Downloads\\github\\remove-bg\\qa\\results\\stress-04.png",
+      "workerReuse": true,
+      "sessionReuse": true,
+      "expectedReuse": true,
+      "workersNow": [
+        {
+          "title": "http://127.0.0.1:3100/_next/static/chunks/_app-pages-browser_src_lib_birefnet_worker_ts.js",
+          "url": "http://127.0.0.1:3100/_next/static/chunks/_app-pages-browser_src_lib_birefnet_worker_ts.js",
+          "attached": true
+        },
+        {
+          "title": "em-pthread",
+          "url": "blob:http://127.0.0.1:3100/a287d2ba-3561-42da-8a8a-a1d7e6bd0dee",
+          "attached": true
+        },
+        {
+          "title": "em-pthread",
+          "url": "blob:http://127.0.0.1:3100/a287d2ba-3561-42da-8a8a-a1d7e6bd0dee",
+          "attached": true
+        },
+        {
+          "title": "em-pthread",
+          "url": "blob:http://127.0.0.1:3100/a287d2ba-3561-42da-8a8a-a1d7e6bd0dee",
+          "attached": true
+        }
+      ],
+      "diag": "诊断信息 · 实际后端 WebGPU 模型 BiRefNet Lite · FP16 · 512×512 · 修订 a1ef059c 运行库 onnxruntime-web 1.31.1 要求 / 实际后端 WebGPU / WebGPU 输入尺寸 640×480 阶段耗时 下载 0 ms · 预处理 11 ms · 会话 0 ms · 推理 2.06 s · 编码 13 ms · 总计 2.08 s 资源流量 下载 0 B · 缓存读取 0 B · 资源总计 127.3 MB 缓存 模型命中 · 运行库命中 · 可持久化 复用 Worker 复用 · 会话 复用"
+    },
+    {
+      "index": 5,
+      "expectedWidth": 650,
+      "inputMatch": true,
+      "out": "D:\\Users\\cc\\Downloads\\github\\remove-bg\\qa\\results\\stress-05.png",
+      "workerReuse": false,
+      "sessionReuse": false,
+      "expectedReuse": false,
+      "workersNow": [
+        {
+          "title": "em-pthread",
+          "url": "blob:http://127.0.0.1:3100/f65e434d-7c87-4dd1-b3a8-99c81ffd27f9",
+          "attached": true
+        },
+        {
+          "title": "http://127.0.0.1:3100/_next/static/chunks/_app-pages-browser_src_lib_birefnet_worker_ts.js",
+          "url": "http://127.0.0.1:3100/_next/static/chunks/_app-pages-browser_src_lib_birefnet_worker_ts.js",
+          "attached": true
+        },
+        {
+          "title": "em-pthread",
+          "url": "blob:http://127.0.0.1:3100/f65e434d-7c87-4dd1-b3a8-99c81ffd27f9",
+          "attached": true
+        },
+        {
+          "title": "em-pthread",
+          "url": "blob:http://127.0.0.1:3100/f65e434d-7c87-4dd1-b3a8-99c81ffd27f9",
+          "attached": true
+        }
+      ],
+      "diag": "诊断信息 · 实际后端 WebGPU 模型 BiRefNet Lite · FP16 · 512×512 · 修订 a1ef059c 运行库 onnxruntime-web 1.31.1 要求 / 实际后端 WebGPU / WebGPU 输入尺寸 650×480 阶段耗时 下载 262 ms · 预处理 28 ms · 会话 11.13 s · 推理 4.26 s · 编码 16 ms · 总计 15.71 s 资源流量 下载 0 B · 缓存读取 127.3 MB · 资源总计 127.3 MB 缓存 模型命中 · 运行库命中 · 可持久化 复用 Worker 新建 · 会话 新建"
+    },
+    {
+      "index": 6,
+      "expectedWidth": 660,
+      "inputMatch": true,
+      "out": "D:\\Users\\cc\\Downloads\\github\\remove-bg\\qa\\results\\stress-06.png",
+      "workerReuse": true,
+      "sessionReuse": true,
+      "expectedReuse": true,
+      "workersNow": [
+        {
+          "title": "em-pthread",
+          "url": "blob:http://127.0.0.1:3100/f65e434d-7c87-4dd1-b3a8-99c81ffd27f9",
+          "attached": true
+        },
+        {
+          "title": "http://127.0.0.1:3100/_next/static/chunks/_app-pages-browser_src_lib_birefnet_worker_ts.js",
+          "url": "http://127.0.0.1:3100/_next/static/chunks/_app-pages-browser_src_lib_birefnet_worker_ts.js",
+          "attached": true
+        },
+        {
+          "title": "em-pthread",
+          "url": "blob:http://127.0.0.1:3100/f65e434d-7c87-4dd1-b3a8-99c81ffd27f9",
+          "attached": true
+        },
+        {
+          "title": "em-pthread",
+          "url": "blob:http://127.0.0.1:3100/f65e434d-7c87-4dd1-b3a8-99c81ffd27f9",
+          "attached": true
+        }
+      ],
+      "diag": "诊断信息 · 实际后端 WebGPU 模型 BiRefNet Lite · FP16 · 512×512 · 修订 a1ef059c 运行库 onnxruntime-web 1.31.1 要求 / 实际后端 WebGPU / WebGPU 输入尺寸 660×480 阶段耗时 下载 0 ms · 预处理 15 ms · 会话 0 ms · 推理 2.44 s · 编码 15 ms · 总计 2.47 s 资源流量 下载 0 B · 缓存读取 0 B · 资源总计 127.3 MB 缓存 模型命中 · 运行库命中 · 可持久化 复用 Worker 复用 · 会话 复用"
+    },
+    {
+      "index": 7,
+      "expectedWidth": 670,
+      "inputMatch": true,
+      "out": "D:\\Users\\cc\\Downloads\\github\\remove-bg\\qa\\results\\stress-07.png",
+      "workerReuse": true,
+      "sessionReuse": true,
+      "expectedReuse": true,
+      "workersNow": [
+        {
+          "title": "em-pthread",
+          "url": "blob:http://127.0.0.1:3100/f65e434d-7c87-4dd1-b3a8-99c81ffd27f9",
+          "attached": true
+        },
+        {
+          "title": "http://127.0.0.1:3100/_next/static/chunks/_app-pages-browser_src_lib_birefnet_worker_ts.js",
+          "url": "http://127.0.0.1:3100/_next/static/chunks/_app-pages-browser_src_lib_birefnet_worker_ts.js",
+          "attached": true
+        },
+        {
+          "title": "em-pthread",
+          "url": "blob:http://127.0.0.1:3100/f65e434d-7c87-4dd1-b3a8-99c81ffd27f9",
+          "attached": true
+        },
+        {
+          "title": "em-pthread",
+          "url": "blob:http://127.0.0.1:3100/f65e434d-7c87-4dd1-b3a8-99c81ffd27f9",
+          "attached": true
+        }
+      ],
+      "diag": "诊断信息 · 实际后端 WebGPU 模型 BiRefNet Lite · FP16 · 512×512 · 修订 a1ef059c 运行库 onnxruntime-web 1.31.1 要求 / 实际后端 WebGPU / WebGPU 输入尺寸 670×480 阶段耗时 下载 0 ms · 预处理 13 ms · 会话 0 ms · 推理 2.64 s · 编码 15 ms · 总计 2.67 s 资源流量 下载 0 B · 缓存读取 0 B · 资源总计 127.3 MB 缓存 模型命中 · 运行库命中 · 可持久化 复用 Worker 复用 · 会话 复用"
+    },
+    {
+      "index": 8,
+      "expectedWidth": 680,
+      "inputMatch": true,
+      "out": "D:\\Users\\cc\\Downloads\\github\\remove-bg\\qa\\results\\stress-08.png",
+      "workerReuse": false,
+      "sessionReuse": false,
+      "expectedReuse": false,
+      "workersNow": [
+        {
+          "title": "http://127.0.0.1:3100/_next/static/chunks/_app-pages-browser_src_lib_birefnet_worker_ts.js",
+          "url": "http://127.0.0.1:3100/_next/static/chunks/_app-pages-browser_src_lib_birefnet_worker_ts.js",
+          "attached": true
+        },
+        {
+          "title": "em-pthread",
+          "url": "blob:http://127.0.0.1:3100/b9766f0b-6f1b-41ed-ba32-0443c25da75e",
+          "attached": true
+        },
+        {
+          "title": "em-pthread",
+          "url": "blob:http://127.0.0.1:3100/b9766f0b-6f1b-41ed-ba32-0443c25da75e",
+          "attached": true
+        },
+        {
+          "title": "em-pthread",
+          "url": "blob:http://127.0.0.1:3100/b9766f0b-6f1b-41ed-ba32-0443c25da75e",
+          "attached": true
+        }
+      ],
+      "diag": "诊断信息 · 实际后端 WebGPU 模型 BiRefNet Lite · FP16 · 512×512 · 修订 a1ef059c 运行库 onnxruntime-web 1.31.1 要求 / 实际后端 WebGPU / WebGPU 输入尺寸 680×480 阶段耗时 下载 275 ms · 预处理 29 ms · 会话 10.64 s · 推理 4.16 s · 编码 15 ms · 总计 15.13 s 资源流量 下载 0 B · 缓存读取 127.3 MB · 资源总计 127.3 MB 缓存 模型命中 · 运行库命中 · 可持久化 复用 Worker 新建 · 会话 新建"
+    },
+    {
+      "index": 9,
+      "expectedWidth": 690,
+      "inputMatch": true,
+      "out": "D:\\Users\\cc\\Downloads\\github\\remove-bg\\qa\\results\\stress-09.png",
+      "workerReuse": true,
+      "sessionReuse": true,
+      "expectedReuse": true,
+      "workersNow": [
+        {
+          "title": "http://127.0.0.1:3100/_next/static/chunks/_app-pages-browser_src_lib_birefnet_worker_ts.js",
+          "url": "http://127.0.0.1:3100/_next/static/chunks/_app-pages-browser_src_lib_birefnet_worker_ts.js",
+          "attached": true
+        },
+        {
+          "title": "em-pthread",
+          "url": "blob:http://127.0.0.1:3100/b9766f0b-6f1b-41ed-ba32-0443c25da75e",
+          "attached": true
+        },
+        {
+          "title": "em-pthread",
+          "url": "blob:http://127.0.0.1:3100/b9766f0b-6f1b-41ed-ba32-0443c25da75e",
+          "attached": true
+        },
+        {
+          "title": "em-pthread",
+          "url": "blob:http://127.0.0.1:3100/b9766f0b-6f1b-41ed-ba32-0443c25da75e",
+          "attached": true
+        }
+      ],
+      "diag": "诊断信息 · 实际后端 WebGPU 模型 BiRefNet Lite · FP16 · 512×512 · 修订 a1ef059c 运行库 onnxruntime-web 1.31.1 要求 / 实际后端 WebGPU / WebGPU 输入尺寸 690×480 阶段耗时 下载 0 ms · 预处理 15 ms · 会话 0 ms · 推理 2.20 s · 编码 16 ms · 总计 2.23 s 资源流量 下载 0 B · 缓存读取 0 B · 资源总计 127.3 MB 缓存 模型命中 · 运行库命中 · 可持久化 复用 Worker 复用 · 会话 复用"
+    }
+  ],
+  "cancels": [
+    {
+      "index": 2,
+      "errorVisible": false,
+      "resultVisible": false
+    },
+    {
+      "index": 5,
+      "errorVisible": false,
+      "resultVisible": false
+    },
+    {
+      "index": 8,
+      "errorVisible": false,
+      "resultVisible": false
+    }
+  ],
+  "workers": {
+    "afterRun": [
+      {
+        "title": "http://127.0.0.1:3100/_next/static/chunks/_app-pages-browser_src_lib_birefnet_worker_ts.js",
+        "url": "http://127.0.0.1:3100/_next/static/chunks/_app-pages-browser_src_lib_birefnet_worker_ts.js",
+        "attached": true
+      },
+      {
+        "title": "em-pthread",
+        "url": "blob:http://127.0.0.1:3100/b9766f0b-6f1b-41ed-ba32-0443c25da75e",
+        "attached": true
+      },
+      {
+        "title": "em-pthread",
+        "url": "blob:http://127.0.0.1:3100/b9766f0b-6f1b-41ed-ba32-0443c25da75e",
+        "attached": true
+      },
+      {
+        "title": "em-pthread",
+        "url": "blob:http://127.0.0.1:3100/b9766f0b-6f1b-41ed-ba32-0443c25da75e",
+        "attached": true
+      }
+    ],
+    "afterIdle": []
+  },
+  "consoleErrors": []
+}

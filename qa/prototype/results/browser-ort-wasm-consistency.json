@@ -1,0 +1,1574 @@
+{
+  "generatedAt": "2026-12-31T04:40:24.921Z",
+  "cdpUrl": "http://127.0.0.1:9333",
+  "browserVersion": "159.0.8154.113",
+  "suite": "all",
+  "scenarios": [
+    {
+      "id": "ort-wasm-only-isolated-mt-blob",
+      "suite": "ort",
+      "base": "isolated",
+      "pageEnv": {
+        "href": "http://127.0.0.1:4174/",
+        "origin": "http://127.0.0.1:4174",
+        "secureContext": true,
+        "crossOriginIsolated": true,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+        "hardwareConcurrency": 16,
+        "hasGpu": true,
+        "deviceMemory": 32,
+        "adapter": {
+          "info": {
+            "vendor": "nvidia",
+            "architecture": "ampere",
+            "device": "",
+            "description": ""
+          },
+          "isFallbackAdapter": null,
+          "features": [
+            "depth32float-stencil8",
+            "rg11b10ufloat-renderable",
+            "texture-formats-tier1",
+            "bgra8unorm-storage",
+            "texture-compression-bc",
+            "dual-source-blending",
+            "core-features-and-limits",
+            "float32-filterable",
+            "indirect-first-instance",
+            "float32-blendable"
+          ]
+        },
+        "device": {
+          "ok": true,
+          "label": ""
+        },
+        "fallbackAdapter": null
+      },
+      "config": {
+        "wasmPathsMode": "blob",
+        "cacheMode": "network",
+        "cacheModel": false,
+        "ep": "wasm",
+        "numThreads": "auto",
+        "runInference": true,
+        "sources": {
+          "mjs": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.mjs",
+          "wasm": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.wasm",
+          "model": "/model/model_fp16.onnx"
+        }
+      },
+      "result": {
+        "mode": "ort",
+        "env": {
+          "origin": "http://127.0.0.1:4174",
+          "href": "http://127.0.0.1:4174/worker.mjs",
+          "workerName": "qa-ort-worker",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "secureContext": true,
+          "crossOriginIsolated": true,
+          "hasCaches": true,
+          "hasCryptoSubtle": true,
+          "hardwareConcurrency": 16,
+          "hasSharedArrayBuffer": true,
+          "hasGpu": true,
+          "hasOffscreenCanvas": true,
+          "hasCreateImageBitmap": true,
+          "storage": {
+            "quota": 10737418240,
+            "usage": 0,
+            "usageDetails": {}
+          },
+          "cacheNames": []
+        },
+        "sources": {
+          "mjs": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.mjs",
+          "wasm": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.wasm",
+          "model": "/model/model_fp16.onnx"
+        },
+        "files": [
+          {
+            "role": "mjs",
+            "src": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.mjs",
+            "expectedSha256": "2004e7fc76dd246901aaec08a7268cfb9832dcafa9e5a889b7f23f990ffe16ab",
+            "cacheName": null,
+            "cacheMode": "network",
+            "status": 200,
+            "fetchMs": 256.92500000074506,
+            "bytes": 49241,
+            "source": "network",
+            "hashMs": 0.39499999955296516,
+            "sha256": "2004e7fc76dd246901aaec08a7268cfb9832dcafa9e5a889b7f23f990ffe16ab",
+            "integrityOk": true,
+            "hasBuf": true,
+            "blobBytes": 49241
+          },
+          {
+            "role": "wasm",
+            "src": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.wasm",
+            "expectedSha256": "d7de09721a4bbc4f3c8a8b8824da82475189bda7ebcfd9ac83e5b162a7d7d479",
+            "cacheName": null,
+            "cacheMode": "network",
+            "status": 200,
+            "fetchMs": 27593.990000000224,
+            "bytes": 23013109,
+            "source": "network",
+            "hashMs": 22.09999999962747,
+            "sha256": "d7de09721a4bbc4f3c8a8b8824da82475189bda7ebcfd9ac83e5b162a7d7d479",
+            "integrityOk": true,
+            "hasBuf": true,
+            "blobBytes": 23013109
+          },
+          {
+            "role": "model",
+            "src": "/model/model_fp16.onnx",
+            "expectedSha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+            "cacheName": null,
+            "cacheMode": "network",
+            "status": 200,
+            "fetchMs": 203.02999999932945,
+            "bytes": 98451949,
+            "source": "network",
+            "hashMs": 78.19500000029802,
+            "sha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+            "integrityOk": true,
+            "hasBuf": true,
+            "blobBytes": 98451949
+          }
+        ],
+        "timings": {
+          "importMs": 25.015000000596046,
+          "sessionCreateMs": 12138.060000000522,
+          "modelAndCreateToNowMs": 40377.50500000082,
+          "inputMs": 119.21499999985099,
+          "runMs": 7605.2249999996275,
+          "totalMs": 48144
+        },
+        "config": {
+          "entryUrl": "/ort/ort.webgpu.bundle.min.mjs",
+          "ep": "wasm",
+          "wasmPathsMode": "blob",
+          "cacheMode": "network",
+          "cacheName": null,
+          "numThreads": "auto",
+          "cacheModel": false,
+          "imageUrl": "/og.png"
+        },
+        "webgpuProbe": {
+          "hasGpu": true,
+          "withDevice": false,
+          "adapterMs": 23.06499999947846,
+          "adapter": {
+            "info": {
+              "vendor": "nvidia",
+              "architecture": "ampere",
+              "device": "",
+              "description": "",
+              "subgroupMinSize": 32,
+              "subgroupMaxSize": 32
+            },
+            "isFallbackAdapter": null,
+            "featureCount": 19,
+            "features": [
+              "depth32float-stencil8",
+              "rg11b10ufloat-renderable",
+              "bgra8unorm-storage",
+              "texture-formats-tier1",
+              "texture-compression-bc",
+              "dual-source-blending",
+              "core-features-and-limits",
+              "float32-filterable",
+              "indirect-first-instance",
+              "float32-blendable",
+              "depth-clip-control",
+              "texture-compression-bc-sliced-3d",
+              "clip-distances",
+              "timestamp-query",
+              "texture-formats-tier2",
+              "shader-f16",
+              "primitive-index",
+              "texture-component-swizzle",
+              "subgroups"
+            ],
+            "limits": {
+              "maxTextureDimension2D": 16384,
+              "maxBufferSize": 2147483648,
+              "maxComputeWorkgroupsPerDimension": 65535,
+              "maxComputeInvocationsPerWorkgroup": 1024,
+              "maxComputeWorkgroupSizeX": 1024
+            }
+          },
+          "fallbackAdapter": null
+        },
+        "blobUrls": {
+          "mjs": "blob:http://127.0.0.1:4174/adea0600-6def-4834-ab94-8132eef248bd",
+          "wasm": "blob:http://127.0.0.1:4174/69875dc4-f586-4182-a0a5-cb7d74f0cfd5"
+        },
+        "ort": {
+          "version": "1.21.0-dev.20250206-d981b153d3",
+          "hasInferenceSession": true,
+          "hasTensor": true
+        },
+        "requestedThreads": 4,
+        "appliedWasmPaths": {
+          "mjs": "blob:http://127.0.0.1:4174/adea0600-6def-4834-ab94-8132eef248bd",
+          "wasm": "blob:http://127.0.0.1:4174/69875dc4-f586-4182-a0a5-cb7d74f0cfd5"
+        },
+        "backend": "wasm",
+        "createError": null,
+        "session": {
+          "backend": "wasm",
+          "webgpuRequested": false,
+          "createError": null,
+          "webgpuDeviceSet": false,
+          "webgpuAdapterSet": false,
+          "adapter": null,
+          "wasmThreadsEffective": 4,
+          "wasmProxy": false
+        },
+        "gpuStats": {
+          "requestAdapterCalls": 0,
+          "requestDeviceCalls": 0,
+          "adapters": [],
+          "devices": 0,
+          "errors": [],
+          "patchedRequestAdapter": true,
+          "patchedRequestDevice": true
+        },
+        "workerStats": {
+          "created": [
+            {
+              "t": 28250,
+              "url": "blob:http://127.0.0.1:4174/adea0600-6def-4834-ab94-8132eef248bd",
+              "name": "em-pthread",
+              "type": "module"
+            },
+            {
+              "t": 28251,
+              "url": "blob:http://127.0.0.1:4174/adea0600-6def-4834-ab94-8132eef248bd",
+              "name": "em-pthread",
+              "type": "module"
+            },
+            {
+              "t": 28251,
+              "url": "blob:http://127.0.0.1:4174/adea0600-6def-4834-ab94-8132eef248bd",
+              "name": "em-pthread",
+              "type": "module"
+            }
+          ],
+          "errors": [],
+          "closed": [],
+          "instrumentError": "TypeError: Cannot assign to read only property 'prototype' of function 'class extends OrigWorker {\n    constructor(url, options) {\n      super(url, options);\n      const rec = { t: Ma...<omitted>... }'"
+        },
+        "input": {
+          "imageUrl": "/og.png",
+          "sourceWidth": 3984,
+          "sourceHeight": 2442,
+          "tensorSize": 786432
+        },
+        "output": {
+          "names": [
+            "output_image"
+          ],
+          "name": "output_image",
+          "type": "float32",
+          "dims": [
+            1,
+            1,
+            512,
+            512
+          ],
+          "dataCtor": "Float32Array",
+          "length": 262144,
+          "isFloat32Array": true,
+          "isExpectedLength": true,
+          "stats": {
+            "length": 262144,
+            "min": -26.076419830322266,
+            "max": 17.243038177490234,
+            "mean": 7.424819387786329,
+            "finite": 262144,
+            "nonFinite": 0,
+            "alphaMean255": 190.2401913415998,
+            "alphaMin255": 1.2069657333489933e-9,
+            "alphaMax255": 254.9999917208865,
+            "first8": [
+              -10.970743179321289,
+              -11.782001495361328,
+              -12.131782531738281,
+              -12.421308517456055,
+              -12.704545974731445,
+              -12.645162582397461,
+              -12.57602310180664,
+              -12.509218215942383
+            ],
+            "middle4": [
+              -14.06769847869873,
+              -13.764650344848633,
+              -13.069713592529297,
+              -13.204136848449707
+            ]
+          }
+        },
+        "ok": true,
+        "console": [],
+        "consoleStats": {
+          "total": 0,
+          "webgpuValidationErrors": 0,
+          "firstValidationError": null
+        },
+        "finishedAt": "2026-12-31T04:41:13.565Z",
+        "logs": [
+          {
+            "t": 495,
+            "stage": "start",
+            "data": {
+              "entryUrl": "/ort/ort.webgpu.bundle.min.mjs",
+              "ep": "wasm",
+              "wasmPathsMode": "blob",
+              "cacheMode": "network",
+              "cacheName": null,
+              "numThreads": "auto",
+              "cacheModel": false,
+              "imageUrl": "/og.png"
+            }
+          },
+          {
+            "t": 776,
+            "stage": "fetched",
+            "data": {
+              "role": "mjs",
+              "bytes": 49241,
+              "sha256": "2004e7fc76dd246901aaec08a7268cfb9832dcafa9e5a889b7f23f990ffe16ab",
+              "fetchMs": 257,
+              "hashMs": 0,
+              "cacheWriteMs": 0
+            }
+          },
+          {
+            "t": 28399,
+            "stage": "fetched",
+            "data": {
+              "role": "wasm",
+              "bytes": 23013109,
+              "sha256": "d7de09721a4bbc4f3c8a8b8824da82475189bda7ebcfd9ac83e5b162a7d7d479",
+              "fetchMs": 27594,
+              "hashMs": 22,
+              "cacheWriteMs": 0
+            }
+          },
+          {
+            "t": 28733,
+            "stage": "fetched",
+            "data": {
+              "role": "model",
+              "bytes": 98451949,
+              "sha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+              "fetchMs": 203,
+              "hashMs": 78,
+              "cacheWriteMs": 0
+            }
+          }
+        ]
+      },
+      "evaluateMs": 48157,
+      "elapsedMs": 48647,
+      "requests": [
+        {
+          "t": 22,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4174/harness.js",
+          "resourceType": "script"
+        },
+        {
+          "t": 34,
+          "kind": "response",
+          "url": "http://127.0.0.1:4174/harness.js",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        },
+        {
+          "t": 492,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "resourceType": "script"
+        },
+        {
+          "t": 499,
+          "kind": "response",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        },
+        {
+          "t": 525,
+          "kind": "request",
+          "method": "GET",
+          "url": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.mjs",
+          "resourceType": "fetch"
+        },
+        {
+          "t": 770,
+          "kind": "response",
+          "url": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.mjs",
+          "status": 200,
+          "resourceType": "fetch",
+          "fromSW": false
+        },
+        {
+          "t": 783,
+          "kind": "request",
+          "method": "GET",
+          "url": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.wasm",
+          "resourceType": "fetch"
+        },
+        {
+          "t": 863,
+          "kind": "response",
+          "url": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.wasm",
+          "status": 200,
+          "resourceType": "fetch",
+          "fromSW": false
+        },
+        {
+          "t": 28406,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4174/ort/ort.webgpu.bundle.min.mjs",
+          "resourceType": "script"
+        },
+        {
+          "t": 28429,
+          "kind": "response",
+          "url": "http://127.0.0.1:4174/ort/ort.webgpu.bundle.min.mjs",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        },
+        {
+          "t": 28431,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4174/model/model_fp16.onnx",
+          "resourceType": "fetch"
+        },
+        {
+          "t": 28433,
+          "kind": "response",
+          "url": "http://127.0.0.1:4174/model/model_fp16.onnx",
+          "status": 200,
+          "resourceType": "fetch",
+          "fromSW": false
+        },
+        {
+          "t": 40878,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4174/og.png",
+          "resourceType": "fetch"
+        },
+        {
+          "t": 40883,
+          "kind": "response",
+          "url": "http://127.0.0.1:4174/og.png",
+          "status": 200,
+          "resourceType": "fetch",
+          "fromSW": false
+        }
+      ],
+      "console": [
+        {
+          "t": 359,
+          "type": "warning",
+          "text": "The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127",
+          "url": "",
+          "line": 4
+        },
+        {
+          "t": 489,
+          "type": "warning",
+          "text": "No available adapters.",
+          "url": "http://127.0.0.1:4174/",
+          "line": 0
+        }
+      ],
+      "pageErrors": [],
+      "workers": [
+        {
+          "t": 496,
+          "url": "http://127.0.0.1:4174/worker.mjs"
+        },
+        {
+          "t": 28766,
+          "url": "blob:http://127.0.0.1:4174/adea0600-6def-4834-ab94-8132eef248bd"
+        },
+        {
+          "t": 28775,
+          "url": "blob:http://127.0.0.1:4174/adea0600-6def-4834-ab94-8132eef248bd"
+        },
+        {
+          "t": 28776,
+          "url": "blob:http://127.0.0.1:4174/adea0600-6def-4834-ab94-8132eef248bd"
+        }
+      ]
+    },
+    {
+      "id": "ort-new-1.31.1-wasm-4thread-isolated",
+      "suite": "new",
+      "base": "isolated",
+      "pageEnv": {
+        "href": "http://127.0.0.1:4174/",
+        "origin": "http://127.0.0.1:4174",
+        "secureContext": true,
+        "crossOriginIsolated": true,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+        "hardwareConcurrency": 16,
+        "hasGpu": true,
+        "deviceMemory": 32,
+        "adapter": {
+          "info": {
+            "vendor": "nvidia",
+            "architecture": "ampere",
+            "device": "",
+            "description": ""
+          },
+          "isFallbackAdapter": null,
+          "features": [
+            "depth32float-stencil8",
+            "rg11b10ufloat-renderable",
+            "bgra8unorm-storage",
+            "texture-formats-tier1",
+            "texture-compression-bc",
+            "dual-source-blending",
+            "core-features-and-limits",
+            "float32-filterable",
+            "indirect-first-instance",
+            "float32-blendable"
+          ]
+        },
+        "device": {
+          "ok": true,
+          "label": ""
+        },
+        "fallbackAdapter": null
+      },
+      "config": {
+        "wasmPathsMode": "blob",
+        "cacheName": "qa-p1-cache-1.31.1",
+        "cacheMode": "cache-first",
+        "cacheModel": true,
+        "ep": "wasm",
+        "numThreads": "auto",
+        "runInference": true,
+        "sources": {
+          "mjs": "/vendor/ort-1.31.1/ort-wasm-simd-threaded.asyncify.mjs",
+          "wasm": "/vendor/ort-1.31.1/ort-wasm-simd-threaded.asyncify.wasm",
+          "model": "/model/model_fp16.onnx"
+        },
+        "expectedSha256": {
+          "mjs": "59cf781530e1a16df2a291d78798e3ec1152467edaec402d6f9599d85047c302",
+          "wasm": "ca319e9539cd0f1e291cf56074760121eaf39650f5dbf84b6e52c07f4b2944ec",
+          "model": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81"
+        },
+        "entryUrl": "/vendor/ort-1.31.1/ort.webgpu.bundle.min.mjs"
+      },
+      "result": {
+        "mode": "ort",
+        "env": {
+          "origin": "http://127.0.0.1:4174",
+          "href": "http://127.0.0.1:4174/worker.mjs",
+          "workerName": "qa-ort-worker",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "secureContext": true,
+          "crossOriginIsolated": true,
+          "hasCaches": true,
+          "hasCryptoSubtle": true,
+          "hardwareConcurrency": 16,
+          "hasSharedArrayBuffer": true,
+          "hasGpu": true,
+          "hasOffscreenCanvas": true,
+          "hasCreateImageBitmap": true,
+          "storage": {
+            "quota": 10737418240,
+            "usage": 0,
+            "usageDetails": {}
+          },
+          "cacheNames": []
+        },
+        "sources": {
+          "mjs": "/vendor/ort-1.31.1/ort-wasm-simd-threaded.asyncify.mjs",
+          "wasm": "/vendor/ort-1.31.1/ort-wasm-simd-threaded.asyncify.wasm",
+          "model": "/model/model_fp16.onnx"
+        },
+        "files": [
+          {
+            "role": "mjs",
+            "src": "/vendor/ort-1.31.1/ort-wasm-simd-threaded.asyncify.mjs",
+            "expectedSha256": "59cf781530e1a16df2a291d78798e3ec1152467edaec402d6f9599d85047c302",
+            "cacheName": "qa-p1-cache-1.31.1",
+            "cacheMode": "cache-first",
+            "status": 200,
+            "fetchMs": 3.2549999989569187,
+            "bytes": 53457,
+            "source": "network",
+            "hashMs": 0.14499999955296516,
+            "sha256": "59cf781530e1a16df2a291d78798e3ec1152467edaec402d6f9599d85047c302",
+            "integrityOk": true,
+            "cacheWriteMs": 1.074999999254942,
+            "cached": true,
+            "hasBuf": true,
+            "blobBytes": 53457
+          },
+          {
+            "role": "wasm",
+            "src": "/vendor/ort-1.31.1/ort-wasm-simd-threaded.asyncify.wasm",
+            "expectedSha256": "ca319e9539cd0f1e291cf56074760121eaf39650f5dbf84b6e52c07f4b2944ec",
+            "cacheName": "qa-p1-cache-1.31.1",
+            "cacheMode": "cache-first",
+            "status": 200,
+            "fetchMs": 64.24500000104308,
+            "bytes": 28747738,
+            "source": "network",
+            "hashMs": 20.47499999962747,
+            "sha256": "ca319e9539cd0f1e291cf56074760121eaf39650f5dbf84b6e52c07f4b2944ec",
+            "integrityOk": true,
+            "cacheWriteMs": 63.72000000067055,
+            "cached": true,
+            "hasBuf": true,
+            "blobBytes": 28747738
+          },
+          {
+            "role": "model",
+            "src": "/model/model_fp16.onnx",
+            "expectedSha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+            "cacheName": "qa-p1-cache-1.31.1",
+            "cacheMode": "cache-first",
+            "status": 200,
+            "fetchMs": 227.67999999970198,
+            "bytes": 98451949,
+            "source": "network",
+            "hashMs": 78.65499999932945,
+            "sha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+            "integrityOk": true,
+            "cacheWriteMs": 198.23000000044703,
+            "cached": true,
+            "hasBuf": true,
+            "blobBytes": 98451949
+          }
+        ],
+        "timings": {
+          "importMs": 7.134999999776483,
+          "sessionCreateMs": 11794.640000000596,
+          "modelAndCreateToNowMs": 12525.390000000596,
+          "inputMs": 65.125,
+          "runMs": 2504.1699999999255,
+          "totalMs": 15135.140000000596
+        },
+        "config": {
+          "entryUrl": "/vendor/ort-1.31.1/ort.webgpu.bundle.min.mjs",
+          "ep": "wasm",
+          "wasmPathsMode": "blob",
+          "cacheMode": "cache-first",
+          "cacheName": "qa-p1-cache-1.31.1",
+          "numThreads": "auto",
+          "cacheModel": true,
+          "imageUrl": "/og.png"
+        },
+        "webgpuProbe": {
+          "hasGpu": true,
+          "withDevice": false,
+          "adapterMs": 23.559999998658895,
+          "adapter": {
+            "info": {
+              "vendor": "nvidia",
+              "architecture": "ampere",
+              "device": "",
+              "description": "",
+              "subgroupMinSize": 32,
+              "subgroupMaxSize": 32
+            },
+            "isFallbackAdapter": null,
+            "featureCount": 19,
+            "features": [
+              "depth32float-stencil8",
+              "rg11b10ufloat-renderable",
+              "bgra8unorm-storage",
+              "texture-formats-tier1",
+              "texture-compression-bc",
+              "dual-source-blending",
+              "core-features-and-limits",
+              "float32-filterable",
+              "indirect-first-instance",
+              "float32-blendable",
+              "depth-clip-control",
+              "texture-compression-bc-sliced-3d",
+              "texture-formats-tier2",
+              "clip-distances",
+              "timestamp-query",
+              "shader-f16",
+              "primitive-index",
+              "texture-component-swizzle",
+              "subgroups"
+            ],
+            "limits": {
+              "maxTextureDimension2D": 16384,
+              "maxBufferSize": 2147483648,
+              "maxComputeWorkgroupsPerDimension": 65535,
+              "maxComputeInvocationsPerWorkgroup": 1024,
+              "maxComputeWorkgroupSizeX": 1024
+            }
+          },
+          "fallbackAdapter": null
+        },
+        "blobUrls": {
+          "mjs": "blob:http://127.0.0.1:4174/c4c7c9bd-431d-4604-be4e-0c3e1ea89aa3",
+          "wasm": "blob:http://127.0.0.1:4174/dc35425f-f842-4fd9-9649-14ed9cde318d"
+        },
+        "ort": {
+          "version": "1.31.1",
+          "hasInferenceSession": true,
+          "hasTensor": true
+        },
+        "requestedThreads": 4,
+        "appliedWasmPaths": {
+          "mjs": "blob:http://127.0.0.1:4174/c4c7c9bd-431d-4604-be4e-0c3e1ea89aa3",
+          "wasm": "blob:http://127.0.0.1:4174/dc35425f-f842-4fd9-9649-14ed9cde318d"
+        },
+        "backend": "wasm",
+        "createError": null,
+        "session": {
+          "backend": "wasm",
+          "webgpuRequested": false,
+          "createError": null,
+          "webgpuDeviceSet": false,
+          "webgpuAdapterSet": false,
+          "adapter": null,
+          "wasmThreadsEffective": 4,
+          "wasmProxy": false
+        },
+        "gpuStats": {
+          "requestAdapterCalls": 0,
+          "requestDeviceCalls": 0,
+          "adapters": [],
+          "devices": 0,
+          "errors": [],
+          "patchedRequestAdapter": true,
+          "patchedRequestDevice": true
+        },
+        "workerStats": {
+          "created": [
+            {
+              "t": 739,
+              "url": "blob:http://127.0.0.1:4174/c4c7c9bd-431d-4604-be4e-0c3e1ea89aa3",
+              "name": "em-pthread",
+              "type": "module"
+            },
+            {
+              "t": 739,
+              "url": "blob:http://127.0.0.1:4174/c4c7c9bd-431d-4604-be4e-0c3e1ea89aa3",
+              "name": "em-pthread",
+              "type": "module"
+            },
+            {
+              "t": 739,
+              "url": "blob:http://127.0.0.1:4174/c4c7c9bd-431d-4604-be4e-0c3e1ea89aa3",
+              "name": "em-pthread",
+              "type": "module"
+            }
+          ],
+          "errors": [],
+          "closed": [],
+          "instrumentError": "TypeError: Cannot assign to read only property 'prototype' of function 'class extends OrigWorker {\n    constructor(url, options) {\n      super(url, options);\n      const rec = { t: Ma...<omitted>... }'"
+        },
+        "input": {
+          "imageUrl": "/og.png",
+          "sourceWidth": 3984,
+          "sourceHeight": 2442,
+          "tensorSize": 786432
+        },
+        "output": {
+          "names": [
+            "output_image"
+          ],
+          "name": "output_image",
+          "type": "float32",
+          "dims": [
+            1,
+            1,
+            512,
+            512
+          ],
+          "dataCtor": "Float32Array",
+          "length": 262144,
+          "isFloat32Array": true,
+          "isExpectedLength": true,
+          "stats": {
+            "length": 262144,
+            "min": -26.079191207885742,
+            "max": 17.245037078857422,
+            "mean": 7.424852077104589,
+            "finite": 262144,
+            "nonFinite": 0,
+            "alphaMean255": 190.24012111487212,
+            "alphaMin255": 1.2036254063872762e-9,
+            "alphaMax255": 254.99999173741915,
+            "first8": [
+              -10.971083641052246,
+              -11.782246589660645,
+              -12.132596015930176,
+              -12.421977996826172,
+              -12.706306457519531,
+              -12.64608383178711,
+              -12.576239585876465,
+              -12.509222984313965
+            ],
+            "middle4": [
+              -14.065169334411621,
+              -13.761506080627441,
+              -13.071305274963379,
+              -13.20537281036377
+            ]
+          }
+        },
+        "ok": true,
+        "console": [],
+        "consoleStats": {
+          "total": 0,
+          "webgpuValidationErrors": 0,
+          "firstValidationError": null
+        },
+        "finishedAt": "2026-12-31T04:41:29.173Z",
+        "logs": [
+          {
+            "t": 466,
+            "stage": "start",
+            "data": {
+              "entryUrl": "/vendor/ort-1.31.1/ort.webgpu.bundle.min.mjs",
+              "ep": "wasm",
+              "wasmPathsMode": "blob",
+              "cacheMode": "cache-first",
+              "cacheName": "qa-p1-cache-1.31.1",
+              "numThreads": "auto",
+              "cacheModel": true,
+              "imageUrl": "/og.png"
+            }
+          },
+          {
+            "t": 495,
+            "stage": "fetched",
+            "data": {
+              "role": "mjs",
+              "bytes": 53457,
+              "sha256": "59cf781530e1a16df2a291d78798e3ec1152467edaec402d6f9599d85047c302",
+              "fetchMs": 3,
+              "hashMs": 0,
+              "cacheWriteMs": 1
+            }
+          },
+          {
+            "t": 651,
+            "stage": "fetched",
+            "data": {
+              "role": "wasm",
+              "bytes": 28747738,
+              "sha256": "ca319e9539cd0f1e291cf56074760121eaf39650f5dbf84b6e52c07f4b2944ec",
+              "fetchMs": 64,
+              "hashMs": 20,
+              "cacheWriteMs": 64
+            }
+          },
+          {
+            "t": 1196,
+            "stage": "fetched",
+            "data": {
+              "role": "model",
+              "bytes": 98451949,
+              "sha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+              "fetchMs": 228,
+              "hashMs": 79,
+              "cacheWriteMs": 198
+            }
+          }
+        ]
+      },
+      "evaluateMs": 15146,
+      "elapsedMs": 15608,
+      "requests": [
+        {
+          "t": 48664,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4174/harness.js",
+          "resourceType": "script"
+        },
+        {
+          "t": 48671,
+          "kind": "response",
+          "url": "http://127.0.0.1:4174/harness.js",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        },
+        {
+          "t": 49111,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "resourceType": "script"
+        },
+        {
+          "t": 49115,
+          "kind": "response",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        },
+        {
+          "t": 49310,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4174/model/model_fp16.onnx",
+          "resourceType": "fetch"
+        },
+        {
+          "t": 49313,
+          "kind": "response",
+          "url": "http://127.0.0.1:4174/model/model_fp16.onnx",
+          "status": 200,
+          "resourceType": "fetch",
+          "fromSW": false
+        },
+        {
+          "t": 61643,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4174/og.png",
+          "resourceType": "fetch"
+        },
+        {
+          "t": 61647,
+          "kind": "response",
+          "url": "http://127.0.0.1:4174/og.png",
+          "status": 200,
+          "resourceType": "fetch",
+          "fromSW": false
+        }
+      ],
+      "console": [
+        {
+          "t": 48994,
+          "type": "warning",
+          "text": "The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127",
+          "url": "",
+          "line": 4
+        },
+        {
+          "t": 49109,
+          "type": "warning",
+          "text": "No available adapters.",
+          "url": "http://127.0.0.1:4174/",
+          "line": 0
+        }
+      ],
+      "pageErrors": [],
+      "workers": [
+        {
+          "t": 49114,
+          "url": "http://127.0.0.1:4174/worker.mjs"
+        },
+        {
+          "t": 49896,
+          "url": "blob:http://127.0.0.1:4174/c4c7c9bd-431d-4604-be4e-0c3e1ea89aa3"
+        },
+        {
+          "t": 49897,
+          "url": "blob:http://127.0.0.1:4174/c4c7c9bd-431d-4604-be4e-0c3e1ea89aa3"
+        },
+        {
+          "t": 49897,
+          "url": "blob:http://127.0.0.1:4174/c4c7c9bd-431d-4604-be4e-0c3e1ea89aa3"
+        }
+      ]
+    },
+    {
+      "id": "ort-new-1.31.1-wasm-1thread-isolated",
+      "suite": "new",
+      "base": "isolated",
+      "pageEnv": {
+        "href": "http://127.0.0.1:4174/",
+        "origin": "http://127.0.0.1:4174",
+        "secureContext": true,
+        "crossOriginIsolated": true,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+        "hardwareConcurrency": 16,
+        "hasGpu": true,
+        "deviceMemory": 32,
+        "adapter": {
+          "info": {
+            "vendor": "nvidia",
+            "architecture": "ampere",
+            "device": "",
+            "description": ""
+          },
+          "isFallbackAdapter": null,
+          "features": [
+            "depth32float-stencil8",
+            "rg11b10ufloat-renderable",
+            "texture-formats-tier1",
+            "bgra8unorm-storage",
+            "texture-compression-bc",
+            "dual-source-blending",
+            "core-features-and-limits",
+            "float32-filterable",
+            "indirect-first-instance",
+            "float32-blendable"
+          ]
+        },
+        "device": {
+          "ok": true,
+          "label": ""
+        },
+        "fallbackAdapter": null
+      },
+      "config": {
+        "wasmPathsMode": "blob",
+        "cacheMode": "network",
+        "cacheModel": false,
+        "ep": "wasm",
+        "numThreads": 1,
+        "runInference": true,
+        "sources": {
+          "mjs": "/vendor/ort-1.31.1/ort-wasm-simd-threaded.asyncify.mjs",
+          "wasm": "/vendor/ort-1.31.1/ort-wasm-simd-threaded.asyncify.wasm",
+          "model": "/model/model_fp16.onnx"
+        },
+        "expectedSha256": {
+          "mjs": "59cf781530e1a16df2a291d78798e3ec1152467edaec402d6f9599d85047c302",
+          "wasm": "ca319e9539cd0f1e291cf56074760121eaf39650f5dbf84b6e52c07f4b2944ec",
+          "model": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81"
+        },
+        "entryUrl": "/vendor/ort-1.31.1/ort.webgpu.bundle.min.mjs"
+      },
+      "result": {
+        "mode": "ort",
+        "env": {
+          "origin": "http://127.0.0.1:4174",
+          "href": "http://127.0.0.1:4174/worker.mjs",
+          "workerName": "qa-ort-worker",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "secureContext": true,
+          "crossOriginIsolated": true,
+          "hasCaches": true,
+          "hasCryptoSubtle": true,
+          "hardwareConcurrency": 16,
+          "hasSharedArrayBuffer": true,
+          "hasGpu": true,
+          "hasOffscreenCanvas": true,
+          "hasCreateImageBitmap": true,
+          "storage": {
+            "quota": 10864673389,
+            "usage": 127255149,
+            "usageDetails": {
+              "caches": 127255149
+            }
+          },
+          "cacheNames": [
+            "qa-p1-cache-1.31.1"
+          ]
+        },
+        "sources": {
+          "mjs": "/vendor/ort-1.31.1/ort-wasm-simd-threaded.asyncify.mjs",
+          "wasm": "/vendor/ort-1.31.1/ort-wasm-simd-threaded.asyncify.wasm",
+          "model": "/model/model_fp16.onnx"
+        },
+        "files": [
+          {
+            "role": "mjs",
+            "src": "/vendor/ort-1.31.1/ort-wasm-simd-threaded.asyncify.mjs",
+            "expectedSha256": "59cf781530e1a16df2a291d78798e3ec1152467edaec402d6f9599d85047c302",
+            "cacheName": null,
+            "cacheMode": "network",
+            "status": 200,
+            "fetchMs": 2.6450000014156103,
+            "bytes": 53457,
+            "source": "network",
+            "hashMs": 0.15000000037252903,
+            "sha256": "59cf781530e1a16df2a291d78798e3ec1152467edaec402d6f9599d85047c302",
+            "integrityOk": true,
+            "hasBuf": true,
+            "blobBytes": 53457
+          },
+          {
+            "role": "wasm",
+            "src": "/vendor/ort-1.31.1/ort-wasm-simd-threaded.asyncify.wasm",
+            "expectedSha256": "ca319e9539cd0f1e291cf56074760121eaf39650f5dbf84b6e52c07f4b2944ec",
+            "cacheName": null,
+            "cacheMode": "network",
+            "status": 200,
+            "fetchMs": 64.45999999903142,
+            "bytes": 28747738,
+            "source": "network",
+            "hashMs": 20.52000000141561,
+            "sha256": "ca319e9539cd0f1e291cf56074760121eaf39650f5dbf84b6e52c07f4b2944ec",
+            "integrityOk": true,
+            "hasBuf": true,
+            "blobBytes": 28747738
+          },
+          {
+            "role": "model",
+            "src": "/model/model_fp16.onnx",
+            "expectedSha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+            "cacheName": null,
+            "cacheMode": "network",
+            "status": 200,
+            "fetchMs": 201.9249999988824,
+            "bytes": 98451949,
+            "source": "network",
+            "hashMs": 78.16499999910593,
+            "sha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+            "integrityOk": true,
+            "hasBuf": true,
+            "blobBytes": 98451949
+          }
+        ],
+        "timings": {
+          "importMs": 6.369999999180436,
+          "sessionCreateMs": 11634.259999999776,
+          "modelAndCreateToNowMs": 12064.584999999031,
+          "inputMs": 55.41000000014901,
+          "runMs": 6540.144999999553,
+          "totalMs": 18701.18999999948
+        },
+        "config": {
+          "entryUrl": "/vendor/ort-1.31.1/ort.webgpu.bundle.min.mjs",
+          "ep": "wasm",
+          "wasmPathsMode": "blob",
+          "cacheMode": "network",
+          "cacheName": null,
+          "numThreads": 1,
+          "cacheModel": false,
+          "imageUrl": "/og.png"
+        },
+        "webgpuProbe": {
+          "hasGpu": true,
+          "withDevice": false,
+          "adapterMs": 22.72499999962747,
+          "adapter": {
+            "info": {
+              "vendor": "nvidia",
+              "architecture": "ampere",
+              "device": "",
+              "description": "",
+              "subgroupMinSize": 32,
+              "subgroupMaxSize": 32
+            },
+            "isFallbackAdapter": null,
+            "featureCount": 19,
+            "features": [
+              "depth32float-stencil8",
+              "rg11b10ufloat-renderable",
+              "bgra8unorm-storage",
+              "texture-formats-tier1",
+              "texture-compression-bc",
+              "dual-source-blending",
+              "core-features-and-limits",
+              "float32-filterable",
+              "indirect-first-instance",
+              "float32-blendable",
+              "depth-clip-control",
+              "texture-compression-bc-sliced-3d",
+              "texture-formats-tier2",
+              "clip-distances",
+              "timestamp-query",
+              "shader-f16",
+              "primitive-index",
+              "texture-component-swizzle",
+              "subgroups"
+            ],
+            "limits": {
+              "maxTextureDimension2D": 16384,
+              "maxBufferSize": 2147483648,
+              "maxComputeWorkgroupsPerDimension": 65535,
+              "maxComputeInvocationsPerWorkgroup": 1024,
+              "maxComputeWorkgroupSizeX": 1024
+            }
+          },
+          "fallbackAdapter": null
+        },
+        "blobUrls": {
+          "mjs": "blob:http://127.0.0.1:4174/8cb05714-02cc-4c28-9528-042faaeb4a8f",
+          "wasm": "blob:http://127.0.0.1:4174/b0437f48-c6ba-4938-b882-c82866770a8f"
+        },
+        "ort": {
+          "version": "1.31.1",
+          "hasInferenceSession": true,
+          "hasTensor": true
+        },
+        "requestedThreads": 1,
+        "appliedWasmPaths": {
+          "mjs": "blob:http://127.0.0.1:4174/8cb05714-02cc-4c28-9528-042faaeb4a8f",
+          "wasm": "blob:http://127.0.0.1:4174/b0437f48-c6ba-4938-b882-c82866770a8f"
+        },
+        "backend": "wasm",
+        "createError": null,
+        "session": {
+          "backend": "wasm",
+          "webgpuRequested": false,
+          "createError": null,
+          "webgpuDeviceSet": false,
+          "webgpuAdapterSet": false,
+          "adapter": null,
+          "wasmThreadsEffective": 1,
+          "wasmProxy": false
+        },
+        "gpuStats": {
+          "requestAdapterCalls": 0,
+          "requestDeviceCalls": 0,
+          "adapters": [],
+          "devices": 0,
+          "errors": [],
+          "patchedRequestAdapter": true,
+          "patchedRequestDevice": true
+        },
+        "workerStats": {
+          "created": [],
+          "errors": [],
+          "closed": [],
+          "instrumentError": "TypeError: Cannot assign to read only property 'prototype' of function 'class extends OrigWorker {\n    constructor(url, options) {\n      super(url, options);\n      const rec = { t: Ma...<omitted>... }'"
+        },
+        "input": {
+          "imageUrl": "/og.png",
+          "sourceWidth": 3984,
+          "sourceHeight": 2442,
+          "tensorSize": 786432
+        },
+        "output": {
+          "names": [
+            "output_image"
+          ],
+          "name": "output_image",
+          "type": "float32",
+          "dims": [
+            1,
+            1,
+            512,
+            512
+          ],
+          "dataCtor": "Float32Array",
+          "length": 262144,
+          "isFloat32Array": true,
+          "isExpectedLength": true,
+          "stats": {
+            "length": 262144,
+            "min": -26.079805374145508,
+            "max": 17.24376678466797,
+            "mean": 7.4248603556305,
+            "finite": 262144,
+            "nonFinite": 0,
+            "alphaMean255": 190.24013504511868,
+            "alphaMin255": 1.2028864072306832e-9,
+            "alphaMax255": 254.99999172691656,
+            "first8": [
+              -10.971323013305664,
+              -11.78242301940918,
+              -12.13271427154541,
+              -12.42203140258789,
+              -12.706295013427734,
+              -12.646064758300781,
+              -12.576212882995605,
+              -12.509194374084473
+            ],
+            "middle4": [
+              -14.06489086151123,
+              -13.76114559173584,
+              -13.071167945861816,
+              -13.205185890197754
+            ]
+          }
+        },
+        "ok": true,
+        "console": [],
+        "consoleStats": {
+          "total": 0,
+          "webgpuValidationErrors": 0,
+          "firstValidationError": null
+        },
+        "finishedAt": "2026-12-31T04:41:48.353Z",
+        "logs": [
+          {
+            "t": 473,
+            "stage": "start",
+            "data": {
+              "entryUrl": "/vendor/ort-1.31.1/ort.webgpu.bundle.min.mjs",
+              "ep": "wasm",
+              "wasmPathsMode": "blob",
+              "cacheMode": "network",
+              "cacheName": null,
+              "numThreads": 1,
+              "cacheModel": false,
+              "imageUrl": "/og.png"
+            }
+          },
+          {
+            "t": 499,
+            "stage": "fetched",
+            "data": {
+              "role": "mjs",
+              "bytes": 53457,
+              "sha256": "59cf781530e1a16df2a291d78798e3ec1152467edaec402d6f9599d85047c302",
+              "fetchMs": 3,
+              "hashMs": 0,
+              "cacheWriteMs": 0
+            }
+          },
+          {
+            "t": 591,
+            "stage": "fetched",
+            "data": {
+              "role": "wasm",
+              "bytes": 28747738,
+              "sha256": "ca319e9539cd0f1e291cf56074760121eaf39650f5dbf84b6e52c07f4b2944ec",
+              "fetchMs": 64,
+              "hashMs": 21,
+              "cacheWriteMs": 0
+            }
+          },
+          {
+            "t": 902,
+            "stage": "fetched",
+            "data": {
+              "role": "model",
+              "bytes": 98451949,
+              "sha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+              "fetchMs": 202,
+              "hashMs": 78,
+              "cacheWriteMs": 0
+            }
+          }
+        ]
+      },
+      "evaluateMs": 18713,
+      "elapsedMs": 19180,
+      "requests": [
+        {
+          "t": 64272,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4174/harness.js",
+          "resourceType": "script"
+        },
+        {
+          "t": 64279,
+          "kind": "response",
+          "url": "http://127.0.0.1:4174/harness.js",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        },
+        {
+          "t": 64725,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "resourceType": "script"
+        },
+        {
+          "t": 64729,
+          "kind": "response",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        },
+        {
+          "t": 64859,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4174/model/model_fp16.onnx",
+          "resourceType": "fetch"
+        },
+        {
+          "t": 64859,
+          "kind": "response",
+          "url": "http://127.0.0.1:4174/model/model_fp16.onnx",
+          "status": 200,
+          "resourceType": "fetch",
+          "fromSW": false
+        },
+        {
+          "t": 76796,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4174/og.png",
+          "resourceType": "fetch"
+        },
+        {
+          "t": 76798,
+          "kind": "response",
+          "url": "http://127.0.0.1:4174/og.png",
+          "status": 200,
+          "resourceType": "fetch",
+          "fromSW": false
+        },
+        {
+          "t": 83460,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4173/harness.js",
+          "resourceType": "script"
+        },
+        {
+          "t": 83461,
+          "kind": "response",
+          "url": "http://127.0.0.1:4173/harness.js",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        },
+        {
+          "t": 83570,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4174/harness.js",
+          "resourceType": "script"
+        },
+        {
+          "t": 83584,
+          "kind": "response",
+          "url": "http://127.0.0.1:4174/harness.js",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        }
+      ],
+      "console": [
+        {
+          "t": 64603,
+          "type": "warning",
+          "text": "The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127",
+          "url": "",
+          "line": 4
+        },
+        {
+          "t": 64722,
+          "type": "warning",
+          "text": "No available adapters.",
+          "url": "http://127.0.0.1:4174/",
+          "line": 0
+        },
+        {
+          "t": 83492,
+          "type": "warning",
+          "text": "The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127",
+          "url": "",
+          "line": 4
+        },
+        {
+          "t": 83547,
+          "type": "warning",
+          "text": "No available adapters.",
+          "url": "http://127.0.0.1:4173/",
+          "line": 0
+        },
+        {
+          "t": 83600,
+          "type": "warning",
+          "text": "The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127",
+          "url": "",
+          "line": 4
+        },
+        {
+          "t": 83653,
+          "type": "warning",
+          "text": "No available adapters.",
+          "url": "http://127.0.0.1:4174/",
+          "line": 0
+        }
+      ],
+      "pageErrors": [],
+      "workers": [
+        {
+          "t": 64728,
+          "url": "http://127.0.0.1:4174/worker.mjs"
+        }
+      ]
+    }
+  ],
+  "pageEnvPlain": {
+    "href": "http://127.0.0.1:4173/",
+    "origin": "http://127.0.0.1:4173",
+    "secureContext": true,
+    "crossOriginIsolated": false,
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "hardwareConcurrency": 16,
+    "hasGpu": true,
+    "deviceMemory": 32,
+    "adapter": {
+      "info": {
+        "vendor": "nvidia",
+        "architecture": "ampere",
+        "device": "",
+        "description": ""
+      },
+      "isFallbackAdapter": null,
+      "features": [
+        "depth32float-stencil8",
+        "rg11b10ufloat-renderable",
+        "bgra8unorm-storage",
+        "texture-formats-tier1",
+        "texture-compression-bc",
+        "dual-source-blending",
+        "core-features-and-limits",
+        "float32-filterable",
+        "indirect-first-instance",
+        "float32-blendable"
+      ]
+    },
+    "device": {
+      "ok": true,
+      "label": ""
+    },
+    "fallbackAdapter": null
+  },
+  "cachesPlain": [],
+  "pageEnvIsolated": {
+    "href": "http://127.0.0.1:4174/",
+    "origin": "http://127.0.0.1:4174",
+    "secureContext": true,
+    "crossOriginIsolated": true,
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "hardwareConcurrency": 16,
+    "hasGpu": true,
+    "deviceMemory": 32,
+    "adapter": {
+      "info": {
+        "vendor": "nvidia",
+        "architecture": "ampere",
+        "device": "",
+        "description": ""
+      },
+      "isFallbackAdapter": null,
+      "features": [
+        "depth32float-stencil8",
+        "rg11b10ufloat-renderable",
+        "bgra8unorm-storage",
+        "texture-formats-tier1",
+        "texture-compression-bc",
+        "dual-source-blending",
+        "core-features-and-limits",
+        "float32-filterable",
+        "indirect-first-instance",
+        "float32-blendable"
+      ]
+    },
+    "device": {
+      "ok": true,
+      "label": ""
+    },
+    "fallbackAdapter": null
+  }
+}

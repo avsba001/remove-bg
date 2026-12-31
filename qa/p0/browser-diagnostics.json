@@ -1,0 +1,75 @@
+{
+  "at": "2026-12-31T04:35:45.969Z",
+  "note": "Diagnostic fetches issued by QA script after the app flow, NOT by the application.",
+  "result": {
+    "hfModelDirect": {
+      "elapsedMs": 21215,
+      "resolved": false,
+      "errorName": "TypeError",
+      "errorMessage": "Failed to fetch",
+      "abortedByTest": false
+    },
+    "jsdelivrWasm": {
+      "elapsedMs": 192,
+      "resolved": true,
+      "status": 206,
+      "type": "cors",
+      "bytes": 1024,
+      "contentRange": "bytes 0-1023/23013109",
+      "contentType": "application/wasm",
+      "magic": "00 61 73 6d 01 00 00 00"
+    },
+    "hfMirrorRange": {
+      "elapsedMs": 488,
+      "errorName": "TypeError",
+      "errorMessage": "Failed to fetch"
+    }
+  },
+  "requests": [
+    {
+      "ms": 101044,
+      "url": "https://huggingface.co/shozebDev/birefnet-lite-512-onnx/resolve/a1ef059c89d8982b4b5f801915024d8e2d55ea87/onnx/model_fp16.onnx",
+      "resourceType": "fetch",
+      "failure": "net::ERR_CONNECTION_TIMED_OUT",
+      "failedMs": 122258
+    },
+    {
+      "ms": 122259,
+      "url": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.wasm",
+      "resourceType": "fetch",
+      "status": 206,
+      "contentType": "application/wasm",
+      "contentLength": "1024",
+      "responseMs": 122450
+    },
+    {
+      "ms": 122451,
+      "url": "https://hf-mirror.com/shozebDev/birefnet-lite-512-onnx/resolve/a1ef059c89d8982b4b5f801915024d8e2d55ea87/onnx/model_fp16.onnx",
+      "resourceType": "fetch",
+      "failure": "net::ERR_FAILED",
+      "failedMs": 122938
+    }
+  ],
+  "cdp": [
+    {
+      "ms": 101044,
+      "url": "https://huggingface.co/shozebDev/birefnet-lite-512-onnx/resolve/a1ef059c89d8982b4b5f801915024d8e2d55ea87/onnx/model_fp16.onnx",
+      "errorText": "net::ERR_CONNECTION_TIMED_OUT",
+      "canceled": false,
+      "failedMs": 122259
+    },
+    {
+      "ms": 122259,
+      "url": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.wasm",
+      "status": 206,
+      "headers": {
+        "content-type": "application/wasm",
+        "content-range": "bytes 0-1023/23013109"
+      }
+    },
+    {
+      "ms": 122451,
+      "url": "https://hf-mirror.com/shozebDev/birefnet-lite-512-onnx/resolve/a1ef059c89d8982b4b5f801915024d8e2d55ea87/onnx/model_fp16.onnx"
+    }
+  ]
+}

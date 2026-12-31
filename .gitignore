@@ -29,6 +29,16 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
+# generated ORT runtime chunks (rebuilt from node_modules by scripts/prepare-runtime.mjs)
+/public/ort/birefnet/*/
+
+# QA-only vendored packages and temporary captures
+/qa/prototype/vendor/
+/qa/chrome-profile*/
+/qa/logs/
+/qa/results/
+/qa/*.new.md
+
 # env files (can opt-in for committing if needed)
 .env*
 

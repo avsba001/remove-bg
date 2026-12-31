@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>P1 ORT runtime cache / WebGPU prototype</title>
+  <style>
+    body { font-family: ui-monospace, Consolas, monospace; margin: 24px; background: #111; color: #ddd; }
+    button { font: inherit; padding: 8px 14px; cursor: pointer; }
+    pre { white-space: pre-wrap; word-break: break-word; background: #1c1c1c; padding: 16px; border-radius: 8px; max-height: 70vh; overflow: auto; }
+    .hint { color: #9a9; }
+  </style>
+</head>
+<body>
+  <h1>P1：ORT 运行库缓存与 WebGPU 原型</h1>
+  <p class="hint">由 Playwright 驱动；也可点击按钮手动跑默认场景（blob + Cache Storage + WebGPU→WASM fallback + 真实模型推理）。</p>
+  <p><button id="run-default">运行默认场景</button> <span id="status"></span></p>
+  <pre id="out">ready</pre>
+  <script type="module" src="/harness.js"></script>
+</body>
+</html>

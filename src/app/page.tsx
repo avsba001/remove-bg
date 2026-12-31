@@ -9,11 +9,18 @@ import { ProcessingLoader } from "@/components/ProcessingLoader";
 import { ImageCompareResult } from "@/components/ImageCompareResult";
 import { ProcessingError } from "@/components/ProcessingError";
 import { processImageBackground } from "@/lib/backgroundRemoval";
-
-import { runBiRefNet } from "@/lib/birefnet";
+import { BiRefNetError, disposeBiRefNet, runBiRefNet } from "@/lib/birefnet";
+import { clearBiRefNetCache } from "@/lib/birefnet.cache";
+import { BIREFNET_ASSET_BYTES } from "@/lib/birefnet.config";
+import type {
+  BiRefNetDiagnostics,
+  BiRefNetProgress,
+  BiRefNetRunFailure,
+} from "@/lib/birefnet.types";
 
 const labels = { imgly: "IMG.LY", birefnet: "BiRefNet Lite FP16" };
 type Engine = keyof typeof labels;
+const firstDownloadMb = Math.round(BIREFNET_ASSET_BYTES / 1_000_000);
 
 export default function Home() {
   const [engine, setEngine] = useState<Engine>("imgly");
@@ -22,10 +29,19 @@ export default function Home() {
   const [results, setResults] = useState<Partial<Record<Engine, string>>>({});
   const [isLoading, setIsLoading] = useState(false);
   const [compare, setCompare] = useState(false);
+  const [progress, setProgress] = useState<BiRefNetProgress | null>(null);
+  const [diagnostics, setDiagnostics] = useState<
+    Partial<Record<Engine, BiRefNetDiagnostics>>
+  >({});
+  const [failures, setFailures] = useState<
+    Partial<Record<Engine, BiRefNetRunFailure>>
+  >({});
+  const [clearingCache, setClearingCache] = useState(false);
   const active = useRef<AbortController | null>(null);
   const urls = useRef(new Set<string>());
   const processedImage = results[engine];
   const other = engine === "imgly" ? "birefnet" : "imgly";
+  const failure = failures[engine];
 
   const clear = () => {
     active.current?.abort();
@@ -33,26 +49,78 @@ export default function Home() {
     urls.current.clear();
   };
   useEffect(() => clear, []);
+  useEffect(() => {
+    const onPageHide = () => {
+      active.current?.abort();
+      disposeBiRefNet();
+    };
+    window.addEventListener("pagehide", onPageHide);
+    return () => {
+      window.removeEventListener("pagehide", onPageHide);
+      disposeBiRefNet();
+    };
+  }, []);
 
   const processFile = async (file: File, target: Engine) => {
     const task = new AbortController();
     active.current = task;
     setIsLoading(true);
+    setProgress(
+      target === "birefnet"
+        ? { stage: "download", receivedBytes: 0, detail: "准备资源" }
+        : null,
+    );
+    setFailures((prev) => {
+      if (!(target in prev)) return prev;
+      const next = { ...prev };
+      delete next[target];
+      return next;
+    });
     try {
-      const url =
-        target === "imgly"
-          ? await processImageBackground(file)
-          : await runBiRefNet(file, task.signal);
+      let url: string;
+      if (target === "imgly") {
+        url = await processImageBackground(file);
+      } else {
+        const result = await runBiRefNet(file, {
+          signal: task.signal,
+          onProgress: (next) => {
+            if (!task.signal.aborted) setProgress(next);
+          },
+        });
+        url = result.url;
+        setDiagnostics((prev) => ({ ...prev, [target]: result.diagnostics }));
+      }
       if (task.signal.aborted) return URL.revokeObjectURL(url);
       urls.current.add(url);
       setResults((prev) => ({ ...prev, [target]: url }));
     } catch (error) {
       if (!task.signal.aborted) {
         console.error(error);
+        let failure: BiRefNetRunFailure = {
+          message: error instanceof Error ? error.message : "未知错误",
+        };
+        if (error instanceof BiRefNetError) {
+          failure = {
+            stage: error.stage,
+            message: error.message,
+            diagnostics: error.diagnostics,
+          };
+          if (error.diagnostics) {
+            setDiagnostics((prev) => ({
+              ...prev,
+              [target]: error.diagnostics!,
+            }));
+          }
+        }
+        setFailures((prev) => ({ ...prev, [target]: failure }));
         toast.error(labels[target] + " 处理失败，请重试或切换引擎");
       }
     } finally {
-      if (!task.signal.aborted) setIsLoading(false);
+      if (active.current === task) active.current = null;
+      if (!task.signal.aborted) {
+        setIsLoading(false);
+        setProgress(null);
+      }
     }
   };
 
@@ -60,6 +128,9 @@ export default function Home() {
     clear();
     setCompare(false);
     setResults({});
+    setDiagnostics({});
+    setFailures({});
+    setProgress(null);
     setSelectedImage(file);
     const url = file ? URL.createObjectURL(file) : "";
     if (url) urls.current.add(url);
@@ -69,6 +140,33 @@ export default function Home() {
   };
 
   const resetSelection = () => handleFileChange(null);
+
+  const handleCancel = () => {
+    active.current?.abort();
+    active.current = null;
+    setIsLoading(false);
+    setProgress(null);
+    if (results.imgly) setEngine("imgly");
+    else resetSelection();
+  };
+
+  const handleRetry = () => {
+    if (selectedImage) void processFile(selectedImage, engine);
+  };
+
+  const handleClearCache = async () => {
+    setClearingCache(true);
+    try {
+      disposeBiRefNet();
+      await clearBiRefNetCache();
+      toast.success("模型缓存已清除");
+    } catch (error) {
+      console.error(error);
+      toast.error("清除模型缓存失败");
+    } finally {
+      setClearingCache(false);
+    }
+  };
 
   return (
     <div className="mx-auto max-w-3xl px-4">
@@ -100,7 +198,7 @@ export default function Home() {
                   className="flex-1 rounded-lg bg-gray-100 py-2 text-sm font-medium disabled:opacity-70 aria-pressed:bg-blue-600 aria-pressed:text-white"
                   onClick={() => {
                     setEngine(id);
-                    if (selectedImage && !results[id])
+                    if (selectedImage && !results[id] && !failures[id])
                       void processFile(selectedImage, id);
                   }}
                 >
@@ -110,9 +208,27 @@ export default function Home() {
             </div>
             <p className="mt-2 text-center text-xs text-gray-600">
               {engine === "birefnet"
-                ? "首次下载约 98 MB，优先使用 WebGPU"
+                ? `首次约下载 ${firstDownloadMb} MB（模型与运行库），优先使用 WebGPU`
                 : "切换引擎可用同一张图片对比效果"}
             </p>
+            {engine === "birefnet" && (
+              <p className="mt-1 text-center text-xs text-gray-500">
+                模型与运行库会缓存到本机 ·{" "}
+                <button
+                  type="button"
+                  disabled={isLoading || clearingCache}
+                  onClick={() => void handleClearCache()}
+                  className="underline underline-offset-2 hover:text-gray-800 disabled:opacity-50"
+                >
+                  {clearingCache ? "清除中…" : "清除模型缓存"}
+                </button>
+              </p>
+            )}
+            {engine === "birefnet" && (
+              <p className="mt-1 text-center text-xs text-amber-600">
+                处理时内存占用较高，低内存或移动设备建议使用 IMG.LY
+              </p>
+            )}
             {results.imgly && results.birefnet && (
               <label className="mt-3 block text-center text-sm">
                 <input
@@ -132,12 +248,7 @@ export default function Home() {
             {isLoading && engine === "birefnet" && (
               <button
                 className="mt-2 w-full text-sm text-blue-600"
-                onClick={() => {
-                  active.current?.abort();
-                  setIsLoading(false);
-                  if (results.imgly) setEngine("imgly");
-                  else resetSelection();
-                }}
+                onClick={handleCancel}
               >
                 取消处理
               </button>
@@ -149,7 +260,9 @@ export default function Home() {
           ) : (
             <>
               {/* 加载中 */}
-              {isLoading && <ProcessingLoader />}
+              {isLoading && (
+                <ProcessingLoader engine={engine} progress={progress} />
+              )}
 
               {/* 处理结果 */}
               {!isLoading && processedImage && originalUrl && (
@@ -158,6 +271,7 @@ export default function Home() {
                   processedImage={processedImage}
                   fileName={engine + "-" + selectedImage?.name}
                   onReset={resetSelection}
+                  diagnostics={diagnostics[engine]}
                 />
               )}
 
@@ -166,6 +280,10 @@ export default function Home() {
                 <ProcessingError
                   imageUrl={originalUrl}
                   onReset={resetSelection}
+                  onRetry={handleRetry}
+                  message={failure?.message}
+                  stage={failure?.stage}
+                  diagnostics={failure?.diagnostics}
                 />
               )}
             </>

@@ -1,0 +1,1779 @@
+{
+  "generatedAt": "2026-12-31T04:22:43.479Z",
+  "cdpUrl": "http://127.0.0.1:9333",
+  "browserVersion": "159.0.8154.113",
+  "suite": "cache",
+  "scenarios": [
+    {
+      "id": "cache-populate",
+      "suite": "cache",
+      "base": "plain",
+      "pageEnv": {
+        "href": "http://127.0.0.1:4173/",
+        "origin": "http://127.0.0.1:4173",
+        "secureContext": true,
+        "crossOriginIsolated": false,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+        "hardwareConcurrency": 16,
+        "hasGpu": true,
+        "deviceMemory": 32,
+        "adapter": {
+          "info": {
+            "vendor": "nvidia",
+            "architecture": "ampere",
+            "device": "",
+            "description": ""
+          },
+          "isFallbackAdapter": null,
+          "features": [
+            "depth32float-stencil8",
+            "rg11b10ufloat-renderable",
+            "texture-formats-tier1",
+            "bgra8unorm-storage",
+            "texture-compression-bc",
+            "dual-source-blending",
+            "core-features-and-limits",
+            "float32-filterable",
+            "indirect-first-instance",
+            "float32-blendable"
+          ]
+        },
+        "device": {
+          "ok": true,
+          "label": ""
+        },
+        "fallbackAdapter": null
+      },
+      "config": {
+        "mode": "cache",
+        "cacheName": "qa-p1-cache-v1",
+        "cacheMode": "cache-first",
+        "sources": {
+          "mjs": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.mjs",
+          "wasm": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.wasm",
+          "model": "/model/model_fp16.onnx"
+        },
+        "roles": [
+          "mjs",
+          "wasm",
+          "model"
+        ]
+      },
+      "result": {
+        "mode": "cache",
+        "env": {
+          "origin": "http://127.0.0.1:4173",
+          "href": "http://127.0.0.1:4173/worker.mjs",
+          "workerName": "qa-ort-worker",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "secureContext": true,
+          "crossOriginIsolated": false,
+          "hasCaches": true,
+          "hasCryptoSubtle": true,
+          "hardwareConcurrency": 16,
+          "hasSharedArrayBuffer": false,
+          "hasGpu": true,
+          "hasOffscreenCanvas": true,
+          "hasCreateImageBitmap": true,
+          "storage": {
+            "quota": 10737418240,
+            "usage": 0,
+            "usageDetails": {}
+          },
+          "cacheNames": []
+        },
+        "cacheName": "qa-p1-cache-v1",
+        "cacheMode": "cache-first",
+        "sources": {
+          "mjs": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.mjs",
+          "wasm": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.wasm",
+          "model": "/model/model_fp16.onnx"
+        },
+        "files": [
+          {
+            "role": "mjs",
+            "src": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.mjs",
+            "expectedSha256": "2004e7fc76dd246901aaec08a7268cfb9832dcafa9e5a889b7f23f990ffe16ab",
+            "cacheName": "qa-p1-cache-v1",
+            "cacheMode": "cache-first",
+            "status": 200,
+            "fetchMs": 316,
+            "bytes": 49241,
+            "source": "network",
+            "hashMs": 0.19999999925494194,
+            "sha256": "2004e7fc76dd246901aaec08a7268cfb9832dcafa9e5a889b7f23f990ffe16ab",
+            "integrityOk": true,
+            "cacheWriteMs": 1.900000000372529,
+            "cached": true,
+            "totalMs": 319.69999999925494,
+            "readbackBytes": 49241,
+            "readbackSha256": "2004e7fc76dd246901aaec08a7268cfb9832dcafa9e5a889b7f23f990ffe16ab",
+            "readbackOk": true,
+            "hasBuf": true,
+            "blobBytes": 49241
+          },
+          {
+            "role": "wasm",
+            "src": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.wasm",
+            "expectedSha256": "d7de09721a4bbc4f3c8a8b8824da82475189bda7ebcfd9ac83e5b162a7d7d479",
+            "cacheName": "qa-p1-cache-v1",
+            "cacheMode": "cache-first",
+            "status": 200,
+            "fetchMs": 23328,
+            "bytes": 23013109,
+            "source": "network",
+            "hashMs": 29.90000000037253,
+            "sha256": "d7de09721a4bbc4f3c8a8b8824da82475189bda7ebcfd9ac83e5b162a7d7d479",
+            "integrityOk": true,
+            "cacheWriteMs": 79,
+            "cached": true,
+            "totalMs": 23456.199999999255,
+            "readbackBytes": 23013109,
+            "readbackSha256": "d7de09721a4bbc4f3c8a8b8824da82475189bda7ebcfd9ac83e5b162a7d7d479",
+            "readbackOk": true,
+            "hasBuf": true,
+            "blobBytes": 23013109
+          },
+          {
+            "role": "model",
+            "src": "/model/model_fp16.onnx",
+            "expectedSha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+            "cacheName": "qa-p1-cache-v1",
+            "cacheMode": "cache-first",
+            "status": 200,
+            "fetchMs": 669.1999999992549,
+            "bytes": 98451949,
+            "source": "network",
+            "hashMs": 698.6999999992549,
+            "sha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+            "integrityOk": true,
+            "cacheWriteMs": 322.59999999962747,
+            "cached": true,
+            "totalMs": 1819.2000000011176,
+            "readbackBytes": 98451949,
+            "readbackSha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+            "readbackOk": true,
+            "hasBuf": true,
+            "blobBytes": 98451949
+          }
+        ],
+        "storage": {
+          "quota": 10858934932,
+          "usage": 121516692,
+          "usageDetails": {
+            "caches": 121516692
+          }
+        },
+        "snapshot": {
+          "name": "qa-p1-cache-v1",
+          "count": 6,
+          "entries": [
+            {
+              "url": "http://127.0.0.1:4173/__qa-cache/https%3A%2F%2Fcdn.jsdelivr.net%2Fnpm%2Fonnxruntime-web%401.21.0-dev.20250206-d981b153d3%2Fdist%2Fort-wasm-simd-threaded.jsep.mjs",
+              "size": 49241,
+              "kind": "payload",
+              "contentType": "application/javascript"
+            },
+            {
+              "url": "http://127.0.0.1:4173/__qa-cache-meta/https%3A%2F%2Fcdn.jsdelivr.net%2Fnpm%2Fonnxruntime-web%401.21.0-dev.20250206-d981b153d3%2Fdist%2Fort-wasm-simd-threaded.jsep.mjs",
+              "size": 295,
+              "kind": "meta",
+              "contentType": "application/json"
+            },
+            {
+              "url": "http://127.0.0.1:4173/__qa-cache/https%3A%2F%2Fcdn.jsdelivr.net%2Fnpm%2Fonnxruntime-web%401.21.0-dev.20250206-d981b153d3%2Fdist%2Fort-wasm-simd-threaded.jsep.wasm",
+              "size": 23013109,
+              "kind": "payload",
+              "contentType": "application/wasm"
+            },
+            {
+              "url": "http://127.0.0.1:4173/__qa-cache-meta/https%3A%2F%2Fcdn.jsdelivr.net%2Fnpm%2Fonnxruntime-web%401.21.0-dev.20250206-d981b153d3%2Fdist%2Fort-wasm-simd-threaded.jsep.wasm",
+              "size": 294,
+              "kind": "meta",
+              "contentType": "application/json"
+            },
+            {
+              "url": "http://127.0.0.1:4173/__qa-cache/%2Fmodel%2Fmodel_fp16.onnx",
+              "size": 98451949,
+              "kind": "payload",
+              "contentType": "application/octet-stream"
+            },
+            {
+              "url": "http://127.0.0.1:4173/__qa-cache-meta/%2Fmodel%2Fmodel_fp16.onnx",
+              "size": 212,
+              "kind": "meta",
+              "contentType": "application/json"
+            }
+          ]
+        },
+        "ok": true,
+        "console": [],
+        "finishedAt": "2026-12-31T04:23:10.720Z",
+        "logs": [
+          {
+            "t": 755,
+            "stage": "fetched",
+            "data": {
+              "role": "mjs",
+              "bytes": 49241,
+              "sha256": "2004e7fc76dd246901aaec08a7268cfb9832dcafa9e5a889b7f23f990ffe16ab",
+              "fetchMs": 316,
+              "hashMs": 0,
+              "cacheWriteMs": 2
+            }
+          },
+          {
+            "t": 756,
+            "stage": "cache-role-done",
+            "data": {
+              "role": "mjs",
+              "source": "network",
+              "bytes": 49241,
+              "readbackOk": true
+            }
+          },
+          {
+            "t": 24212,
+            "stage": "fetched",
+            "data": {
+              "role": "wasm",
+              "bytes": 23013109,
+              "sha256": "d7de09721a4bbc4f3c8a8b8824da82475189bda7ebcfd9ac83e5b162a7d7d479",
+              "fetchMs": 23328,
+              "hashMs": 30,
+              "cacheWriteMs": 79
+            }
+          },
+          {
+            "t": 24268,
+            "stage": "cache-role-done",
+            "data": {
+              "role": "wasm",
+              "source": "network",
+              "bytes": 23013109,
+              "readbackOk": true
+            }
+          },
+          {
+            "t": 26087,
+            "stage": "fetched",
+            "data": {
+              "role": "model",
+              "bytes": 98451949,
+              "sha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+              "fetchMs": 669,
+              "hashMs": 699,
+              "cacheWriteMs": 323
+            }
+          },
+          {
+            "t": 27156,
+            "stage": "cache-role-done",
+            "data": {
+              "role": "model",
+              "source": "network",
+              "bytes": 98451949,
+              "readbackOk": true
+            }
+          }
+        ]
+      },
+      "evaluateMs": 26818,
+      "elapsedMs": 27244,
+      "requests": [
+        {
+          "t": 17,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4173/harness.js",
+          "resourceType": "script"
+        },
+        {
+          "t": 19,
+          "kind": "response",
+          "url": "http://127.0.0.1:4173/harness.js",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        },
+        {
+          "t": 428,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4173/worker.mjs",
+          "resourceType": "script"
+        },
+        {
+          "t": 435,
+          "kind": "response",
+          "url": "http://127.0.0.1:4173/worker.mjs",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        },
+        {
+          "t": 441,
+          "kind": "request",
+          "method": "GET",
+          "url": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.mjs",
+          "resourceType": "fetch"
+        },
+        {
+          "t": 636,
+          "kind": "response",
+          "url": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.mjs",
+          "status": 200,
+          "resourceType": "fetch",
+          "fromSW": false
+        },
+        {
+          "t": 761,
+          "kind": "request",
+          "method": "GET",
+          "url": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.wasm",
+          "resourceType": "fetch"
+        },
+        {
+          "t": 821,
+          "kind": "response",
+          "url": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.wasm",
+          "status": 200,
+          "resourceType": "fetch",
+          "fromSW": false
+        },
+        {
+          "t": 24276,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4173/model/model_fp16.onnx",
+          "resourceType": "fetch"
+        },
+        {
+          "t": 24279,
+          "kind": "response",
+          "url": "http://127.0.0.1:4173/model/model_fp16.onnx",
+          "status": 200,
+          "resourceType": "fetch",
+          "fromSW": false
+        }
+      ],
+      "console": [
+        {
+          "t": 358,
+          "type": "warning",
+          "text": "The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127",
+          "url": "",
+          "line": 4
+        },
+        {
+          "t": 424,
+          "type": "warning",
+          "text": "No available adapters.",
+          "url": "http://127.0.0.1:4173/",
+          "line": 0
+        }
+      ],
+      "pageErrors": [],
+      "workers": [
+        {
+          "t": 431,
+          "url": "http://127.0.0.1:4173/worker.mjs"
+        }
+      ]
+    },
+    {
+      "id": "cache-hit-new-worker",
+      "suite": "cache",
+      "base": "plain",
+      "pageEnv": {
+        "href": "http://127.0.0.1:4173/",
+        "origin": "http://127.0.0.1:4173",
+        "secureContext": true,
+        "crossOriginIsolated": false,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+        "hardwareConcurrency": 16,
+        "hasGpu": true,
+        "deviceMemory": 32,
+        "adapter": {
+          "info": {
+            "vendor": "nvidia",
+            "architecture": "ampere",
+            "device": "",
+            "description": ""
+          },
+          "isFallbackAdapter": null,
+          "features": [
+            "depth32float-stencil8",
+            "rg11b10ufloat-renderable",
+            "bgra8unorm-storage",
+            "texture-formats-tier1",
+            "texture-compression-bc",
+            "dual-source-blending",
+            "core-features-and-limits",
+            "float32-filterable",
+            "indirect-first-instance",
+            "float32-blendable"
+          ]
+        },
+        "device": {
+          "ok": true,
+          "label": ""
+        },
+        "fallbackAdapter": null
+      },
+      "config": {
+        "mode": "cache",
+        "cacheName": "qa-p1-cache-v1",
+        "cacheMode": "cache-only",
+        "sources": {
+          "mjs": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.mjs",
+          "wasm": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.wasm",
+          "model": "/model/model_fp16.onnx"
+        },
+        "roles": [
+          "mjs",
+          "wasm",
+          "model"
+        ]
+      },
+      "result": {
+        "mode": "cache",
+        "env": {
+          "origin": "http://127.0.0.1:4173",
+          "href": "http://127.0.0.1:4173/worker.mjs",
+          "workerName": "qa-ort-worker",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "secureContext": true,
+          "crossOriginIsolated": false,
+          "hasCaches": true,
+          "hasCryptoSubtle": true,
+          "hardwareConcurrency": 16,
+          "hasSharedArrayBuffer": false,
+          "hasGpu": true,
+          "hasOffscreenCanvas": true,
+          "hasCreateImageBitmap": true,
+          "storage": {
+            "quota": 10858934932,
+            "usage": 121516692,
+            "usageDetails": {
+              "caches": 121516692
+            }
+          },
+          "cacheNames": [
+            "qa-p1-cache-v1"
+          ]
+        },
+        "cacheName": "qa-p1-cache-v1",
+        "cacheMode": "cache-only",
+        "sources": {
+          "mjs": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.mjs",
+          "wasm": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.wasm",
+          "model": "/model/model_fp16.onnx"
+        },
+        "files": [
+          {
+            "role": "mjs",
+            "src": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.mjs",
+            "expectedSha256": "2004e7fc76dd246901aaec08a7268cfb9832dcafa9e5a889b7f23f990ffe16ab",
+            "cacheName": "qa-p1-cache-v1",
+            "cacheMode": "cache-only",
+            "cacheReadMs": 0.6999999992549419,
+            "hashMs": 0.30000000074505806,
+            "source": "cache",
+            "bytes": 49241,
+            "sha256": "2004e7fc76dd246901aaec08a7268cfb9832dcafa9e5a889b7f23f990ffe16ab",
+            "integrityOk": true,
+            "meta": {
+              "role": "mjs",
+              "src": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.mjs",
+              "sha256": "2004e7fc76dd246901aaec08a7268cfb9832dcafa9e5a889b7f23f990ffe16ab",
+              "bytes": 49241,
+              "mime": "application/javascript",
+              "storedAt": "2026-12-31T04:22:44.238Z"
+            },
+            "totalMs": 2.700000001117587,
+            "readbackBytes": 49241,
+            "readbackSha256": "2004e7fc76dd246901aaec08a7268cfb9832dcafa9e5a889b7f23f990ffe16ab",
+            "readbackOk": true,
+            "hasBuf": true,
+            "blobBytes": 49241
+          },
+          {
+            "role": "wasm",
+            "src": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.wasm",
+            "expectedSha256": "d7de09721a4bbc4f3c8a8b8824da82475189bda7ebcfd9ac83e5b162a7d7d479",
+            "cacheName": "qa-p1-cache-v1",
+            "cacheMode": "cache-only",
+            "cacheReadMs": 126.09999999962747,
+            "hashMs": 27.59999999962747,
+            "source": "cache",
+            "bytes": 23013109,
+            "sha256": "d7de09721a4bbc4f3c8a8b8824da82475189bda7ebcfd9ac83e5b162a7d7d479",
+            "integrityOk": true,
+            "meta": {
+              "role": "wasm",
+              "src": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.wasm",
+              "sha256": "d7de09721a4bbc4f3c8a8b8824da82475189bda7ebcfd9ac83e5b162a7d7d479",
+              "bytes": 23013109,
+              "mime": "application/wasm",
+              "storedAt": "2026-12-31T04:23:07.694Z"
+            },
+            "totalMs": 422.7000000011176,
+            "readbackBytes": 23013109,
+            "readbackSha256": "d7de09721a4bbc4f3c8a8b8824da82475189bda7ebcfd9ac83e5b162a7d7d479",
+            "readbackOk": true,
+            "hasBuf": true,
+            "blobBytes": 23013109
+          },
+          {
+            "role": "model",
+            "src": "/model/model_fp16.onnx",
+            "expectedSha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+            "cacheName": "qa-p1-cache-v1",
+            "cacheMode": "cache-only",
+            "cacheReadMs": 986.5999999996275,
+            "hashMs": 1031.5999999996275,
+            "source": "cache",
+            "bytes": 98451949,
+            "sha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+            "integrityOk": true,
+            "meta": {
+              "role": "model",
+              "src": "/model/model_fp16.onnx",
+              "sha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+              "bytes": 98451949,
+              "mime": "application/octet-stream",
+              "storedAt": "2026-12-31T04:23:09.570Z"
+            },
+            "totalMs": 2566.9000000003725,
+            "readbackBytes": 98451949,
+            "readbackSha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+            "readbackOk": true,
+            "hasBuf": true,
+            "blobBytes": 98451949
+          }
+        ],
+        "storage": {
+          "quota": 10858934932,
+          "usage": 121516692,
+          "usageDetails": {
+            "caches": 121516692
+          }
+        },
+        "snapshot": {
+          "name": "qa-p1-cache-v1",
+          "count": 6,
+          "entries": [
+            {
+              "url": "http://127.0.0.1:4173/__qa-cache/https%3A%2F%2Fcdn.jsdelivr.net%2Fnpm%2Fonnxruntime-web%401.21.0-dev.20250206-d981b153d3%2Fdist%2Fort-wasm-simd-threaded.jsep.mjs",
+              "size": 49241,
+              "kind": "payload",
+              "contentType": "application/javascript"
+            },
+            {
+              "url": "http://127.0.0.1:4173/__qa-cache-meta/https%3A%2F%2Fcdn.jsdelivr.net%2Fnpm%2Fonnxruntime-web%401.21.0-dev.20250206-d981b153d3%2Fdist%2Fort-wasm-simd-threaded.jsep.mjs",
+              "size": 295,
+              "kind": "meta",
+              "contentType": "application/json"
+            },
+            {
+              "url": "http://127.0.0.1:4173/__qa-cache/https%3A%2F%2Fcdn.jsdelivr.net%2Fnpm%2Fonnxruntime-web%401.21.0-dev.20250206-d981b153d3%2Fdist%2Fort-wasm-simd-threaded.jsep.wasm",
+              "size": 23013109,
+              "kind": "payload",
+              "contentType": "application/wasm"
+            },
+            {
+              "url": "http://127.0.0.1:4173/__qa-cache-meta/https%3A%2F%2Fcdn.jsdelivr.net%2Fnpm%2Fonnxruntime-web%401.21.0-dev.20250206-d981b153d3%2Fdist%2Fort-wasm-simd-threaded.jsep.wasm",
+              "size": 294,
+              "kind": "meta",
+              "contentType": "application/json"
+            },
+            {
+              "url": "http://127.0.0.1:4173/__qa-cache/%2Fmodel%2Fmodel_fp16.onnx",
+              "size": 98451949,
+              "kind": "payload",
+              "contentType": "application/octet-stream"
+            },
+            {
+              "url": "http://127.0.0.1:4173/__qa-cache-meta/%2Fmodel%2Fmodel_fp16.onnx",
+              "size": 212,
+              "kind": "meta",
+              "contentType": "application/json"
+            }
+          ]
+        },
+        "ok": true,
+        "console": [],
+        "finishedAt": "2026-12-31T04:23:15.582Z",
+        "logs": [
+          {
+            "t": 758,
+            "stage": "cache-hit",
+            "data": {
+              "role": "mjs",
+              "bytes": 49241,
+              "sha256": "2004e7fc76dd246901aaec08a7268cfb9832dcafa9e5a889b7f23f990ffe16ab",
+              "cacheReadMs": 1,
+              "hashMs": 0
+            }
+          },
+          {
+            "t": 759,
+            "stage": "cache-role-done",
+            "data": {
+              "role": "mjs",
+              "source": "cache",
+              "bytes": 49241,
+              "readbackOk": true
+            }
+          },
+          {
+            "t": 1181,
+            "stage": "cache-hit",
+            "data": {
+              "role": "wasm",
+              "bytes": 23013109,
+              "sha256": "d7de09721a4bbc4f3c8a8b8824da82475189bda7ebcfd9ac83e5b162a7d7d479",
+              "cacheReadMs": 126,
+              "hashMs": 28
+            }
+          },
+          {
+            "t": 1362,
+            "stage": "cache-role-done",
+            "data": {
+              "role": "wasm",
+              "source": "cache",
+              "bytes": 23013109,
+              "readbackOk": true
+            }
+          },
+          {
+            "t": 3929,
+            "stage": "cache-hit",
+            "data": {
+              "role": "model",
+              "bytes": 98451949,
+              "sha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+              "cacheReadMs": 987,
+              "hashMs": 1032
+            }
+          },
+          {
+            "t": 4844,
+            "stage": "cache-role-done",
+            "data": {
+              "role": "model",
+              "source": "cache",
+              "bytes": 98451949,
+              "readbackOk": true
+            }
+          }
+        ]
+      },
+      "evaluateMs": 4407,
+      "elapsedMs": 4862,
+      "requests": [
+        {
+          "t": 27274,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4173/harness.js",
+          "resourceType": "script"
+        },
+        {
+          "t": 27278,
+          "kind": "response",
+          "url": "http://127.0.0.1:4173/harness.js",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        },
+        {
+          "t": 27702,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4173/worker.mjs",
+          "resourceType": "script"
+        },
+        {
+          "t": 27999,
+          "kind": "response",
+          "url": "http://127.0.0.1:4173/worker.mjs",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        }
+      ],
+      "console": [
+        {
+          "t": 27609,
+          "type": "warning",
+          "text": "The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127",
+          "url": "",
+          "line": 4
+        },
+        {
+          "t": 27698,
+          "type": "warning",
+          "text": "No available adapters.",
+          "url": "http://127.0.0.1:4173/",
+          "line": 0
+        }
+      ],
+      "pageErrors": [],
+      "workers": [
+        {
+          "t": 27705,
+          "url": "http://127.0.0.1:4173/worker.mjs"
+        }
+      ]
+    },
+    {
+      "id": "cache-hit-after-reload",
+      "suite": "cache",
+      "base": "plain",
+      "pageEnv": {
+        "href": "http://127.0.0.1:4173/",
+        "origin": "http://127.0.0.1:4173",
+        "secureContext": true,
+        "crossOriginIsolated": false,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+        "hardwareConcurrency": 16,
+        "hasGpu": true,
+        "deviceMemory": 32,
+        "adapter": {
+          "info": {
+            "vendor": "nvidia",
+            "architecture": "ampere",
+            "device": "",
+            "description": ""
+          },
+          "isFallbackAdapter": null,
+          "features": [
+            "depth32float-stencil8",
+            "rg11b10ufloat-renderable",
+            "texture-formats-tier1",
+            "bgra8unorm-storage",
+            "texture-compression-bc",
+            "dual-source-blending",
+            "core-features-and-limits",
+            "float32-filterable",
+            "indirect-first-instance",
+            "float32-blendable"
+          ]
+        },
+        "device": {
+          "ok": true,
+          "label": ""
+        },
+        "fallbackAdapter": null
+      },
+      "config": {
+        "mode": "cache",
+        "cacheName": "qa-p1-cache-v1",
+        "cacheMode": "cache-only",
+        "sources": {
+          "mjs": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.mjs",
+          "wasm": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.wasm",
+          "model": "/model/model_fp16.onnx"
+        },
+        "roles": [
+          "mjs",
+          "wasm",
+          "model"
+        ]
+      },
+      "result": {
+        "mode": "cache",
+        "env": {
+          "origin": "http://127.0.0.1:4173",
+          "href": "http://127.0.0.1:4173/worker.mjs",
+          "workerName": "qa-ort-worker",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "secureContext": true,
+          "crossOriginIsolated": false,
+          "hasCaches": true,
+          "hasCryptoSubtle": true,
+          "hardwareConcurrency": 16,
+          "hasSharedArrayBuffer": false,
+          "hasGpu": true,
+          "hasOffscreenCanvas": true,
+          "hasCreateImageBitmap": true,
+          "storage": {
+            "quota": 10858934932,
+            "usage": 121516692,
+            "usageDetails": {
+              "caches": 121516692
+            }
+          },
+          "cacheNames": [
+            "qa-p1-cache-v1"
+          ]
+        },
+        "cacheName": "qa-p1-cache-v1",
+        "cacheMode": "cache-only",
+        "sources": {
+          "mjs": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.mjs",
+          "wasm": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.wasm",
+          "model": "/model/model_fp16.onnx"
+        },
+        "files": [
+          {
+            "role": "mjs",
+            "src": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.mjs",
+            "expectedSha256": "2004e7fc76dd246901aaec08a7268cfb9832dcafa9e5a889b7f23f990ffe16ab",
+            "cacheName": "qa-p1-cache-v1",
+            "cacheMode": "cache-only",
+            "cacheReadMs": 1.199999999254942,
+            "hashMs": 0.19999999925494194,
+            "source": "cache",
+            "bytes": 49241,
+            "sha256": "2004e7fc76dd246901aaec08a7268cfb9832dcafa9e5a889b7f23f990ffe16ab",
+            "integrityOk": true,
+            "meta": {
+              "role": "mjs",
+              "src": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.mjs",
+              "sha256": "2004e7fc76dd246901aaec08a7268cfb9832dcafa9e5a889b7f23f990ffe16ab",
+              "bytes": 49241,
+              "mime": "application/javascript",
+              "storedAt": "2026-12-31T04:22:44.238Z"
+            },
+            "totalMs": 2.900000000372529,
+            "readbackBytes": 49241,
+            "readbackSha256": "2004e7fc76dd246901aaec08a7268cfb9832dcafa9e5a889b7f23f990ffe16ab",
+            "readbackOk": true,
+            "hasBuf": true,
+            "blobBytes": 49241
+          },
+          {
+            "role": "wasm",
+            "src": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.wasm",
+            "expectedSha256": "d7de09721a4bbc4f3c8a8b8824da82475189bda7ebcfd9ac83e5b162a7d7d479",
+            "cacheName": "qa-p1-cache-v1",
+            "cacheMode": "cache-only",
+            "cacheReadMs": 370.2999999988824,
+            "hashMs": 27.90000000037253,
+            "source": "cache",
+            "bytes": 23013109,
+            "sha256": "d7de09721a4bbc4f3c8a8b8824da82475189bda7ebcfd9ac83e5b162a7d7d479",
+            "integrityOk": true,
+            "meta": {
+              "role": "wasm",
+              "src": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.wasm",
+              "sha256": "d7de09721a4bbc4f3c8a8b8824da82475189bda7ebcfd9ac83e5b162a7d7d479",
+              "bytes": 23013109,
+              "mime": "application/wasm",
+              "storedAt": "2026-12-31T04:23:07.694Z"
+            },
+            "totalMs": 561.3000000007451,
+            "readbackBytes": 23013109,
+            "readbackSha256": "d7de09721a4bbc4f3c8a8b8824da82475189bda7ebcfd9ac83e5b162a7d7d479",
+            "readbackOk": true,
+            "hasBuf": true,
+            "blobBytes": 23013109
+          },
+          {
+            "role": "model",
+            "src": "/model/model_fp16.onnx",
+            "expectedSha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+            "cacheName": "qa-p1-cache-v1",
+            "cacheMode": "cache-only",
+            "cacheReadMs": 741.0999999996275,
+            "hashMs": 577,
+            "source": "cache",
+            "bytes": 98451949,
+            "sha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+            "integrityOk": true,
+            "meta": {
+              "role": "model",
+              "src": "/model/model_fp16.onnx",
+              "sha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+              "bytes": 98451949,
+              "mime": "application/octet-stream",
+              "storedAt": "2026-12-31T04:23:09.570Z"
+            },
+            "totalMs": 1559.5999999996275,
+            "readbackBytes": 98451949,
+            "readbackSha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+            "readbackOk": true,
+            "hasBuf": true,
+            "blobBytes": 98451949
+          }
+        ],
+        "storage": {
+          "quota": 10858934932,
+          "usage": 121516692,
+          "usageDetails": {
+            "caches": 121516692
+          }
+        },
+        "snapshot": {
+          "name": "qa-p1-cache-v1",
+          "count": 6,
+          "entries": [
+            {
+              "url": "http://127.0.0.1:4173/__qa-cache/https%3A%2F%2Fcdn.jsdelivr.net%2Fnpm%2Fonnxruntime-web%401.21.0-dev.20250206-d981b153d3%2Fdist%2Fort-wasm-simd-threaded.jsep.mjs",
+              "size": 49241,
+              "kind": "payload",
+              "contentType": "application/javascript"
+            },
+            {
+              "url": "http://127.0.0.1:4173/__qa-cache-meta/https%3A%2F%2Fcdn.jsdelivr.net%2Fnpm%2Fonnxruntime-web%401.21.0-dev.20250206-d981b153d3%2Fdist%2Fort-wasm-simd-threaded.jsep.mjs",
+              "size": 295,
+              "kind": "meta",
+              "contentType": "application/json"
+            },
+            {
+              "url": "http://127.0.0.1:4173/__qa-cache/https%3A%2F%2Fcdn.jsdelivr.net%2Fnpm%2Fonnxruntime-web%401.21.0-dev.20250206-d981b153d3%2Fdist%2Fort-wasm-simd-threaded.jsep.wasm",
+              "size": 23013109,
+              "kind": "payload",
+              "contentType": "application/wasm"
+            },
+            {
+              "url": "http://127.0.0.1:4173/__qa-cache-meta/https%3A%2F%2Fcdn.jsdelivr.net%2Fnpm%2Fonnxruntime-web%401.21.0-dev.20250206-d981b153d3%2Fdist%2Fort-wasm-simd-threaded.jsep.wasm",
+              "size": 294,
+              "kind": "meta",
+              "contentType": "application/json"
+            },
+            {
+              "url": "http://127.0.0.1:4173/__qa-cache/%2Fmodel%2Fmodel_fp16.onnx",
+              "size": 98451949,
+              "kind": "payload",
+              "contentType": "application/octet-stream"
+            },
+            {
+              "url": "http://127.0.0.1:4173/__qa-cache-meta/%2Fmodel%2Fmodel_fp16.onnx",
+              "size": 212,
+              "kind": "meta",
+              "contentType": "application/json"
+            }
+          ]
+        },
+        "ok": true,
+        "console": [],
+        "finishedAt": "2026-12-31T04:23:20.497Z",
+        "logs": [
+          {
+            "t": 345,
+            "stage": "cache-hit",
+            "data": {
+              "role": "mjs",
+              "bytes": 49241,
+              "sha256": "2004e7fc76dd246901aaec08a7268cfb9832dcafa9e5a889b7f23f990ffe16ab",
+              "cacheReadMs": 1,
+              "hashMs": 0
+            }
+          },
+          {
+            "t": 346,
+            "stage": "cache-role-done",
+            "data": {
+              "role": "mjs",
+              "source": "cache",
+              "bytes": 49241,
+              "readbackOk": true
+            }
+          },
+          {
+            "t": 908,
+            "stage": "cache-hit",
+            "data": {
+              "role": "wasm",
+              "bytes": 23013109,
+              "sha256": "d7de09721a4bbc4f3c8a8b8824da82475189bda7ebcfd9ac83e5b162a7d7d479",
+              "cacheReadMs": 370,
+              "hashMs": 28
+            }
+          },
+          {
+            "t": 1378,
+            "stage": "cache-role-done",
+            "data": {
+              "role": "wasm",
+              "source": "cache",
+              "bytes": 23013109,
+              "readbackOk": true
+            }
+          },
+          {
+            "t": 2938,
+            "stage": "cache-hit",
+            "data": {
+              "role": "model",
+              "bytes": 98451949,
+              "sha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+              "cacheReadMs": 741,
+              "hashMs": 577
+            }
+          },
+          {
+            "t": 4462,
+            "stage": "cache-role-done",
+            "data": {
+              "role": "model",
+              "source": "cache",
+              "bytes": 98451949,
+              "readbackOk": true
+            }
+          }
+        ]
+      },
+      "evaluateMs": 4435,
+      "elapsedMs": 4916,
+      "requests": [
+        {
+          "t": 32133,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4173/harness.js",
+          "resourceType": "script"
+        },
+        {
+          "t": 32137,
+          "kind": "response",
+          "url": "http://127.0.0.1:4173/harness.js",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        },
+        {
+          "t": 32564,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4173/harness.js",
+          "resourceType": "script"
+        },
+        {
+          "t": 32568,
+          "kind": "response",
+          "url": "http://127.0.0.1:4173/harness.js",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        },
+        {
+          "t": 32589,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4173/worker.mjs",
+          "resourceType": "script"
+        },
+        {
+          "t": 32724,
+          "kind": "response",
+          "url": "http://127.0.0.1:4173/worker.mjs",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        }
+      ],
+      "console": [
+        {
+          "t": 32460,
+          "type": "warning",
+          "text": "The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127",
+          "url": "",
+          "line": 4
+        },
+        {
+          "t": 32544,
+          "type": "warning",
+          "text": "No available adapters.",
+          "url": "http://127.0.0.1:4173/",
+          "line": 0
+        }
+      ],
+      "pageErrors": [],
+      "workers": [
+        {
+          "t": 32593,
+          "url": "http://127.0.0.1:4173/worker.mjs"
+        }
+      ]
+    },
+    {
+      "id": "cache-integrity-tamper",
+      "suite": "cache",
+      "base": "plain",
+      "pageEnv": {
+        "href": "http://127.0.0.1:4173/",
+        "origin": "http://127.0.0.1:4173",
+        "secureContext": true,
+        "crossOriginIsolated": false,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+        "hardwareConcurrency": 16,
+        "hasGpu": true,
+        "deviceMemory": 32,
+        "adapter": {
+          "info": {
+            "vendor": "nvidia",
+            "architecture": "ampere",
+            "device": "",
+            "description": ""
+          },
+          "isFallbackAdapter": null,
+          "features": [
+            "depth32float-stencil8",
+            "rg11b10ufloat-renderable",
+            "bgra8unorm-storage",
+            "texture-formats-tier1",
+            "texture-compression-bc",
+            "dual-source-blending",
+            "core-features-and-limits",
+            "float32-filterable",
+            "indirect-first-instance",
+            "float32-blendable"
+          ]
+        },
+        "device": {
+          "ok": true,
+          "label": ""
+        },
+        "fallbackAdapter": null
+      },
+      "tamper": {
+        "key": "http://127.0.0.1:4173/__qa-cache/https%3A%2F%2Fcdn.jsdelivr.net%2Fnpm%2Fonnxruntime-web%401.21.0-dev.20250206-d981b153d3%2Fdist%2Fort-wasm-simd-threaded.jsep.mjs",
+        "stored": "corrupted!"
+      },
+      "config": {
+        "mode": "cache",
+        "cacheName": "qa-p1-cache-v1",
+        "cacheMode": "cache-only",
+        "sources": {
+          "mjs": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.mjs",
+          "wasm": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.wasm",
+          "model": "/model/model_fp16.onnx"
+        },
+        "roles": [
+          "mjs"
+        ]
+      },
+      "result": {
+        "ok": false,
+        "mode": "cache",
+        "error": {
+          "name": "CacheMissError",
+          "message": "cache miss for mjs: https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.mjs",
+          "stack": "CacheMissError: cache miss for mjs: https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.mjs\n    at loadBytes (http://127.0.0.1:4173/worker.mjs:89:15)\n    at async runCache (http://127.0.0.1:4173/worker.mjs:306:15)\n    at async self.onmessage (http://127.0.0.1:4173/worker.mjs:525:16)"
+        },
+        "console": [],
+        "finishedAt": "2026-12-31T04:23:21.131Z",
+        "logs": [
+          {
+            "t": 620,
+            "stage": "cache-integrity-mismatch",
+            "data": {
+              "role": "mjs",
+              "src": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.mjs",
+              "got": "8c9fa8bdf758b03a2c28e493cdeb537f6e1fafefd79adad37b7e72365656fd4f",
+              "expected": "2004e7fc76dd246901aaec08a7268cfb9832dcafa9e5a889b7f23f990ffe16ab"
+            }
+          }
+        ]
+      },
+      "evaluateMs": 16,
+      "elapsedMs": 630,
+      "requests": [
+        {
+          "t": 37054,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4173/harness.js",
+          "resourceType": "script"
+        },
+        {
+          "t": 37059,
+          "kind": "response",
+          "url": "http://127.0.0.1:4173/harness.js",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        },
+        {
+          "t": 37638,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4173/worker.mjs",
+          "resourceType": "script"
+        },
+        {
+          "t": 37645,
+          "kind": "response",
+          "url": "http://127.0.0.1:4173/worker.mjs",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        }
+      ],
+      "console": [
+        {
+          "t": 37403,
+          "type": "warning",
+          "text": "The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127",
+          "url": "",
+          "line": 4
+        },
+        {
+          "t": 37631,
+          "type": "warning",
+          "text": "No available adapters.",
+          "url": "http://127.0.0.1:4173/",
+          "line": 0
+        }
+      ],
+      "pageErrors": [],
+      "workers": [
+        {
+          "t": 37642,
+          "url": "http://127.0.0.1:4173/worker.mjs"
+        }
+      ]
+    },
+    {
+      "id": "cache-integrity-repair",
+      "suite": "cache",
+      "base": "plain",
+      "pageEnv": {
+        "href": "http://127.0.0.1:4173/",
+        "origin": "http://127.0.0.1:4173",
+        "secureContext": true,
+        "crossOriginIsolated": false,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+        "hardwareConcurrency": 16,
+        "hasGpu": true,
+        "deviceMemory": 32,
+        "adapter": {
+          "info": {
+            "vendor": "nvidia",
+            "architecture": "ampere",
+            "device": "",
+            "description": ""
+          },
+          "isFallbackAdapter": null,
+          "features": [
+            "depth32float-stencil8",
+            "rg11b10ufloat-renderable",
+            "texture-formats-tier1",
+            "bgra8unorm-storage",
+            "texture-compression-bc",
+            "dual-source-blending",
+            "core-features-and-limits",
+            "float32-filterable",
+            "indirect-first-instance",
+            "float32-blendable"
+          ]
+        },
+        "device": {
+          "ok": true,
+          "label": ""
+        },
+        "fallbackAdapter": null
+      },
+      "config": {
+        "mode": "cache",
+        "cacheName": "qa-p1-cache-v1",
+        "cacheMode": "cache-first",
+        "sources": {
+          "mjs": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.mjs",
+          "wasm": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.wasm",
+          "model": "/model/model_fp16.onnx"
+        },
+        "roles": [
+          "mjs"
+        ]
+      },
+      "result": {
+        "mode": "cache",
+        "env": {
+          "origin": "http://127.0.0.1:4173",
+          "href": "http://127.0.0.1:4173/worker.mjs",
+          "workerName": "qa-ort-worker",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "secureContext": true,
+          "crossOriginIsolated": false,
+          "hasCaches": true,
+          "hasCryptoSubtle": true,
+          "hardwareConcurrency": 16,
+          "hasSharedArrayBuffer": false,
+          "hasGpu": true,
+          "hasOffscreenCanvas": true,
+          "hasCreateImageBitmap": true,
+          "storage": {
+            "quota": 10858884797,
+            "usage": 121466557,
+            "usageDetails": {
+              "caches": 121466557
+            }
+          },
+          "cacheNames": [
+            "qa-p1-cache-v1"
+          ]
+        },
+        "cacheName": "qa-p1-cache-v1",
+        "cacheMode": "cache-first",
+        "sources": {
+          "mjs": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.mjs",
+          "wasm": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.wasm",
+          "model": "/model/model_fp16.onnx"
+        },
+        "files": [
+          {
+            "role": "mjs",
+            "src": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.mjs",
+            "expectedSha256": "2004e7fc76dd246901aaec08a7268cfb9832dcafa9e5a889b7f23f990ffe16ab",
+            "cacheName": "qa-p1-cache-v1",
+            "cacheMode": "cache-first",
+            "status": 200,
+            "fetchMs": 270.09999999962747,
+            "bytes": 49241,
+            "source": "network",
+            "hashMs": 0.30000000074505806,
+            "sha256": "2004e7fc76dd246901aaec08a7268cfb9832dcafa9e5a889b7f23f990ffe16ab",
+            "integrityOk": true,
+            "cacheWriteMs": 1.5,
+            "cached": true,
+            "totalMs": 273,
+            "readbackBytes": 49241,
+            "readbackSha256": "2004e7fc76dd246901aaec08a7268cfb9832dcafa9e5a889b7f23f990ffe16ab",
+            "readbackOk": true,
+            "hasBuf": true,
+            "blobBytes": 49241
+          }
+        ],
+        "storage": {
+          "quota": 10858934932,
+          "usage": 121516692,
+          "usageDetails": {
+            "caches": 121516692
+          }
+        },
+        "snapshot": {
+          "name": "qa-p1-cache-v1",
+          "count": 6,
+          "entries": [
+            {
+              "url": "http://127.0.0.1:4173/__qa-cache/https%3A%2F%2Fcdn.jsdelivr.net%2Fnpm%2Fonnxruntime-web%401.21.0-dev.20250206-d981b153d3%2Fdist%2Fort-wasm-simd-threaded.jsep.wasm",
+              "size": 23013109,
+              "kind": "payload",
+              "contentType": "application/wasm"
+            },
+            {
+              "url": "http://127.0.0.1:4173/__qa-cache-meta/https%3A%2F%2Fcdn.jsdelivr.net%2Fnpm%2Fonnxruntime-web%401.21.0-dev.20250206-d981b153d3%2Fdist%2Fort-wasm-simd-threaded.jsep.wasm",
+              "size": 294,
+              "kind": "meta",
+              "contentType": "application/json"
+            },
+            {
+              "url": "http://127.0.0.1:4173/__qa-cache/%2Fmodel%2Fmodel_fp16.onnx",
+              "size": 98451949,
+              "kind": "payload",
+              "contentType": "application/octet-stream"
+            },
+            {
+              "url": "http://127.0.0.1:4173/__qa-cache-meta/%2Fmodel%2Fmodel_fp16.onnx",
+              "size": 212,
+              "kind": "meta",
+              "contentType": "application/json"
+            },
+            {
+              "url": "http://127.0.0.1:4173/__qa-cache/https%3A%2F%2Fcdn.jsdelivr.net%2Fnpm%2Fonnxruntime-web%401.21.0-dev.20250206-d981b153d3%2Fdist%2Fort-wasm-simd-threaded.jsep.mjs",
+              "size": 49241,
+              "kind": "payload",
+              "contentType": "application/javascript"
+            },
+            {
+              "url": "http://127.0.0.1:4173/__qa-cache-meta/https%3A%2F%2Fcdn.jsdelivr.net%2Fnpm%2Fonnxruntime-web%401.21.0-dev.20250206-d981b153d3%2Fdist%2Fort-wasm-simd-threaded.jsep.mjs",
+              "size": 295,
+              "kind": "meta",
+              "contentType": "application/json"
+            }
+          ]
+        },
+        "ok": true,
+        "console": [],
+        "finishedAt": "2026-12-31T04:23:21.857Z",
+        "logs": [
+          {
+            "t": 716,
+            "stage": "fetched",
+            "data": {
+              "role": "mjs",
+              "bytes": 49241,
+              "sha256": "2004e7fc76dd246901aaec08a7268cfb9832dcafa9e5a889b7f23f990ffe16ab",
+              "fetchMs": 270,
+              "hashMs": 0,
+              "cacheWriteMs": 2
+            }
+          },
+          {
+            "t": 718,
+            "stage": "cache-role-done",
+            "data": {
+              "role": "mjs",
+              "source": "network",
+              "bytes": 49241,
+              "readbackOk": true
+            }
+          }
+        ]
+      },
+      "evaluateMs": 292,
+      "elapsedMs": 727,
+      "requests": [
+        {
+          "t": 37673,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4173/harness.js",
+          "resourceType": "script"
+        },
+        {
+          "t": 37676,
+          "kind": "response",
+          "url": "http://127.0.0.1:4173/harness.js",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        },
+        {
+          "t": 38090,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4173/worker.mjs",
+          "resourceType": "script"
+        },
+        {
+          "t": 38097,
+          "kind": "response",
+          "url": "http://127.0.0.1:4173/worker.mjs",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        },
+        {
+          "t": 38101,
+          "kind": "request",
+          "method": "GET",
+          "url": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.mjs",
+          "resourceType": "fetch"
+        },
+        {
+          "t": 38167,
+          "kind": "response",
+          "url": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.mjs",
+          "status": 200,
+          "resourceType": "fetch",
+          "fromSW": false
+        }
+      ],
+      "console": [
+        {
+          "t": 37992,
+          "type": "warning",
+          "text": "The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127",
+          "url": "",
+          "line": 4
+        },
+        {
+          "t": 38088,
+          "type": "warning",
+          "text": "No available adapters.",
+          "url": "http://127.0.0.1:4173/",
+          "line": 0
+        }
+      ],
+      "pageErrors": [],
+      "workers": [
+        {
+          "t": 38094,
+          "url": "http://127.0.0.1:4173/worker.mjs"
+        }
+      ]
+    },
+    {
+      "id": "cache-miss-expected",
+      "suite": "cache",
+      "base": "plain",
+      "pageEnv": {
+        "href": "http://127.0.0.1:4173/",
+        "origin": "http://127.0.0.1:4173",
+        "secureContext": true,
+        "crossOriginIsolated": false,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+        "hardwareConcurrency": 16,
+        "hasGpu": true,
+        "deviceMemory": 32,
+        "adapter": {
+          "info": {
+            "vendor": "nvidia",
+            "architecture": "ampere",
+            "device": "",
+            "description": ""
+          },
+          "isFallbackAdapter": null,
+          "features": [
+            "depth32float-stencil8",
+            "rg11b10ufloat-renderable",
+            "texture-formats-tier1",
+            "bgra8unorm-storage",
+            "texture-compression-bc",
+            "dual-source-blending",
+            "core-features-and-limits",
+            "float32-filterable",
+            "indirect-first-instance",
+            "float32-blendable"
+          ]
+        },
+        "device": {
+          "ok": true,
+          "label": ""
+        },
+        "fallbackAdapter": null
+      },
+      "config": {
+        "mode": "cache",
+        "cacheName": "qa-p1-empty-cache",
+        "cacheMode": "cache-only",
+        "sources": {
+          "mjs": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.mjs",
+          "wasm": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.wasm",
+          "model": "/model/model_fp16.onnx"
+        },
+        "roles": [
+          "mjs"
+        ]
+      },
+      "result": {
+        "ok": false,
+        "mode": "cache",
+        "error": {
+          "name": "CacheMissError",
+          "message": "cache miss for mjs: https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.mjs",
+          "stack": "CacheMissError: cache miss for mjs: https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.mjs\n    at loadBytes (http://127.0.0.1:4173/worker.mjs:89:15)\n    at async runCache (http://127.0.0.1:4173/worker.mjs:306:15)\n    at async self.onmessage (http://127.0.0.1:4173/worker.mjs:525:16)"
+        },
+        "console": [],
+        "finishedAt": "2026-12-31T04:23:22.312Z",
+        "logs": []
+      },
+      "evaluateMs": 13,
+      "elapsedMs": 453,
+      "requests": [
+        {
+          "t": 38402,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4173/harness.js",
+          "resourceType": "script"
+        },
+        {
+          "t": 38405,
+          "kind": "response",
+          "url": "http://127.0.0.1:4173/harness.js",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        },
+        {
+          "t": 38822,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4173/worker.mjs",
+          "resourceType": "script"
+        },
+        {
+          "t": 38829,
+          "kind": "response",
+          "url": "http://127.0.0.1:4173/worker.mjs",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        },
+        {
+          "t": 38855,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4173/harness.js",
+          "resourceType": "script"
+        },
+        {
+          "t": 38859,
+          "kind": "response",
+          "url": "http://127.0.0.1:4173/harness.js",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        },
+        {
+          "t": 38985,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4174/harness.js",
+          "resourceType": "script"
+        },
+        {
+          "t": 39010,
+          "kind": "response",
+          "url": "http://127.0.0.1:4174/harness.js",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        }
+      ],
+      "console": [
+        {
+          "t": 38735,
+          "type": "warning",
+          "text": "The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127",
+          "url": "",
+          "line": 4
+        },
+        {
+          "t": 38819,
+          "type": "warning",
+          "text": "No available adapters.",
+          "url": "http://127.0.0.1:4173/",
+          "line": 0
+        },
+        {
+          "t": 38873,
+          "type": "warning",
+          "text": "The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127",
+          "url": "",
+          "line": 4
+        },
+        {
+          "t": 38953,
+          "type": "warning",
+          "text": "No available adapters.",
+          "url": "http://127.0.0.1:4173/",
+          "line": 0
+        },
+        {
+          "t": 39033,
+          "type": "warning",
+          "text": "The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127",
+          "url": "",
+          "line": 4
+        },
+        {
+          "t": 39115,
+          "type": "warning",
+          "text": "No available adapters.",
+          "url": "http://127.0.0.1:4174/",
+          "line": 0
+        }
+      ],
+      "pageErrors": [],
+      "workers": [
+        {
+          "t": 38826,
+          "url": "http://127.0.0.1:4173/worker.mjs"
+        }
+      ]
+    }
+  ],
+  "pageEnvPlain": {
+    "href": "http://127.0.0.1:4173/",
+    "origin": "http://127.0.0.1:4173",
+    "secureContext": true,
+    "crossOriginIsolated": false,
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "hardwareConcurrency": 16,
+    "hasGpu": true,
+    "deviceMemory": 32,
+    "adapter": {
+      "info": {
+        "vendor": "nvidia",
+        "architecture": "ampere",
+        "device": "",
+        "description": ""
+      },
+      "isFallbackAdapter": null,
+      "features": [
+        "depth32float-stencil8",
+        "rg11b10ufloat-renderable",
+        "bgra8unorm-storage",
+        "texture-formats-tier1",
+        "texture-compression-bc",
+        "dual-source-blending",
+        "core-features-and-limits",
+        "float32-filterable",
+        "indirect-first-instance",
+        "float32-blendable"
+      ]
+    },
+    "device": {
+      "ok": true,
+      "label": ""
+    },
+    "fallbackAdapter": null
+  },
+  "cachesPlain": [
+    {
+      "name": "qa-p1-cache-v1",
+      "keys": [
+        "http://127.0.0.1:4173/__qa-cache/https%3A%2F%2Fcdn.jsdelivr.net%2Fnpm%2Fonnxruntime-web%401.21.0-dev.20250206-d981b153d3%2Fdist%2Fort-wasm-simd-threaded.jsep.wasm",
+        "http://127.0.0.1:4173/__qa-cache-meta/https%3A%2F%2Fcdn.jsdelivr.net%2Fnpm%2Fonnxruntime-web%401.21.0-dev.20250206-d981b153d3%2Fdist%2Fort-wasm-simd-threaded.jsep.wasm",
+        "http://127.0.0.1:4173/__qa-cache/%2Fmodel%2Fmodel_fp16.onnx",
+        "http://127.0.0.1:4173/__qa-cache-meta/%2Fmodel%2Fmodel_fp16.onnx",
+        "http://127.0.0.1:4173/__qa-cache/https%3A%2F%2Fcdn.jsdelivr.net%2Fnpm%2Fonnxruntime-web%401.21.0-dev.20250206-d981b153d3%2Fdist%2Fort-wasm-simd-threaded.jsep.mjs",
+        "http://127.0.0.1:4173/__qa-cache-meta/https%3A%2F%2Fcdn.jsdelivr.net%2Fnpm%2Fonnxruntime-web%401.21.0-dev.20250206-d981b153d3%2Fdist%2Fort-wasm-simd-threaded.jsep.mjs"
+      ],
+      "estimate": {
+        "quota": 10858934932,
+        "usage": 121516692,
+        "usageDetails": {
+          "caches": 121516692
+        }
+      }
+    },
+    {
+      "name": "qa-p1-empty-cache",
+      "keys": [],
+      "estimate": {
+        "quota": 10858934932,
+        "usage": 121516692,
+        "usageDetails": {
+          "caches": 121516692
+        }
+      }
+    }
+  ],
+  "pageEnvIsolated": {
+    "href": "http://127.0.0.1:4174/",
+    "origin": "http://127.0.0.1:4174",
+    "secureContext": true,
+    "crossOriginIsolated": true,
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "hardwareConcurrency": 16,
+    "hasGpu": true,
+    "deviceMemory": 32,
+    "adapter": {
+      "info": {
+        "vendor": "nvidia",
+        "architecture": "ampere",
+        "device": "",
+        "description": ""
+      },
+      "isFallbackAdapter": null,
+      "features": [
+        "depth32float-stencil8",
+        "rg11b10ufloat-renderable",
+        "bgra8unorm-storage",
+        "texture-formats-tier1",
+        "texture-compression-bc",
+        "dual-source-blending",
+        "core-features-and-limits",
+        "float32-filterable",
+        "indirect-first-instance",
+        "float32-blendable"
+      ]
+    },
+    "device": {
+      "ok": true,
+      "label": ""
+    },
+    "fallbackAdapter": null
+  }
+}

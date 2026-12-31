@@ -1,4 +1,6 @@
 import { Button } from "@/components/ui/button";
+import { ProcessingDiagnostics } from "@/components/ProcessingDiagnostics";
+import type { BiRefNetDiagnostics } from "@/lib/birefnet.types";
 import { Download } from "lucide-react";
 import {
   ReactCompareSlider,
@@ -10,6 +12,7 @@ interface ImageCompareResultProps {
   processedImage: string;
   fileName?: string;
   onReset: () => void;
+  diagnostics?: BiRefNetDiagnostics;
 }
 
 export function ImageCompareResult({
@@ -17,6 +20,7 @@ export function ImageCompareResult({
   processedImage,
   fileName,
   onReset,
+  diagnostics,
 }: ImageCompareResultProps) {
   const handleDownload = () => {
     if (processedImage) {
@@ -77,6 +81,7 @@ export function ImageCompareResult({
           下载结果
         </Button>
       </div>
+      {diagnostics && <ProcessingDiagnostics diagnostics={diagnostics} />}
     </div>
   );
 }

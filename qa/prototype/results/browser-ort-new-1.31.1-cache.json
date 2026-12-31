@@ -1,0 +1,1952 @@
+{
+  "generatedAt": "2026-12-31T04:43:35.190Z",
+  "cdpUrl": "http://127.0.0.1:9333",
+  "browserVersion": "159.0.8154.113",
+  "suite": "new",
+  "scenarios": [
+    {
+      "id": "ort-new-1.31.1-webgpu-blob-compare",
+      "suite": "new",
+      "base": "isolated",
+      "pageEnv": {
+        "href": "http://127.0.0.1:4174/",
+        "origin": "http://127.0.0.1:4174",
+        "secureContext": true,
+        "crossOriginIsolated": true,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+        "hardwareConcurrency": 16,
+        "hasGpu": true,
+        "deviceMemory": 32,
+        "adapter": {
+          "info": {
+            "vendor": "nvidia",
+            "architecture": "ampere",
+            "device": "",
+            "description": ""
+          },
+          "isFallbackAdapter": null,
+          "features": [
+            "depth32float-stencil8",
+            "rg11b10ufloat-renderable",
+            "texture-formats-tier1",
+            "bgra8unorm-storage",
+            "texture-compression-bc",
+            "dual-source-blending",
+            "core-features-and-limits",
+            "float32-filterable",
+            "indirect-first-instance",
+            "float32-blendable"
+          ]
+        },
+        "device": {
+          "ok": true,
+          "label": ""
+        },
+        "fallbackAdapter": null
+      },
+      "config": {
+        "wasmPathsMode": "blob",
+        "cacheMode": "network",
+        "cacheModel": false,
+        "ep": "auto",
+        "numThreads": "auto",
+        "runInference": true,
+        "compareWasm": true,
+        "sources": {
+          "mjs": "/vendor/ort-1.31.1/ort-wasm-simd-threaded.asyncify.mjs",
+          "wasm": "/vendor/ort-1.31.1/ort-wasm-simd-threaded.asyncify.wasm",
+          "model": "/model/model_fp16.onnx"
+        },
+        "expectedSha256": {
+          "mjs": "59cf781530e1a16df2a291d78798e3ec1152467edaec402d6f9599d85047c302",
+          "wasm": "ca319e9539cd0f1e291cf56074760121eaf39650f5dbf84b6e52c07f4b2944ec",
+          "model": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81"
+        },
+        "logLevel": "warning",
+        "entryUrl": "/vendor/ort-1.31.1/ort.webgpu.bundle.min.mjs"
+      },
+      "result": {
+        "mode": "ort",
+        "env": {
+          "origin": "http://127.0.0.1:4174",
+          "href": "http://127.0.0.1:4174/worker.mjs",
+          "workerName": "qa-ort-worker",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "secureContext": true,
+          "crossOriginIsolated": true,
+          "hasCaches": true,
+          "hasCryptoSubtle": true,
+          "hardwareConcurrency": 16,
+          "hasSharedArrayBuffer": true,
+          "hasGpu": true,
+          "hasOffscreenCanvas": true,
+          "hasCreateImageBitmap": true,
+          "storage": {
+            "quota": 10737418240,
+            "usage": 0,
+            "usageDetails": {}
+          },
+          "cacheNames": []
+        },
+        "sources": {
+          "mjs": "/vendor/ort-1.31.1/ort-wasm-simd-threaded.asyncify.mjs",
+          "wasm": "/vendor/ort-1.31.1/ort-wasm-simd-threaded.asyncify.wasm",
+          "model": "/model/model_fp16.onnx"
+        },
+        "files": [
+          {
+            "role": "mjs",
+            "src": "/vendor/ort-1.31.1/ort-wasm-simd-threaded.asyncify.mjs",
+            "expectedSha256": "59cf781530e1a16df2a291d78798e3ec1152467edaec402d6f9599d85047c302",
+            "cacheName": null,
+            "cacheMode": "network",
+            "status": 200,
+            "fetchMs": 3.469999998807907,
+            "bytes": 53457,
+            "source": "network",
+            "hashMs": 0.19500000029802322,
+            "sha256": "59cf781530e1a16df2a291d78798e3ec1152467edaec402d6f9599d85047c302",
+            "integrityOk": true,
+            "hasBuf": true,
+            "blobBytes": 53457
+          },
+          {
+            "role": "wasm",
+            "src": "/vendor/ort-1.31.1/ort-wasm-simd-threaded.asyncify.wasm",
+            "expectedSha256": "ca319e9539cd0f1e291cf56074760121eaf39650f5dbf84b6e52c07f4b2944ec",
+            "cacheName": null,
+            "cacheMode": "network",
+            "status": 200,
+            "fetchMs": 70.07499999925494,
+            "bytes": 28747738,
+            "source": "network",
+            "hashMs": 21.695000000298023,
+            "sha256": "ca319e9539cd0f1e291cf56074760121eaf39650f5dbf84b6e52c07f4b2944ec",
+            "integrityOk": true,
+            "hasBuf": true,
+            "blobBytes": 28747738
+          },
+          {
+            "role": "model",
+            "src": "/model/model_fp16.onnx",
+            "expectedSha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+            "cacheName": null,
+            "cacheMode": "network",
+            "status": 200,
+            "fetchMs": 200.5449999999255,
+            "bytes": 98451949,
+            "source": "network",
+            "hashMs": 75.92999999970198,
+            "sha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+            "integrityOk": true,
+            "hasBuf": true,
+            "blobBytes": 98451949
+          }
+        ],
+        "timings": {
+          "importMs": 6.554999999701977,
+          "sessionCreateMs": 5491.375,
+          "modelAndCreateToNowMs": 5935.289999999106,
+          "inputMs": 65.25,
+          "runMs": 3216.535000000149,
+          "wasmSessionCreateMs": 12240.604999998584,
+          "wasmRunMs": 2327.269999999553,
+          "totalMs": 23864.629999998957
+        },
+        "config": {
+          "entryUrl": "/vendor/ort-1.31.1/ort.webgpu.bundle.min.mjs",
+          "ep": "auto",
+          "wasmPathsMode": "blob",
+          "cacheMode": "network",
+          "cacheName": null,
+          "numThreads": "auto",
+          "cacheModel": false,
+          "imageUrl": "/og.png"
+        },
+        "webgpuProbe": {
+          "hasGpu": true,
+          "withDevice": false,
+          "adapterMs": 25.950000001117587,
+          "adapter": {
+            "info": {
+              "vendor": "nvidia",
+              "architecture": "ampere",
+              "device": "",
+              "description": "",
+              "subgroupMinSize": 32,
+              "subgroupMaxSize": 32
+            },
+            "isFallbackAdapter": null,
+            "featureCount": 19,
+            "features": [
+              "depth32float-stencil8",
+              "rg11b10ufloat-renderable",
+              "bgra8unorm-storage",
+              "texture-formats-tier1",
+              "texture-compression-bc",
+              "dual-source-blending",
+              "core-features-and-limits",
+              "float32-filterable",
+              "indirect-first-instance",
+              "float32-blendable",
+              "depth-clip-control",
+              "texture-compression-bc-sliced-3d",
+              "clip-distances",
+              "timestamp-query",
+              "texture-formats-tier2",
+              "shader-f16",
+              "primitive-index",
+              "texture-component-swizzle",
+              "subgroups"
+            ],
+            "limits": {
+              "maxTextureDimension2D": 16384,
+              "maxBufferSize": 2147483648,
+              "maxComputeWorkgroupsPerDimension": 65535,
+              "maxComputeInvocationsPerWorkgroup": 1024,
+              "maxComputeWorkgroupSizeX": 1024
+            }
+          },
+          "fallbackAdapter": null
+        },
+        "blobUrls": {
+          "mjs": "blob:http://127.0.0.1:4174/87422dc8-8d31-4419-a20a-560888e25fc9",
+          "wasm": "blob:http://127.0.0.1:4174/db260e52-6a8f-4a18-8595-9a6dc990c05f"
+        },
+        "ort": {
+          "version": "1.31.1",
+          "hasInferenceSession": true,
+          "hasTensor": true
+        },
+        "requestedThreads": 4,
+        "appliedWasmPaths": {
+          "mjs": "blob:http://127.0.0.1:4174/87422dc8-8d31-4419-a20a-560888e25fc9",
+          "wasm": "blob:http://127.0.0.1:4174/db260e52-6a8f-4a18-8595-9a6dc990c05f"
+        },
+        "backend": "webgpu",
+        "createError": null,
+        "session": {
+          "backend": "webgpu",
+          "webgpuRequested": true,
+          "createError": null,
+          "webgpuDeviceSet": true,
+          "webgpuAdapterSet": false,
+          "adapter": null,
+          "wasmThreadsEffective": 4,
+          "wasmProxy": false
+        },
+        "gpuStats": {
+          "requestAdapterCalls": 2,
+          "requestDeviceCalls": 1,
+          "adapters": [
+            {
+              "info": {
+                "vendor": "nvidia",
+                "architecture": "ampere",
+                "device": "",
+                "description": ""
+              },
+              "isFallbackAdapter": null
+            },
+            {
+              "info": {
+                "vendor": "nvidia",
+                "architecture": "ampere",
+                "device": "",
+                "description": ""
+              },
+              "isFallbackAdapter": null
+            }
+          ],
+          "devices": 1,
+          "errors": [],
+          "patchedRequestAdapter": true,
+          "patchedRequestDevice": true
+        },
+        "workerStats": {
+          "created": [
+            {
+              "t": 463,
+              "url": "blob:http://127.0.0.1:4174/87422dc8-8d31-4419-a20a-560888e25fc9",
+              "name": "em-pthread",
+              "type": "module"
+            },
+            {
+              "t": 463,
+              "url": "blob:http://127.0.0.1:4174/87422dc8-8d31-4419-a20a-560888e25fc9",
+              "name": "em-pthread",
+              "type": "module"
+            },
+            {
+              "t": 463,
+              "url": "blob:http://127.0.0.1:4174/87422dc8-8d31-4419-a20a-560888e25fc9",
+              "name": "em-pthread",
+              "type": "module"
+            }
+          ],
+          "errors": [],
+          "closed": [],
+          "instrumentError": "TypeError: Cannot assign to read only property 'prototype' of function 'class extends OrigWorker {\n    constructor(url, options) {\n      super(url, options);\n      const rec = { t: Ma...<omitted>... }'"
+        },
+        "input": {
+          "imageUrl": "/og.png",
+          "sourceWidth": 3984,
+          "sourceHeight": 2442,
+          "tensorSize": 786432
+        },
+        "output": {
+          "names": [
+            "output_image"
+          ],
+          "name": "output_image",
+          "type": "float32",
+          "dims": [
+            1,
+            1,
+            512,
+            512
+          ],
+          "dataCtor": "Float32Array",
+          "length": 262144,
+          "isFloat32Array": true,
+          "isExpectedLength": true,
+          "stats": {
+            "length": 262144,
+            "min": -26.1875,
+            "max": 17.140625,
+            "mean": 7.420686575467698,
+            "finite": 262144,
+            "nonFinite": 0,
+            "alphaMean255": 190.2440560713982,
+            "alphaMin255": 1.080073810763752e-9,
+            "alphaMax255": 254.99999082805778,
+            "first8": [
+              -11.015625,
+              -11.8046875,
+              -12.171875,
+              -12.515625,
+              -12.7578125,
+              -12.703125,
+              -12.609375,
+              -12.578125
+            ],
+            "middle4": [
+              -13.9375,
+              -13.5703125,
+              -13.078125,
+              -13.2109375
+            ]
+          }
+        },
+        "compare": {
+          "wasm": {
+            "type": "float32",
+            "dims": [
+              1,
+              1,
+              512,
+              512
+            ],
+            "stats": {
+              "length": 262144,
+              "min": -26.079191207885742,
+              "max": 17.245037078857422,
+              "mean": 7.424852077104589,
+              "finite": 262144,
+              "nonFinite": 0,
+              "alphaMean255": 190.24012111487212,
+              "alphaMin255": 1.2036254063872762e-9,
+              "alphaMax255": 254.99999173741915,
+              "first8": [
+                -10.971083641052246,
+                -11.782246589660645,
+                -12.132596015930176,
+                -12.421977996826172,
+                -12.706306457519531,
+                -12.64608383178711,
+                -12.576239585876465,
+                -12.509222984313965
+              ],
+              "middle4": [
+                -14.065169334411621,
+                -13.761506080627441,
+                -13.071305274963379,
+                -13.20537281036377
+              ]
+            }
+          },
+          "lengthCompared": 262144,
+          "maxAbsDiff": 0.8210659027099609,
+          "meanAbsDiff": 0.041171451707185724,
+          "countOver1e_3": 257624,
+          "countOver0_1": 18418
+        },
+        "ok": true,
+        "console": [
+          "error: \u001b[0;93m2026-12-31 12:43:37.250514 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.0_1/Div_1'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:43:37.252414 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.0_1/Div'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:43:37.261324 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Ceil node '/m/bb/layers.0/Ceil_1'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:43:37.268424 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.1_1/Div_1'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:43:37.269224 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.1_1/Div'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:43:37.278394 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Ceil node '/m/bb/layers.1/Ceil_1'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:43:37.287634 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.2_1/Div_1'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:43:37.288298 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.2_1/Div'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:43:37.299873 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Ceil node '/m/bb/layers.2/Ceil_1'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:43:37.310639 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.3_1/Div_1'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:43:37.311038 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.3_1/Div'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:43:37.316163 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Ceil node '/m/bb/layers.3/Ceil_1'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:43:37.615103 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.0_1/Div_1'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:43:37.615423 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.0_1/Div'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:43:37.615594 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Ceil node '/m/bb/layers.0/Ceil_1'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:43:37.616024 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.1_1/Div_1'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:43:37.616344 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.1_1/Div'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:43:37.616544 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Ceil node '/m/bb/layers.1/Ceil_1'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:43:37.616898 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.2_1/Div_1'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:43:37.617219 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.2_1/Div'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:43:37.617499 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Ceil node '/m/bb/layers.2/Ceil_1'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:43:37.617868 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.3_1/Div_1'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:43:37.618174 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.3_1/Div'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:43:37.618548 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Ceil node '/m/bb/layers.3/Ceil_1'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:43:39.029868 [W:onnxruntime:, session_state.cc:1598 VerifyEachNodeIsAssignedToAnEp] Some nodes were not assigned to the preferred execution providers which may or may not have an negative impact on performance. e.g. ORT explicitly assigns shape related ops to CPU to improve perf.\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:43:39.030269 [W:onnxruntime:, session_state.cc:1600 VerifyEachNodeIsAssignedToAnEp] Rerunning with verbose output on a non-minimal build will show node assignments.\u001b[m"
+        ],
+        "consoleStats": {
+          "total": 26,
+          "webgpuValidationErrors": 0,
+          "firstValidationError": null
+        },
+        "finishedAt": "2026-12-31T04:43:59.581Z",
+        "logs": [
+          {
+            "t": 511,
+            "stage": "start",
+            "data": {
+              "entryUrl": "/vendor/ort-1.31.1/ort.webgpu.bundle.min.mjs",
+              "ep": "auto",
+              "wasmPathsMode": "blob",
+              "cacheMode": "network",
+              "cacheName": null,
+              "numThreads": "auto",
+              "cacheModel": false,
+              "imageUrl": "/og.png"
+            }
+          },
+          {
+            "t": 541,
+            "stage": "fetched",
+            "data": {
+              "role": "mjs",
+              "bytes": 53457,
+              "sha256": "59cf781530e1a16df2a291d78798e3ec1152467edaec402d6f9599d85047c302",
+              "fetchMs": 3,
+              "hashMs": 0,
+              "cacheWriteMs": 0
+            }
+          },
+          {
+            "t": 640,
+            "stage": "fetched",
+            "data": {
+              "role": "wasm",
+              "bytes": 28747738,
+              "sha256": "ca319e9539cd0f1e291cf56074760121eaf39650f5dbf84b6e52c07f4b2944ec",
+              "fetchMs": 70,
+              "hashMs": 22,
+              "cacheWriteMs": 0
+            }
+          },
+          {
+            "t": 953,
+            "stage": "fetched",
+            "data": {
+              "role": "model",
+              "bytes": 98451949,
+              "sha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+              "fetchMs": 201,
+              "hashMs": 76,
+              "cacheWriteMs": 0
+            }
+          }
+        ]
+      },
+      "evaluateMs": 23879,
+      "elapsedMs": 24396,
+      "requests": [
+        {
+          "t": 38,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4174/harness.js",
+          "resourceType": "script"
+        },
+        {
+          "t": 47,
+          "kind": "response",
+          "url": "http://127.0.0.1:4174/harness.js",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        },
+        {
+          "t": 519,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "resourceType": "script"
+        },
+        {
+          "t": 525,
+          "kind": "response",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        },
+        {
+          "t": 667,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4174/model/model_fp16.onnx",
+          "resourceType": "fetch"
+        },
+        {
+          "t": 668,
+          "kind": "response",
+          "url": "http://127.0.0.1:4174/model/model_fp16.onnx",
+          "status": 200,
+          "resourceType": "fetch",
+          "fromSW": false
+        },
+        {
+          "t": 6462,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4174/og.png",
+          "resourceType": "fetch"
+        },
+        {
+          "t": 6465,
+          "kind": "response",
+          "url": "http://127.0.0.1:4174/og.png",
+          "status": 200,
+          "resourceType": "fetch",
+          "fromSW": false
+        }
+      ],
+      "console": [
+        {
+          "t": 388,
+          "type": "warning",
+          "text": "The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127",
+          "url": "",
+          "line": 4
+        },
+        {
+          "t": 516,
+          "type": "warning",
+          "text": "No available adapters.",
+          "url": "http://127.0.0.1:4174/",
+          "line": 0
+        },
+        {
+          "t": 2062,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:43:37.250514 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.0_1/Div_1'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 2063,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:43:37.252414 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.0_1/Div'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 2071,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:43:37.261324 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Ceil node '/m/bb/layers.0/Ceil_1'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 2079,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:43:37.268424 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.1_1/Div_1'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 2079,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:43:37.269224 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.1_1/Div'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 2088,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:43:37.278394 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Ceil node '/m/bb/layers.1/Ceil_1'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 2098,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:43:37.287634 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.2_1/Div_1'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 2098,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:43:37.288298 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.2_1/Div'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 2110,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:43:37.299873 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Ceil node '/m/bb/layers.2/Ceil_1'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 2121,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:43:37.310639 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.3_1/Div_1'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 2121,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:43:37.311038 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.3_1/Div'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 2126,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:43:37.316163 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Ceil node '/m/bb/layers.3/Ceil_1'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 2425,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:43:37.615103 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.0_1/Div_1'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 2426,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:43:37.615423 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.0_1/Div'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 2426,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:43:37.615594 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Ceil node '/m/bb/layers.0/Ceil_1'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 2426,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:43:37.616024 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.1_1/Div_1'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 2426,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:43:37.616344 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.1_1/Div'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 2427,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:43:37.616544 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Ceil node '/m/bb/layers.1/Ceil_1'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 2427,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:43:37.616898 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.2_1/Div_1'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 2427,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:43:37.617219 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.2_1/Div'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 2427,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:43:37.617499 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Ceil node '/m/bb/layers.2/Ceil_1'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 2428,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:43:37.617868 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.3_1/Div_1'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 2428,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:43:37.618174 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.3_1/Div'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 2428,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:43:37.618548 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Ceil node '/m/bb/layers.3/Ceil_1'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 3840,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:43:39.029868 [W:onnxruntime:, session_state.cc:1598 VerifyEachNodeIsAssignedToAnEp] Some nodes were not assigned to the preferred execution providers which may or may not have an negative impact on performance. e.g. ORT explicitly assigns shape related ops to CPU to improve perf.\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 3841,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:43:39.030269 [W:onnxruntime:, session_state.cc:1600 VerifyEachNodeIsAssignedToAnEp] Rerunning with verbose output on a non-minimal build will show node assignments.\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        }
+      ],
+      "pageErrors": [],
+      "workers": [
+        {
+          "t": 523,
+          "url": "http://127.0.0.1:4174/worker.mjs"
+        },
+        {
+          "t": 1002,
+          "url": "blob:http://127.0.0.1:4174/87422dc8-8d31-4419-a20a-560888e25fc9"
+        },
+        {
+          "t": 1003,
+          "url": "blob:http://127.0.0.1:4174/87422dc8-8d31-4419-a20a-560888e25fc9"
+        },
+        {
+          "t": 1007,
+          "url": "blob:http://127.0.0.1:4174/87422dc8-8d31-4419-a20a-560888e25fc9"
+        }
+      ]
+    },
+    {
+      "id": "ort-new-1.31.1-cache-populate",
+      "suite": "new",
+      "base": "isolated",
+      "pageEnv": {
+        "href": "http://127.0.0.1:4174/",
+        "origin": "http://127.0.0.1:4174",
+        "secureContext": true,
+        "crossOriginIsolated": true,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+        "hardwareConcurrency": 16,
+        "hasGpu": true,
+        "deviceMemory": 32,
+        "adapter": {
+          "info": {
+            "vendor": "nvidia",
+            "architecture": "ampere",
+            "device": "",
+            "description": ""
+          },
+          "isFallbackAdapter": null,
+          "features": [
+            "depth32float-stencil8",
+            "rg11b10ufloat-renderable",
+            "texture-formats-tier1",
+            "bgra8unorm-storage",
+            "texture-compression-bc",
+            "dual-source-blending",
+            "core-features-and-limits",
+            "float32-filterable",
+            "indirect-first-instance",
+            "float32-blendable"
+          ]
+        },
+        "device": {
+          "ok": true,
+          "label": ""
+        },
+        "fallbackAdapter": null
+      },
+      "config": {
+        "mode": "cache",
+        "cacheName": "qa-p1-cache-ort-1.31.1",
+        "cacheMode": "cache-first",
+        "sources": {
+          "mjs": "/vendor/ort-1.31.1/ort-wasm-simd-threaded.asyncify.mjs",
+          "wasm": "/vendor/ort-1.31.1/ort-wasm-simd-threaded.asyncify.wasm",
+          "model": "/model/model_fp16.onnx"
+        },
+        "expectedSha256": {
+          "mjs": "59cf781530e1a16df2a291d78798e3ec1152467edaec402d6f9599d85047c302",
+          "wasm": "ca319e9539cd0f1e291cf56074760121eaf39650f5dbf84b6e52c07f4b2944ec",
+          "model": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81"
+        },
+        "roles": [
+          "mjs",
+          "wasm",
+          "model"
+        ],
+        "entryUrl": "/vendor/ort-1.31.1/ort.webgpu.bundle.min.mjs"
+      },
+      "result": {
+        "mode": "cache",
+        "env": {
+          "origin": "http://127.0.0.1:4174",
+          "href": "http://127.0.0.1:4174/worker.mjs",
+          "workerName": "qa-ort-worker",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "secureContext": true,
+          "crossOriginIsolated": true,
+          "hasCaches": true,
+          "hasCryptoSubtle": true,
+          "hardwareConcurrency": 16,
+          "hasSharedArrayBuffer": true,
+          "hasGpu": true,
+          "hasOffscreenCanvas": true,
+          "hasCreateImageBitmap": true,
+          "storage": {
+            "quota": 10737418240,
+            "usage": 0,
+            "usageDetails": {}
+          },
+          "cacheNames": []
+        },
+        "cacheName": "qa-p1-cache-ort-1.31.1",
+        "cacheMode": "cache-first",
+        "sources": {
+          "mjs": "/vendor/ort-1.31.1/ort-wasm-simd-threaded.asyncify.mjs",
+          "wasm": "/vendor/ort-1.31.1/ort-wasm-simd-threaded.asyncify.wasm",
+          "model": "/model/model_fp16.onnx"
+        },
+        "files": [
+          {
+            "role": "mjs",
+            "src": "/vendor/ort-1.31.1/ort-wasm-simd-threaded.asyncify.mjs",
+            "expectedSha256": "59cf781530e1a16df2a291d78798e3ec1152467edaec402d6f9599d85047c302",
+            "cacheName": "qa-p1-cache-ort-1.31.1",
+            "cacheMode": "cache-first",
+            "status": 200,
+            "fetchMs": 3.449999999254942,
+            "bytes": 53457,
+            "source": "network",
+            "hashMs": 0.2700000014156103,
+            "sha256": "59cf781530e1a16df2a291d78798e3ec1152467edaec402d6f9599d85047c302",
+            "integrityOk": true,
+            "cacheWriteMs": 1.0099999997764826,
+            "cached": true,
+            "totalMs": 5.629999998956919,
+            "readbackBytes": 53457,
+            "readbackSha256": "59cf781530e1a16df2a291d78798e3ec1152467edaec402d6f9599d85047c302",
+            "readbackOk": true,
+            "hasBuf": true,
+            "blobBytes": 53457
+          },
+          {
+            "role": "wasm",
+            "src": "/vendor/ort-1.31.1/ort-wasm-simd-threaded.asyncify.wasm",
+            "expectedSha256": "ca319e9539cd0f1e291cf56074760121eaf39650f5dbf84b6e52c07f4b2944ec",
+            "cacheName": "qa-p1-cache-ort-1.31.1",
+            "cacheMode": "cache-first",
+            "status": 200,
+            "fetchMs": 61.080000000074506,
+            "bytes": 28747738,
+            "source": "network",
+            "hashMs": 20.174999998882413,
+            "sha256": "ca319e9539cd0f1e291cf56074760121eaf39650f5dbf84b6e52c07f4b2944ec",
+            "integrityOk": true,
+            "cacheWriteMs": 47.50999999977648,
+            "cached": true,
+            "totalMs": 135.94999999925494,
+            "readbackBytes": 28747738,
+            "readbackSha256": "ca319e9539cd0f1e291cf56074760121eaf39650f5dbf84b6e52c07f4b2944ec",
+            "readbackOk": true,
+            "hasBuf": true,
+            "blobBytes": 28747738
+          },
+          {
+            "role": "model",
+            "src": "/model/model_fp16.onnx",
+            "expectedSha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+            "cacheName": "qa-p1-cache-ort-1.31.1",
+            "cacheMode": "cache-first",
+            "status": 200,
+            "fetchMs": 211.5,
+            "bytes": 98451949,
+            "source": "network",
+            "hashMs": 81.39999999850988,
+            "sha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+            "integrityOk": true,
+            "cacheWriteMs": 167.25999999977648,
+            "cached": true,
+            "totalMs": 492.82499999925494,
+            "readbackBytes": 98451949,
+            "readbackSha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+            "readbackOk": true,
+            "hasBuf": true,
+            "blobBytes": 98451949
+          }
+        ],
+        "storage": {
+          "quota": 10864673389,
+          "usage": 127255149,
+          "usageDetails": {
+            "caches": 127255149
+          }
+        },
+        "snapshot": {
+          "name": "qa-p1-cache-ort-1.31.1",
+          "count": 6,
+          "entries": [
+            {
+              "url": "http://127.0.0.1:4174/__qa-cache/%2Fvendor%2Fort-1.31.1%2Fort-wasm-simd-threaded.asyncify.mjs",
+              "size": 53457,
+              "kind": "payload",
+              "contentType": "application/javascript"
+            },
+            {
+              "url": "http://127.0.0.1:4174/__qa-cache-meta/%2Fvendor%2Fort-1.31.1%2Fort-wasm-simd-threaded.asyncify.mjs",
+              "size": 237,
+              "kind": "meta",
+              "contentType": "application/json"
+            },
+            {
+              "url": "http://127.0.0.1:4174/__qa-cache/%2Fvendor%2Fort-1.31.1%2Fort-wasm-simd-threaded.asyncify.wasm",
+              "size": 28747738,
+              "kind": "payload",
+              "contentType": "application/wasm"
+            },
+            {
+              "url": "http://127.0.0.1:4174/__qa-cache-meta/%2Fvendor%2Fort-1.31.1%2Fort-wasm-simd-threaded.asyncify.wasm",
+              "size": 236,
+              "kind": "meta",
+              "contentType": "application/json"
+            },
+            {
+              "url": "http://127.0.0.1:4174/__qa-cache/%2Fmodel%2Fmodel_fp16.onnx",
+              "size": 98451949,
+              "kind": "payload",
+              "contentType": "application/octet-stream"
+            },
+            {
+              "url": "http://127.0.0.1:4174/__qa-cache-meta/%2Fmodel%2Fmodel_fp16.onnx",
+              "size": 212,
+              "kind": "meta",
+              "contentType": "application/json"
+            }
+          ]
+        },
+        "ok": true,
+        "console": [],
+        "consoleStats": {
+          "total": 0,
+          "webgpuValidationErrors": 0,
+          "firstValidationError": null
+        },
+        "finishedAt": "2026-12-31T04:44:00.899Z",
+        "logs": [
+          {
+            "t": 486,
+            "stage": "fetched",
+            "data": {
+              "role": "mjs",
+              "bytes": 53457,
+              "sha256": "59cf781530e1a16df2a291d78798e3ec1152467edaec402d6f9599d85047c302",
+              "fetchMs": 3,
+              "hashMs": 0,
+              "cacheWriteMs": 1
+            }
+          },
+          {
+            "t": 486,
+            "stage": "cache-role-done",
+            "data": {
+              "role": "mjs",
+              "source": "network",
+              "bytes": 53457,
+              "readbackOk": true
+            }
+          },
+          {
+            "t": 622,
+            "stage": "fetched",
+            "data": {
+              "role": "wasm",
+              "bytes": 28747738,
+              "sha256": "ca319e9539cd0f1e291cf56074760121eaf39650f5dbf84b6e52c07f4b2944ec",
+              "fetchMs": 61,
+              "hashMs": 20,
+              "cacheWriteMs": 48
+            }
+          },
+          {
+            "t": 663,
+            "stage": "cache-role-done",
+            "data": {
+              "role": "wasm",
+              "source": "network",
+              "bytes": 28747738,
+              "readbackOk": true
+            }
+          },
+          {
+            "t": 1155,
+            "stage": "fetched",
+            "data": {
+              "role": "model",
+              "bytes": 98451949,
+              "sha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+              "fetchMs": 212,
+              "hashMs": 81,
+              "cacheWriteMs": 167
+            }
+          },
+          {
+            "t": 1303,
+            "stage": "cache-role-done",
+            "data": {
+              "role": "model",
+              "source": "network",
+              "bytes": 98451949,
+              "readbackOk": true
+            }
+          }
+        ]
+      },
+      "evaluateMs": 839,
+      "elapsedMs": 1315,
+      "requests": [
+        {
+          "t": 24418,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4174/harness.js",
+          "resourceType": "script"
+        },
+        {
+          "t": 24421,
+          "kind": "response",
+          "url": "http://127.0.0.1:4174/harness.js",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        },
+        {
+          "t": 24873,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "resourceType": "script"
+        },
+        {
+          "t": 24878,
+          "kind": "response",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        },
+        {
+          "t": 25063,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4174/model/model_fp16.onnx",
+          "resourceType": "fetch"
+        },
+        {
+          "t": 25065,
+          "kind": "response",
+          "url": "http://127.0.0.1:4174/model/model_fp16.onnx",
+          "status": 200,
+          "resourceType": "fetch",
+          "fromSW": false
+        }
+      ],
+      "console": [
+        {
+          "t": 24745,
+          "type": "warning",
+          "text": "The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127",
+          "url": "",
+          "line": 4
+        },
+        {
+          "t": 24872,
+          "type": "warning",
+          "text": "No available adapters.",
+          "url": "http://127.0.0.1:4174/",
+          "line": 0
+        }
+      ],
+      "pageErrors": [],
+      "workers": [
+        {
+          "t": 24876,
+          "url": "http://127.0.0.1:4174/worker.mjs"
+        }
+      ]
+    },
+    {
+      "id": "ort-new-1.31.1-cache-blob-webgpu-cacheonly",
+      "suite": "new",
+      "base": "isolated",
+      "pageEnv": {
+        "href": "http://127.0.0.1:4174/",
+        "origin": "http://127.0.0.1:4174",
+        "secureContext": true,
+        "crossOriginIsolated": true,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+        "hardwareConcurrency": 16,
+        "hasGpu": true,
+        "deviceMemory": 32,
+        "adapter": {
+          "info": {
+            "vendor": "nvidia",
+            "architecture": "ampere",
+            "device": "",
+            "description": ""
+          },
+          "isFallbackAdapter": null,
+          "features": [
+            "depth32float-stencil8",
+            "rg11b10ufloat-renderable",
+            "texture-formats-tier1",
+            "bgra8unorm-storage",
+            "texture-compression-bc",
+            "dual-source-blending",
+            "core-features-and-limits",
+            "float32-filterable",
+            "indirect-first-instance",
+            "float32-blendable"
+          ]
+        },
+        "device": {
+          "ok": true,
+          "label": ""
+        },
+        "fallbackAdapter": null
+      },
+      "config": {
+        "wasmPathsMode": "blob",
+        "cacheName": "qa-p1-cache-ort-1.31.1",
+        "cacheMode": "cache-only",
+        "cacheModel": true,
+        "ep": "auto",
+        "numThreads": "auto",
+        "runInference": true,
+        "sources": {
+          "mjs": "/vendor/ort-1.31.1/ort-wasm-simd-threaded.asyncify.mjs",
+          "wasm": "/vendor/ort-1.31.1/ort-wasm-simd-threaded.asyncify.wasm",
+          "model": "/model/model_fp16.onnx"
+        },
+        "expectedSha256": {
+          "mjs": "59cf781530e1a16df2a291d78798e3ec1152467edaec402d6f9599d85047c302",
+          "wasm": "ca319e9539cd0f1e291cf56074760121eaf39650f5dbf84b6e52c07f4b2944ec",
+          "model": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81"
+        },
+        "entryUrl": "/vendor/ort-1.31.1/ort.webgpu.bundle.min.mjs"
+      },
+      "result": {
+        "mode": "ort",
+        "env": {
+          "origin": "http://127.0.0.1:4174",
+          "href": "http://127.0.0.1:4174/worker.mjs",
+          "workerName": "qa-ort-worker",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "secureContext": true,
+          "crossOriginIsolated": true,
+          "hasCaches": true,
+          "hasCryptoSubtle": true,
+          "hardwareConcurrency": 16,
+          "hasSharedArrayBuffer": true,
+          "hasGpu": true,
+          "hasOffscreenCanvas": true,
+          "hasCreateImageBitmap": true,
+          "storage": {
+            "quota": 10864673389,
+            "usage": 127255149,
+            "usageDetails": {
+              "caches": 127255149
+            }
+          },
+          "cacheNames": [
+            "qa-p1-cache-ort-1.31.1"
+          ]
+        },
+        "sources": {
+          "mjs": "/vendor/ort-1.31.1/ort-wasm-simd-threaded.asyncify.mjs",
+          "wasm": "/vendor/ort-1.31.1/ort-wasm-simd-threaded.asyncify.wasm",
+          "model": "/model/model_fp16.onnx"
+        },
+        "files": [
+          {
+            "role": "mjs",
+            "src": "/vendor/ort-1.31.1/ort-wasm-simd-threaded.asyncify.mjs",
+            "expectedSha256": "59cf781530e1a16df2a291d78798e3ec1152467edaec402d6f9599d85047c302",
+            "cacheName": "qa-p1-cache-ort-1.31.1",
+            "cacheMode": "cache-only",
+            "cacheReadMs": 0.47000000067055225,
+            "hashMs": 0.11999999918043613,
+            "source": "cache",
+            "bytes": 53457,
+            "sha256": "59cf781530e1a16df2a291d78798e3ec1152467edaec402d6f9599d85047c302",
+            "integrityOk": true,
+            "meta": {
+              "role": "mjs",
+              "src": "/vendor/ort-1.31.1/ort-wasm-simd-threaded.asyncify.mjs",
+              "sha256": "59cf781530e1a16df2a291d78798e3ec1152467edaec402d6f9599d85047c302",
+              "bytes": 53457,
+              "mime": "application/javascript",
+              "storedAt": "2026-12-31T04:44:00.075Z"
+            },
+            "hasBuf": true,
+            "blobBytes": 53457
+          },
+          {
+            "role": "wasm",
+            "src": "/vendor/ort-1.31.1/ort-wasm-simd-threaded.asyncify.wasm",
+            "expectedSha256": "ca319e9539cd0f1e291cf56074760121eaf39650f5dbf84b6e52c07f4b2944ec",
+            "cacheName": "qa-p1-cache-ort-1.31.1",
+            "cacheMode": "cache-only",
+            "cacheReadMs": 18.994999999180436,
+            "hashMs": 20.449999999254942,
+            "source": "cache",
+            "bytes": 28747738,
+            "sha256": "ca319e9539cd0f1e291cf56074760121eaf39650f5dbf84b6e52c07f4b2944ec",
+            "integrityOk": true,
+            "meta": {
+              "role": "wasm",
+              "src": "/vendor/ort-1.31.1/ort-wasm-simd-threaded.asyncify.wasm",
+              "sha256": "ca319e9539cd0f1e291cf56074760121eaf39650f5dbf84b6e52c07f4b2944ec",
+              "bytes": 28747738,
+              "mime": "application/wasm",
+              "storedAt": "2026-12-31T04:44:00.212Z"
+            },
+            "hasBuf": true,
+            "blobBytes": 28747738
+          },
+          {
+            "role": "model",
+            "src": "/model/model_fp16.onnx",
+            "expectedSha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+            "cacheName": "qa-p1-cache-ort-1.31.1",
+            "cacheMode": "cache-only",
+            "cacheReadMs": 70.86999999918044,
+            "hashMs": 75.38499999977648,
+            "source": "cache",
+            "bytes": 98451949,
+            "sha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+            "integrityOk": true,
+            "meta": {
+              "role": "model",
+              "src": "/model/model_fp16.onnx",
+              "sha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+              "bytes": 98451949,
+              "mime": "application/octet-stream",
+              "storedAt": "2026-12-31T04:44:00.745Z"
+            },
+            "hasBuf": true,
+            "blobBytes": 98451949
+          }
+        ],
+        "timings": {
+          "importMs": 6.945000000298023,
+          "sessionCreateMs": 5701.640000000596,
+          "modelAndCreateToNowMs": 5959.6150000002235,
+          "inputMs": 68.58999999985099,
+          "runMs": 3269.0800000000745,
+          "totalMs": 9335.070000000298
+        },
+        "config": {
+          "entryUrl": "/vendor/ort-1.31.1/ort.webgpu.bundle.min.mjs",
+          "ep": "auto",
+          "wasmPathsMode": "blob",
+          "cacheMode": "cache-only",
+          "cacheName": "qa-p1-cache-ort-1.31.1",
+          "numThreads": "auto",
+          "cacheModel": true,
+          "imageUrl": "/og.png"
+        },
+        "webgpuProbe": {
+          "hasGpu": true,
+          "withDevice": false,
+          "adapterMs": 21.929999999701977,
+          "adapter": {
+            "info": {
+              "vendor": "nvidia",
+              "architecture": "ampere",
+              "device": "",
+              "description": "",
+              "subgroupMinSize": 32,
+              "subgroupMaxSize": 32
+            },
+            "isFallbackAdapter": null,
+            "featureCount": 19,
+            "features": [
+              "depth32float-stencil8",
+              "rg11b10ufloat-renderable",
+              "bgra8unorm-storage",
+              "texture-formats-tier1",
+              "texture-compression-bc",
+              "dual-source-blending",
+              "core-features-and-limits",
+              "float32-filterable",
+              "indirect-first-instance",
+              "float32-blendable",
+              "depth-clip-control",
+              "texture-compression-bc-sliced-3d",
+              "texture-formats-tier2",
+              "clip-distances",
+              "timestamp-query",
+              "shader-f16",
+              "primitive-index",
+              "texture-component-swizzle",
+              "subgroups"
+            ],
+            "limits": {
+              "maxTextureDimension2D": 16384,
+              "maxBufferSize": 2147483648,
+              "maxComputeWorkgroupsPerDimension": 65535,
+              "maxComputeInvocationsPerWorkgroup": 1024,
+              "maxComputeWorkgroupSizeX": 1024
+            }
+          },
+          "fallbackAdapter": null
+        },
+        "blobUrls": {
+          "mjs": "blob:http://127.0.0.1:4174/aa3625d6-f1d4-43db-8532-11098268c610",
+          "wasm": "blob:http://127.0.0.1:4174/73842091-d769-4e36-957a-04385351ed3f"
+        },
+        "ort": {
+          "version": "1.31.1",
+          "hasInferenceSession": true,
+          "hasTensor": true
+        },
+        "requestedThreads": 4,
+        "appliedWasmPaths": {
+          "mjs": "blob:http://127.0.0.1:4174/aa3625d6-f1d4-43db-8532-11098268c610",
+          "wasm": "blob:http://127.0.0.1:4174/73842091-d769-4e36-957a-04385351ed3f"
+        },
+        "backend": "webgpu",
+        "createError": null,
+        "session": {
+          "backend": "webgpu",
+          "webgpuRequested": true,
+          "createError": null,
+          "webgpuDeviceSet": true,
+          "webgpuAdapterSet": false,
+          "adapter": null,
+          "wasmThreadsEffective": 4,
+          "wasmProxy": false
+        },
+        "gpuStats": {
+          "requestAdapterCalls": 2,
+          "requestDeviceCalls": 1,
+          "adapters": [
+            {
+              "info": {
+                "vendor": "nvidia",
+                "architecture": "ampere",
+                "device": "",
+                "description": ""
+              },
+              "isFallbackAdapter": null
+            },
+            {
+              "info": {
+                "vendor": "nvidia",
+                "architecture": "ampere",
+                "device": "",
+                "description": ""
+              },
+              "isFallbackAdapter": null
+            }
+          ],
+          "devices": 1,
+          "errors": [],
+          "patchedRequestAdapter": true,
+          "patchedRequestDevice": true
+        },
+        "workerStats": {
+          "created": [
+            {
+              "t": 267,
+              "url": "blob:http://127.0.0.1:4174/aa3625d6-f1d4-43db-8532-11098268c610",
+              "name": "em-pthread",
+              "type": "module"
+            },
+            {
+              "t": 267,
+              "url": "blob:http://127.0.0.1:4174/aa3625d6-f1d4-43db-8532-11098268c610",
+              "name": "em-pthread",
+              "type": "module"
+            },
+            {
+              "t": 267,
+              "url": "blob:http://127.0.0.1:4174/aa3625d6-f1d4-43db-8532-11098268c610",
+              "name": "em-pthread",
+              "type": "module"
+            }
+          ],
+          "errors": [],
+          "closed": [],
+          "instrumentError": "TypeError: Cannot assign to read only property 'prototype' of function 'class extends OrigWorker {\n    constructor(url, options) {\n      super(url, options);\n      const rec = { t: Ma...<omitted>... }'"
+        },
+        "input": {
+          "imageUrl": "/og.png",
+          "sourceWidth": 3984,
+          "sourceHeight": 2442,
+          "tensorSize": 786432
+        },
+        "output": {
+          "names": [
+            "output_image"
+          ],
+          "name": "output_image",
+          "type": "float32",
+          "dims": [
+            1,
+            1,
+            512,
+            512
+          ],
+          "dataCtor": "Float32Array",
+          "length": 262144,
+          "isFloat32Array": true,
+          "isExpectedLength": true,
+          "stats": {
+            "length": 262144,
+            "min": -26.1875,
+            "max": 17.140625,
+            "mean": 7.420686575467698,
+            "finite": 262144,
+            "nonFinite": 0,
+            "alphaMean255": 190.2440560713982,
+            "alphaMin255": 1.080073810763752e-9,
+            "alphaMax255": 254.99999082805778,
+            "first8": [
+              -11.015625,
+              -11.8046875,
+              -12.171875,
+              -12.515625,
+              -12.7578125,
+              -12.703125,
+              -12.609375,
+              -12.578125
+            ],
+            "middle4": [
+              -13.9375,
+              -13.5703125,
+              -13.078125,
+              -13.2109375
+            ]
+          }
+        },
+        "ok": true,
+        "console": [
+          "error: \u001b[0;93m2026-12-31 12:44:02.813283 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.0_1/Div_1'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:44:02.814693 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.0_1/Div'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:44:02.822403 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Ceil node '/m/bb/layers.0/Ceil_1'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:44:02.829853 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.1_1/Div_1'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:44:02.830413 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.1_1/Div'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:44:02.837333 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Ceil node '/m/bb/layers.1/Ceil_1'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:44:02.845138 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.2_1/Div_1'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:44:02.845568 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.2_1/Div'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:44:02.856953 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Ceil node '/m/bb/layers.2/Ceil_1'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:44:02.868043 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.3_1/Div_1'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:44:02.868428 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.3_1/Div'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:44:02.873864 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Ceil node '/m/bb/layers.3/Ceil_1'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:44:03.169968 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.0_1/Div_1'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:44:03.170298 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.0_1/Div'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:44:03.170533 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Ceil node '/m/bb/layers.0/Ceil_1'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:44:03.170798 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.1_1/Div_1'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:44:03.171013 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.1_1/Div'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:44:03.171158 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Ceil node '/m/bb/layers.1/Ceil_1'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:44:03.171358 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.2_1/Div_1'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:44:03.171628 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.2_1/Div'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:44:03.171853 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Ceil node '/m/bb/layers.2/Ceil_1'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:44:03.172093 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.3_1/Div_1'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:44:03.172263 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.3_1/Div'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:44:03.172418 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Ceil node '/m/bb/layers.3/Ceil_1'\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:44:04.665183 [W:onnxruntime:, session_state.cc:1598 VerifyEachNodeIsAssignedToAnEp] Some nodes were not assigned to the preferred execution providers which may or may not have an negative impact on performance. e.g. ORT explicitly assigns shape related ops to CPU to improve perf.\u001b[m",
+          "error: \u001b[0;93m2026-12-31 12:44:04.665438 [W:onnxruntime:, session_state.cc:1600 VerifyEachNodeIsAssignedToAnEp] Rerunning with verbose output on a non-minimal build will show node assignments.\u001b[m"
+        ],
+        "consoleStats": {
+          "total": 26,
+          "webgpuValidationErrors": 0,
+          "firstValidationError": null
+        },
+        "finishedAt": "2026-12-31T04:44:10.714Z",
+        "logs": [
+          {
+            "t": 472,
+            "stage": "start",
+            "data": {
+              "entryUrl": "/vendor/ort-1.31.1/ort.webgpu.bundle.min.mjs",
+              "ep": "auto",
+              "wasmPathsMode": "blob",
+              "cacheMode": "cache-only",
+              "cacheName": "qa-p1-cache-ort-1.31.1",
+              "numThreads": "auto",
+              "cacheModel": true,
+              "imageUrl": "/og.png"
+            }
+          },
+          {
+            "t": 496,
+            "stage": "cache-hit",
+            "data": {
+              "role": "mjs",
+              "bytes": 53457,
+              "sha256": "59cf781530e1a16df2a291d78798e3ec1152467edaec402d6f9599d85047c302",
+              "cacheReadMs": 0,
+              "hashMs": 0
+            }
+          },
+          {
+            "t": 543,
+            "stage": "cache-hit",
+            "data": {
+              "role": "wasm",
+              "bytes": 28747738,
+              "sha256": "ca319e9539cd0f1e291cf56074760121eaf39650f5dbf84b6e52c07f4b2944ec",
+              "cacheReadMs": 19,
+              "hashMs": 20
+            }
+          },
+          {
+            "t": 730,
+            "stage": "cache-hit",
+            "data": {
+              "role": "model",
+              "bytes": 98451949,
+              "sha256": "cdcc278ab17011c8507c83f368935527a7cde826dec4dff7f3dc6e18474f4a81",
+              "cacheReadMs": 71,
+              "hashMs": 75
+            }
+          }
+        ]
+      },
+      "evaluateMs": 9349,
+      "elapsedMs": 9818,
+      "requests": [
+        {
+          "t": 25734,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4174/harness.js",
+          "resourceType": "script"
+        },
+        {
+          "t": 25736,
+          "kind": "response",
+          "url": "http://127.0.0.1:4174/harness.js",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        },
+        {
+          "t": 26182,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "resourceType": "script"
+        },
+        {
+          "t": 26186,
+          "kind": "response",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        },
+        {
+          "t": 32148,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4174/og.png",
+          "resourceType": "fetch"
+        },
+        {
+          "t": 32152,
+          "kind": "response",
+          "url": "http://127.0.0.1:4174/og.png",
+          "status": 200,
+          "resourceType": "fetch",
+          "fromSW": false
+        },
+        {
+          "t": 35562,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4173/harness.js",
+          "resourceType": "script"
+        },
+        {
+          "t": 35631,
+          "kind": "response",
+          "url": "http://127.0.0.1:4173/harness.js",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        },
+        {
+          "t": 35789,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4174/harness.js",
+          "resourceType": "script"
+        },
+        {
+          "t": 35806,
+          "kind": "response",
+          "url": "http://127.0.0.1:4174/harness.js",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        }
+      ],
+      "console": [
+        {
+          "t": 26055,
+          "type": "warning",
+          "text": "The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127",
+          "url": "",
+          "line": 4
+        },
+        {
+          "t": 26180,
+          "type": "warning",
+          "text": "No available adapters.",
+          "url": "http://127.0.0.1:4174/",
+          "line": 0
+        },
+        {
+          "t": 27625,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:44:02.813283 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.0_1/Div_1'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 27625,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:44:02.814693 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.0_1/Div'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 27633,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:44:02.822403 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Ceil node '/m/bb/layers.0/Ceil_1'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 27640,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:44:02.829853 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.1_1/Div_1'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 27641,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:44:02.830413 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.1_1/Div'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 27648,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:44:02.837333 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Ceil node '/m/bb/layers.1/Ceil_1'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 27655,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:44:02.845138 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.2_1/Div_1'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 27656,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:44:02.845568 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.2_1/Div'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 27667,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:44:02.856953 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Ceil node '/m/bb/layers.2/Ceil_1'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 27678,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:44:02.868043 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.3_1/Div_1'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 27678,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:44:02.868428 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.3_1/Div'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 27684,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:44:02.873864 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Ceil node '/m/bb/layers.3/Ceil_1'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 27980,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:44:03.169968 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.0_1/Div_1'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 27981,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:44:03.170298 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.0_1/Div'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 27981,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:44:03.170533 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Ceil node '/m/bb/layers.0/Ceil_1'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 27981,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:44:03.170798 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.1_1/Div_1'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 27981,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:44:03.171013 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.1_1/Div'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 27981,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:44:03.171158 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Ceil node '/m/bb/layers.1/Ceil_1'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 27981,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:44:03.171358 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.2_1/Div_1'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 27982,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:44:03.171628 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.2_1/Div'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 27982,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:44:03.171853 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Ceil node '/m/bb/layers.2/Ceil_1'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 27982,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:44:03.172093 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.3_1/Div_1'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 27982,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:44:03.172263 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Div node '/m/bb/layers.3_1/Div'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 27982,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:44:03.172418 [W:onnxruntime:, constant_folding.cc:588 ApplyImpl] Could not find a CPU kernel and hence can't constant fold Ceil node '/m/bb/layers.3/Ceil_1'\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 29475,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:44:04.665183 [W:onnxruntime:, session_state.cc:1598 VerifyEachNodeIsAssignedToAnEp] Some nodes were not assigned to the preferred execution providers which may or may not have an negative impact on performance. e.g. ORT explicitly assigns shape related ops to CPU to improve perf.\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 29476,
+          "type": "error",
+          "text": "\u001b[0;93m2026-12-31 12:44:04.665438 [W:onnxruntime:, session_state.cc:1600 VerifyEachNodeIsAssignedToAnEp] Rerunning with verbose output on a non-minimal build will show node assignments.\u001b[m",
+          "url": "http://127.0.0.1:4174/worker.mjs",
+          "line": 24
+        },
+        {
+          "t": 35649,
+          "type": "warning",
+          "text": "The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127",
+          "url": "",
+          "line": 4
+        },
+        {
+          "t": 35760,
+          "type": "warning",
+          "text": "No available adapters.",
+          "url": "http://127.0.0.1:4173/",
+          "line": 0
+        },
+        {
+          "t": 35827,
+          "type": "warning",
+          "text": "The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127",
+          "url": "",
+          "line": 4
+        },
+        {
+          "t": 35887,
+          "type": "warning",
+          "text": "No available adapters.",
+          "url": "http://127.0.0.1:4174/",
+          "line": 0
+        }
+      ],
+      "pageErrors": [],
+      "workers": [
+        {
+          "t": 26185,
+          "url": "http://127.0.0.1:4174/worker.mjs"
+        },
+        {
+          "t": 26531,
+          "url": "blob:http://127.0.0.1:4174/aa3625d6-f1d4-43db-8532-11098268c610"
+        },
+        {
+          "t": 26532,
+          "url": "blob:http://127.0.0.1:4174/aa3625d6-f1d4-43db-8532-11098268c610"
+        },
+        {
+          "t": 26532,
+          "url": "blob:http://127.0.0.1:4174/aa3625d6-f1d4-43db-8532-11098268c610"
+        }
+      ]
+    }
+  ],
+  "pageEnvPlain": {
+    "href": "http://127.0.0.1:4173/",
+    "origin": "http://127.0.0.1:4173",
+    "secureContext": true,
+    "crossOriginIsolated": false,
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "hardwareConcurrency": 16,
+    "hasGpu": true,
+    "deviceMemory": 32,
+    "adapter": {
+      "info": {
+        "vendor": "nvidia",
+        "architecture": "ampere",
+        "device": "",
+        "description": ""
+      },
+      "isFallbackAdapter": null,
+      "features": [
+        "depth32float-stencil8",
+        "rg11b10ufloat-renderable",
+        "bgra8unorm-storage",
+        "texture-formats-tier1",
+        "texture-compression-bc",
+        "dual-source-blending",
+        "core-features-and-limits",
+        "float32-filterable",
+        "indirect-first-instance",
+        "float32-blendable"
+      ]
+    },
+    "device": {
+      "ok": true,
+      "label": ""
+    },
+    "fallbackAdapter": null
+  },
+  "cachesPlain": [],
+  "pageEnvIsolated": {
+    "href": "http://127.0.0.1:4174/",
+    "origin": "http://127.0.0.1:4174",
+    "secureContext": true,
+    "crossOriginIsolated": true,
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "hardwareConcurrency": 16,
+    "hasGpu": true,
+    "deviceMemory": 32,
+    "adapter": {
+      "info": {
+        "vendor": "nvidia",
+        "architecture": "ampere",
+        "device": "",
+        "description": ""
+      },
+      "isFallbackAdapter": null,
+      "features": [
+        "depth32float-stencil8",
+        "rg11b10ufloat-renderable",
+        "bgra8unorm-storage",
+        "texture-formats-tier1",
+        "texture-compression-bc",
+        "dual-source-blending",
+        "core-features-and-limits",
+        "float32-filterable",
+        "indirect-first-instance",
+        "float32-blendable"
+      ]
+    },
+    "device": {
+      "ok": true,
+      "label": ""
+    },
+    "fallbackAdapter": null
+  }
+}

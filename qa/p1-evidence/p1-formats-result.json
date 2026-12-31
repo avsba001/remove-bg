@@ -1,0 +1,10 @@
+{
+  "orientation": {
+    "input420x640": true,
+    "diag": "诊断信息 · 实际后端 WebGPU 模型 BiRefNet Lite · FP16 · 512×512 · 修订 a1ef059c 运行库 onnxruntime-web 1.31.1 要求 / 实际后端 WebGPU / WebGPU 输入尺寸 420×640 阶段耗时 下载 962 ms · 预处理 29 ms · 会话 5.80 s · 推理 3.85 s · 编码 14 ms · 总计 10.66 s 资源流量 下载 127.3 MB · 缓存读取 0 B · 资源总计 127.3 MB 缓存 模型未命中 · 运行库未命中 · 可持久化 复用 Worker 新建 · 会话 新建"
+  },
+  "transparent": {
+    "input640x480": true,
+    "diag": "诊断信息 · 实际后端 WebGPU 模型 BiRefNet Lite · FP16 · 512×512 · 修订 a1ef059c 运行库 onnxruntime-web 1.31.1 要求 / 实际后端 WebGPU / WebGPU 输入尺寸 640×480 阶段耗时 下载 0 ms · 预处理 12 ms · 会话 0 ms · 推理 2.22 s · 编码 11 ms · 总计 2.24 s 资源流量 下载 0 B · 缓存读取 0 B · 资源总计 127.3 MB 缓存 模型命中 · 运行库命中 · 可持久化 复用 Worker 复用 · 会话 复用"
+  }
+}

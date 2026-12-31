@@ -1,0 +1,35 @@
+=== build start ===
+stopped next dev parent 7772
+stopped next-server 15104
+[prepare-model] ready: 4 parts, 98.5 MB in public\models\birefnet-lite-512-fp16\a1ef059c89d8
+prepare-model exit=0
+[prepare-runtime] ready: 2 files (28.8 MB), 2 cached, 0 written
+prepare-runtime exit=0
+   ;�?Next.js 15.3.8
+
+   Creating an optimized production build ...
+ A�?Compiled successfully in 3.0s
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/7) ...
+   Generating static pages (1/7) 
+   Generating static pages (3/7) 
+   Generating static pages (5/7) 
+ A�?Generating static pages (7/7)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size  First Load JS
+9�?<�?/                                    85.7 kB         205 kB
+9�?<�?/_not-found                            977 B         102 kB
+9�?<�?/robots.txt                            138 B         102 kB
+9�?<�?/sitemap.xml                           138 B         102 kB
++ First Load JS shared by all             102 kB
+  9�?chunks/4bd1b696-14c53b9d829776d2.js  53.2 kB
+  9�?chunks/684-9e396c9804220b72.js       46.1 kB
+  9�?other shared chunks (total)          2.23 kB
+
+
+<�? (Static)  prerendered as static content
+
+BUILD_EXIT=0

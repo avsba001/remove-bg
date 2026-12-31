@@ -1,0 +1,67 @@
+{
+  "steps": [
+    {
+      "name": "download-failure",
+      "outcome": "failure",
+      "hasFailureTitle": true,
+      "hasDownloadStage": true,
+      "hasRetry": true,
+      "hasDiagnostics": true,
+      "diagnostics": "诊断信息 · 实际后端 未创建 · 失败于下载模型与运行库 模型 BiRefNet Lite · FP16 · 512×512 · 修订 a1ef059c 运行库 onnxruntime-web 1.31.1 要求 / 实际后端 WebGPU / 未创建 输入尺寸 未读取 阶段耗时 下载 252 ms · 预处理 0 ms · 会话 0 ms · 推理 0 ms · 编码 0 ms · 总计 252 ms 资源流量 下载 28.8 MB · 缓存读取 0 B · 资源总计 127.3 MB 缓存 模型未命中 · 运行库未命中 · 可持久化 复用 Worker 新建 · 会话 新建 失败阶段 下载模型与运行库 错误信息 BiRefNet 模型下载失败：站点静态资源: Failed to fetch；Hugging Face: Failed to fetch"
+    },
+    {
+      "name": "retry-success",
+      "outcome": "success",
+      "cache": {
+        "remove-bg-birefnet-assets-v1": [
+          "runtime/1.31.1/ort-wasm-simd-threaded.asyncify.mjs",
+          "runtime/1.31.1/ort-wasm-simd-threaded.asyncify.wasm",
+          "model/a1ef059c89d8982b4b5f801915024d8e2d55ea87/fp16/512"
+        ]
+      },
+      "hasRuntimeHit": true,
+      "hasModelMiss": true,
+      "diagnostics": "诊断信息 · 实际后端 WebGPU 模型 BiRefNet Lite · FP16 · 512×512 · 修订 a1ef059c 运行库 onnxruntime-web 1.31.1 要求 / 实际后端 WebGPU / WebGPU 输入尺寸 768×512 阶段耗时 下载 729 ms · 预处理 35 ms · 会话 5.94 s · 推理 3.91 s · 编码 15 ms · 总计 10.63 s 资源流量 下载 98.5 MB · 缓存读取 28.8 MB · 资源总计 127.3 MB 缓存 模型未命中 · 运行库命中 · 可持久化 复用 Worker 新建 · 会话 新建"
+    },
+    {
+      "name": "cancel-inference",
+      "uploaderVisible": true,
+      "showsError": false,
+      "showsResult": false
+    },
+    {
+      "name": "recover-after-cancel",
+      "outcome": "success",
+      "diagnostics": "诊断信息 · 实际后端 WebGPU 模型 BiRefNet Lite · FP16 · 512×512 · 修订 a1ef059c 运行库 onnxruntime-web 1.31.1 要求 / 实际后端 WebGPU / WebGPU 输入尺寸 610×480 阶段耗时 下载 250 ms · 预处理 30 ms · 会话 8.72 s · 推理 3.66 s · 编码 16 ms · 总计 12.69 s 资源流量 下载 0 B · 缓存读取 127.3 MB · 资源总计 127.3 MB 缓存 模型命中 · 运行库命中 · 可持久化 复用 Worker 新建 · 会话 新建"
+    },
+    {
+      "name": "cancel-download",
+      "cacheAfterClear": {},
+      "cacheAfterCancelDownload": {
+        "remove-bg-birefnet-assets-v1": [
+          "runtime/1.31.1/ort-wasm-simd-threaded.asyncify.mjs",
+          "runtime/1.31.1/ort-wasm-simd-threaded.asyncify.wasm"
+        ]
+      },
+      "uploaderVisible": true,
+      "showsError": false,
+      "delayedAborted": 0
+    },
+    {
+      "name": "recover-after-download-cancel",
+      "outcome": "success",
+      "cache": {
+        "remove-bg-birefnet-assets-v1": [
+          "runtime/1.31.1/ort-wasm-simd-threaded.asyncify.mjs",
+          "runtime/1.31.1/ort-wasm-simd-threaded.asyncify.wasm",
+          "model/a1ef059c89d8982b4b5f801915024d8e2d55ea87/fp16/512"
+        ]
+      },
+      "diagnostics": "诊断信息 · 实际后端 WebGPU 模型 BiRefNet Lite · FP16 · 512×512 · 修订 a1ef059c 运行库 onnxruntime-web 1.31.1 要求 / 实际后端 WebGPU / WebGPU 输入尺寸 630×480 阶段耗时 下载 860 ms · 预处理 38 ms · 会话 9.66 s · 推理 3.89 s · 编码 16 ms · 总计 14.48 s 资源流量 下载 98.5 MB · 缓存读取 28.8 MB · 资源总计 127.3 MB 缓存 模型未命中 · 运行库命中 · 可持久化 复用 Worker 新建 · 会话 新建"
+    }
+  ],
+  "consoleErrors": [
+    "BiRefNet 处理失败 Error: BiRefNet 模型下载失败：站点静态资源: Failed to fetch；Hugging Face: Failed to fetch\n    at downloadVerified (webpack-internal:///(app-pages-browser)/./src/lib/birefnet.worker.ts:222:11)\n    at async loadAssets (webpack-internal:///(app-pages-browser)/./src/lib/birefnet.worker.ts:286:22)\n    a",
+    "BiRefNetError: BiRefNet 模型下载失败：站点静态资源: Failed to fetch；Hugging Face: Failed to fetch\n    at fail (webpack-internal:///(app-pages-browser)/./src/lib/birefnet.ts:56:74)\n    at next.onmessage (webpack-internal:///(app-pages-browser)/./src/lib/birefnet.ts:70:13)"
+  ]
+}

@@ -1,0 +1,471 @@
+{
+  "meta": {
+    "scriptStart": "2026-12-31T04:37:21.440Z",
+    "scriptEnd": "2026-12-31T04:38:38.032Z",
+    "durationMs": 76592,
+    "preview": "https://ade8b7d0.remove-bg-5my.pages.dev/",
+    "browserVersion": "159.0.8154.113",
+    "node": "v26.15.0",
+    "note": "Focused recovery test (v3 main run kept in p0-evidence.json). Wait helper ignores stale toasts via explicit waitToastsGone + success-first + grace; each BiRefNet failure waited for toast dismissal before next action."
+  },
+  "baseline": {
+    "outcome": "success",
+    "elapsedMs": 41684,
+    "state": {
+      "labels": [
+        "上传一张图片，即可移除背景并下载。",
+        "左侧 原图 · 右侧及下载 IMG.LY"
+      ],
+      "download": true
+    },
+    "download": {
+      "tag": "recovery-baseline",
+      "suggested": "bg-removed-imgly-og.png.png",
+      "saved": "downloads\\recovery-baseline-bg-removed-imgly-og.png.png",
+      "error": null,
+      "displayed": {
+        "nw": 3984,
+        "nh": 2442,
+        "bytes": 3252744,
+        "sha": "241e1551c833e3c54fa5a0200ab260b82e5fbdfcc5fac253c81a5cd3349ee5da"
+      },
+      "fileBytes": 3252744,
+      "fileSha": "241e1551c833e3c54fa5a0200ab260b82e5fbdfcc5fac253c81a5cd3349ee5da",
+      "png": {
+        "valid": true,
+        "width": 3984,
+        "height": 2442,
+        "colorType": 6
+      },
+      "hashMatch": true,
+      "bytesMatch": true,
+      "dimsMatch": true
+    }
+  },
+  "failure1": {
+    "outcome": "failure",
+    "elapsedMs": 275,
+    "state": {
+      "labels": [
+        "上传一张图片，即可移除背景并下载。",
+        "首次下载约 98 MB，优先使用 WebGPU"
+      ],
+      "toasts": [
+        "BiRefNet Lite FP16 处理失败，请重试或切换引擎"
+      ],
+      "buttons": [
+        "IMG.LY",
+        "BiRefNet Lite FP16",
+        "选择其他图片"
+      ]
+    },
+    "toastsGone": true,
+    "chunk": [
+      {
+        "ms": 44681,
+        "errorText": "net::ERR_BLOCKED_BY_RESPONSE",
+        "blockedReason": "coep-frame-resource-needs-coep-header"
+      },
+      {
+        "ms": 49816,
+        "errorText": "net::ERR_BLOCKED_BY_RESPONSE",
+        "blockedReason": "coep-frame-resource-needs-coep-header"
+      },
+      {
+        "ms": 54866,
+        "errorText": "net::ERR_BLOCKED_BY_RESPONSE",
+        "blockedReason": "coep-frame-resource-needs-coep-header"
+      },
+      {
+        "ms": 74004,
+        "errorText": "net::ERR_BLOCKED_BY_RESPONSE",
+        "blockedReason": "coep-frame-resource-needs-coep-header"
+      }
+    ]
+  },
+  "switchback": {
+    "outcome": "success",
+    "elapsedMs": 3,
+    "state": {
+      "labels": [
+        "上传一张图片，即可移除背景并下载。",
+        "左侧 原图 · 右侧及下载 IMG.LY"
+      ],
+      "download": true,
+      "toasts": []
+    },
+    "requests": [
+      {
+        "ts": "2026-12-31T04:38:10.736Z",
+        "ms": 49296,
+        "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/4cfee8d3-59a6-4e8b-b6b2-ecf0adc026f3",
+        "resourceType": "image"
+      },
+      {
+        "ts": "2026-12-31T04:38:11.133Z",
+        "ms": 49693,
+        "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/4cfee8d3-59a6-4e8b-b6b2-ecf0adc026f3",
+        "resourceType": "fetch"
+      },
+      {
+        "ts": "2026-12-31T04:38:11.256Z",
+        "ms": 49816,
+        "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/672.2790422c4d25a88c.js",
+        "resourceType": "script",
+        "failedMs": 49817,
+        "failure": "net::ERR_BLOCKED_BY_RESPONSE"
+      },
+      {
+        "ts": "2026-12-31T04:38:16.306Z",
+        "ms": 54866,
+        "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/672.2790422c4d25a88c.js",
+        "resourceType": "script",
+        "failedMs": 54866,
+        "failure": "net::ERR_BLOCKED_BY_RESPONSE"
+      },
+      {
+        "ts": "2026-12-31T04:38:16.313Z",
+        "ms": 54873,
+        "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/b45a0107-9816-466d-827e-24436d369177",
+        "resourceType": "image"
+      },
+      {
+        "ts": "2026-12-31T04:38:34.713Z",
+        "ms": 73273,
+        "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/b45a0107-9816-466d-827e-24436d369177",
+        "resourceType": "image"
+      },
+      {
+        "ts": "2026-12-31T04:38:34.713Z",
+        "ms": 73273,
+        "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/de987595-6974-4815-bf6f-d31d2ce8d874",
+        "resourceType": "image"
+      },
+      {
+        "ts": "2026-12-31T04:38:35.280Z",
+        "ms": 73840,
+        "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/de987595-6974-4815-bf6f-d31d2ce8d874",
+        "resourceType": "fetch"
+      },
+      {
+        "ts": "2026-12-31T04:38:35.444Z",
+        "ms": 74004,
+        "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/672.2790422c4d25a88c.js",
+        "resourceType": "script",
+        "failedMs": 74005,
+        "failure": "net::ERR_BLOCKED_BY_RESPONSE"
+      },
+      {
+        "ts": "2026-12-31T04:38:35.450Z",
+        "ms": 74010,
+        "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/de987595-6974-4815-bf6f-d31d2ce8d874",
+        "resourceType": "image"
+      }
+    ],
+    "download": {
+      "tag": "recovery-switchback",
+      "suggested": "bg-removed-imgly-og.png.png",
+      "saved": "downloads\\recovery-switchback-bg-removed-imgly-og.png.png",
+      "error": null,
+      "displayed": {
+        "nw": 3984,
+        "nh": 2442,
+        "bytes": 3252744,
+        "sha": "241e1551c833e3c54fa5a0200ab260b82e5fbdfcc5fac253c81a5cd3349ee5da"
+      },
+      "fileBytes": 3252744,
+      "fileSha": "241e1551c833e3c54fa5a0200ab260b82e5fbdfcc5fac253c81a5cd3349ee5da",
+      "png": {
+        "valid": true,
+        "width": 3984,
+        "height": 2442,
+        "colorType": 6
+      },
+      "hashMatch": true,
+      "bytesMatch": true,
+      "dimsMatch": true
+    }
+  },
+  "retry": {
+    "outcome": "failure",
+    "elapsedMs": 2,
+    "toastsGone": true
+  },
+  "reselect": {
+    "outcome": "failure",
+    "elapsedMs": 88,
+    "uploaderVisible": true,
+    "labels": [
+      "上传一张图片，即可移除背景并下载。",
+      "首次下载约 98 MB，优先使用 WebGPU"
+    ],
+    "toastsGone": true
+  },
+  "recover_imgly": {
+    "outcome": "success",
+    "elapsedMs": 14076,
+    "state": {
+      "labels": [
+        "上传一张图片，即可移除背景并下载。",
+        "左侧 原图 · 右侧及下载 IMG.LY"
+      ],
+      "download": true,
+      "toasts": []
+    },
+    "requests": [
+      {
+        "ts": "2026-12-31T04:38:34.713Z",
+        "ms": 73273,
+        "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/b45a0107-9816-466d-827e-24436d369177",
+        "resourceType": "image"
+      },
+      {
+        "ts": "2026-12-31T04:38:34.713Z",
+        "ms": 73273,
+        "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/de987595-6974-4815-bf6f-d31d2ce8d874",
+        "resourceType": "image"
+      },
+      {
+        "ts": "2026-12-31T04:38:35.280Z",
+        "ms": 73840,
+        "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/de987595-6974-4815-bf6f-d31d2ce8d874",
+        "resourceType": "fetch"
+      },
+      {
+        "ts": "2026-12-31T04:38:35.444Z",
+        "ms": 74004,
+        "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/672.2790422c4d25a88c.js",
+        "resourceType": "script",
+        "failedMs": 74005,
+        "failure": "net::ERR_BLOCKED_BY_RESPONSE"
+      },
+      {
+        "ts": "2026-12-31T04:38:35.450Z",
+        "ms": 74010,
+        "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/de987595-6974-4815-bf6f-d31d2ce8d874",
+        "resourceType": "image"
+      }
+    ],
+    "download": {
+      "tag": "recovery-imgly-again",
+      "suggested": "bg-removed-imgly-og.png.png",
+      "saved": "downloads\\recovery-imgly-again-bg-removed-imgly-og.png.png",
+      "error": null,
+      "displayed": {
+        "nw": 3984,
+        "nh": 2442,
+        "bytes": 3252744,
+        "sha": "241e1551c833e3c54fa5a0200ab260b82e5fbdfcc5fac253c81a5cd3349ee5da"
+      },
+      "fileBytes": 3252744,
+      "fileSha": "241e1551c833e3c54fa5a0200ab260b82e5fbdfcc5fac253c81a5cd3349ee5da",
+      "png": {
+        "valid": true,
+        "width": 3984,
+        "height": 2442,
+        "colorType": 6
+      },
+      "hashMatch": true,
+      "bytesMatch": true,
+      "dimsMatch": true
+    }
+  },
+  "cancel": {
+    "autoCancelDone": {
+      "wall": 1798691915446
+    },
+    "state": {
+      "labels": [
+        "上传一张图片，即可移除背景并下载。",
+        "左侧 原图 · 右侧及下载 IMG.LY"
+      ],
+      "pressed": "IMG.LY",
+      "toasts": [],
+      "download": true
+    },
+    "lastEvents": [
+      {
+        "wall": 1798691900669,
+        "why": "click",
+        "clicked": "IMG.LY"
+      },
+      {
+        "wall": 1798691900671,
+        "why": "mut",
+        "buttons": [
+          "IMG.LY",
+          "BiRefNet Lite FP16"
+        ],
+        "pressed": "IMG.LY",
+        "toasts": [],
+        "failureHeading": false,
+        "spinner": true,
+        "uploader": false,
+        "download": false,
+        "cancel": false
+      },
+      {
+        "wall": 1798691914712,
+        "why": "mut",
+        "buttons": [
+          "IMG.LY",
+          "BiRefNet Lite FP16",
+          "",
+          "选择其他图片",
+          "下载结果"
+        ],
+        "pressed": "IMG.LY",
+        "toasts": [],
+        "failureHeading": false,
+        "spinner": false,
+        "uploader": false,
+        "download": true,
+        "cancel": false
+      },
+      {
+        "wall": 1798691915319,
+        "why": "click",
+        "clicked": "下载结果"
+      },
+      {
+        "wall": 1798691915444,
+        "why": "click",
+        "clicked": "BiRefNet Lite FP16"
+      },
+      {
+        "wall": 1798691915446,
+        "why": "mut",
+        "buttons": [
+          "IMG.LY",
+          "BiRefNet Lite FP16",
+          "取消处理"
+        ],
+        "pressed": "BiRefNet Lite FP16",
+        "toasts": [],
+        "failureHeading": false,
+        "spinner": true,
+        "uploader": false,
+        "download": false,
+        "cancel": true
+      },
+      {
+        "wall": 1798691915446,
+        "why": "click",
+        "clicked": "取消处理"
+      },
+      {
+        "wall": 1798691915449,
+        "why": "mut",
+        "buttons": [
+          "IMG.LY",
+          "BiRefNet Lite FP16",
+          "",
+          "选择其他图片",
+          "下载结果"
+        ],
+        "pressed": "IMG.LY",
+        "toasts": [],
+        "failureHeading": false,
+        "spinner": false,
+        "uploader": false,
+        "download": true,
+        "cancel": false
+      }
+    ],
+    "chunk": [
+      {
+        "ms": 74004,
+        "errorText": "net::ERR_BLOCKED_BY_RESPONSE",
+        "blockedReason": "coep-frame-resource-needs-coep-header",
+        "canceled": false
+      }
+    ]
+  },
+  "final": {
+    "labels": [
+      "上传一张图片，即可移除背景并下载。",
+      "左侧 原图 · 右侧及下载 IMG.LY"
+    ],
+    "pressed": "IMG.LY",
+    "download": true,
+    "toasts": []
+  },
+  "consoleErrors": [
+    {
+      "ts": "2026-12-31T04:38:06.305Z",
+      "ms": 44865,
+      "type": "error",
+      "text": "Error\n    at l.onerror (https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js:1:76487)",
+      "location": {
+        "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/647-540f80a5ce6abb3c.js",
+        "lineNumber": 0,
+        "columnNumber": 4160
+      }
+    },
+    {
+      "ts": "2026-12-31T04:38:11.258Z",
+      "ms": 49818,
+      "type": "error",
+      "text": "Error\n    at l.onerror (https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js:1:76487)",
+      "location": {
+        "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/647-540f80a5ce6abb3c.js",
+        "lineNumber": 0,
+        "columnNumber": 4160
+      }
+    },
+    {
+      "ts": "2026-12-31T04:38:16.310Z",
+      "ms": 54870,
+      "type": "error",
+      "text": "Error\n    at l.onerror (https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js:1:76487)",
+      "location": {
+        "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/647-540f80a5ce6abb3c.js",
+        "lineNumber": 0,
+        "columnNumber": 4160
+      }
+    }
+  ],
+  "pageErrors": [],
+  "cdpNet": [
+    {
+      "ms": 44681,
+      "requestId": "86B12904F058FCE888574846156C9373",
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/672.2790422c4d25a88c.js",
+      "resourceType": "Script",
+      "errorText": "net::ERR_BLOCKED_BY_RESPONSE",
+      "blockedReason": "coep-frame-resource-needs-coep-header",
+      "canceled": false,
+      "failedMs": 44865
+    },
+    {
+      "ms": 49816,
+      "requestId": "FF72D7DFFE6E2FD00D2426463C4F76C4",
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/672.2790422c4d25a88c.js",
+      "resourceType": "Script",
+      "errorText": "net::ERR_BLOCKED_BY_RESPONSE",
+      "blockedReason": "coep-frame-resource-needs-coep-header",
+      "canceled": false,
+      "failedMs": 49817
+    },
+    {
+      "ms": 54866,
+      "requestId": "48AE44DFCCCBF7BA1F43763ACB875563",
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/672.2790422c4d25a88c.js",
+      "resourceType": "Script",
+      "errorText": "net::ERR_BLOCKED_BY_RESPONSE",
+      "blockedReason": "coep-frame-resource-needs-coep-header",
+      "canceled": false,
+      "failedMs": 54867
+    },
+    {
+      "ms": 74004,
+      "requestId": "F4F6A6025329FDB24DD08260ACD545C2",
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/672.2790422c4d25a88c.js",
+      "resourceType": "Script",
+      "errorText": "net::ERR_BLOCKED_BY_RESPONSE",
+      "blockedReason": "coep-frame-resource-needs-coep-header",
+      "canceled": false,
+      "failedMs": 74005
+    }
+  ]
+}

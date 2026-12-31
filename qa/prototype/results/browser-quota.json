@@ -1,0 +1,489 @@
+{
+  "generatedAt": "2026-12-31T04:23:39.628Z",
+  "cdpUrl": "http://127.0.0.1:9333",
+  "browserVersion": "159.0.8154.113",
+  "suite": "quota",
+  "scenarios": [
+    {
+      "id": "quota-98mb-small-quota",
+      "suite": "quota",
+      "base": "plain",
+      "pageEnv": {
+        "href": "http://127.0.0.1:4173/",
+        "origin": "http://127.0.0.1:4173",
+        "secureContext": true,
+        "crossOriginIsolated": false,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+        "hardwareConcurrency": 16,
+        "hasGpu": true,
+        "deviceMemory": 32,
+        "adapter": {
+          "info": {
+            "vendor": "nvidia",
+            "architecture": "ampere",
+            "device": "",
+            "description": ""
+          },
+          "isFallbackAdapter": null,
+          "features": [
+            "depth32float-stencil8",
+            "rg11b10ufloat-renderable",
+            "bgra8unorm-storage",
+            "texture-formats-tier1",
+            "texture-compression-bc",
+            "dual-source-blending",
+            "core-features-and-limits",
+            "float32-filterable",
+            "indirect-first-instance",
+            "float32-blendable"
+          ]
+        },
+        "device": {
+          "ok": true,
+          "label": ""
+        },
+        "fallbackAdapter": null
+      },
+      "quotaOverride": {
+        "quotaSize": 1048576,
+        "applied": true
+      },
+      "config": {
+        "mode": "quota",
+        "cacheName": "qa-p1-quota-test",
+        "bytes": 98451949,
+        "smallKeyFirst": true
+      },
+      "result": {
+        "mode": "quota",
+        "env": {
+          "origin": "http://127.0.0.1:4173",
+          "href": "http://127.0.0.1:4173/worker.mjs",
+          "workerName": "qa-ort-worker",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "secureContext": true,
+          "crossOriginIsolated": false,
+          "hasCaches": true,
+          "hasCryptoSubtle": true,
+          "hardwareConcurrency": 16,
+          "hasSharedArrayBuffer": false,
+          "hasGpu": true,
+          "hasOffscreenCanvas": true,
+          "hasCreateImageBitmap": true,
+          "storage": {
+            "quota": 10737418240,
+            "usage": 0,
+            "usageDetails": {}
+          },
+          "cacheNames": []
+        },
+        "cacheName": "qa-p1-quota-test",
+        "bytes": 98451949,
+        "before": {
+          "quota": 10737418240,
+          "usage": 0,
+          "usageDetails": {}
+        },
+        "smallBefore": [
+          "http://127.0.0.1:4173/__qa-quota/small.bin"
+        ],
+        "putOk": false,
+        "error": {
+          "name": "QuotaExceededError",
+          "message": "Quota exceeded.",
+          "code": 22,
+          "stack": "QuotaExceededError: Quota exceeded."
+        },
+        "putMs": 101.70000000111759,
+        "after": {
+          "quota": 10737419439,
+          "usage": 1199,
+          "usageDetails": {
+            "caches": 1199
+          }
+        },
+        "keysAfter": [
+          "http://127.0.0.1:4173/__qa-quota/small.bin"
+        ],
+        "hugeEntryBytes": null,
+        "ok": true,
+        "console": [],
+        "finishedAt": "2026-12-31T04:23:40.157Z",
+        "logs": []
+      },
+      "evaluateMs": 117,
+      "quotaOverrideReset": true,
+      "elapsedMs": 532,
+      "requests": [
+        {
+          "t": 19,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4173/harness.js",
+          "resourceType": "script"
+        },
+        {
+          "t": 21,
+          "kind": "response",
+          "url": "http://127.0.0.1:4173/harness.js",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        },
+        {
+          "t": 417,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4173/worker.mjs",
+          "resourceType": "script"
+        },
+        {
+          "t": 422,
+          "kind": "response",
+          "url": "http://127.0.0.1:4173/worker.mjs",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        }
+      ],
+      "console": [
+        {
+          "t": 355,
+          "type": "warning",
+          "text": "The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127",
+          "url": "",
+          "line": 4
+        },
+        {
+          "t": 411,
+          "type": "warning",
+          "text": "No available adapters.",
+          "url": "http://127.0.0.1:4173/",
+          "line": 0
+        }
+      ],
+      "pageErrors": [],
+      "workers": [
+        {
+          "t": 420,
+          "url": "http://127.0.0.1:4173/worker.mjs"
+        }
+      ]
+    },
+    {
+      "id": "quota-98mb-normal",
+      "suite": "quota",
+      "base": "plain",
+      "pageEnv": {
+        "href": "http://127.0.0.1:4173/",
+        "origin": "http://127.0.0.1:4173",
+        "secureContext": true,
+        "crossOriginIsolated": false,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+        "hardwareConcurrency": 16,
+        "hasGpu": true,
+        "deviceMemory": 32,
+        "adapter": {
+          "info": {
+            "vendor": "nvidia",
+            "architecture": "ampere",
+            "device": "",
+            "description": ""
+          },
+          "isFallbackAdapter": null,
+          "features": [
+            "depth32float-stencil8",
+            "rg11b10ufloat-renderable",
+            "texture-formats-tier1",
+            "bgra8unorm-storage",
+            "texture-compression-bc",
+            "dual-source-blending",
+            "core-features-and-limits",
+            "float32-filterable",
+            "indirect-first-instance",
+            "float32-blendable"
+          ]
+        },
+        "device": {
+          "ok": true,
+          "label": ""
+        },
+        "fallbackAdapter": null
+      },
+      "config": {
+        "mode": "quota",
+        "cacheName": "qa-p1-quota-normal",
+        "bytes": 98451949
+      },
+      "result": {
+        "mode": "quota",
+        "env": {
+          "origin": "http://127.0.0.1:4173",
+          "href": "http://127.0.0.1:4173/worker.mjs",
+          "workerName": "qa-ort-worker",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "secureContext": true,
+          "crossOriginIsolated": false,
+          "hasCaches": true,
+          "hasCryptoSubtle": true,
+          "hardwareConcurrency": 16,
+          "hasSharedArrayBuffer": false,
+          "hasGpu": true,
+          "hasOffscreenCanvas": true,
+          "hasCreateImageBitmap": true,
+          "storage": {
+            "quota": 10737419439,
+            "usage": 1199,
+            "usageDetails": {
+              "caches": 1199
+            }
+          },
+          "cacheNames": [
+            "qa-p1-quota-test"
+          ]
+        },
+        "cacheName": "qa-p1-quota-normal",
+        "bytes": 98451949,
+        "before": {
+          "quota": 10737419439,
+          "usage": 1199,
+          "usageDetails": {
+            "caches": 1199
+          }
+        },
+        "putOk": true,
+        "putMs": 323.7999999988824,
+        "after": {
+          "quota": 10835871591,
+          "usage": 98453351,
+          "usageDetails": {
+            "caches": 98453351
+          }
+        },
+        "keysAfter": [
+          "http://127.0.0.1:4173/__qa-quota/huge.bin"
+        ],
+        "hugeEntryBytes": 98451949,
+        "ok": true,
+        "console": [],
+        "finishedAt": "2026-12-31T04:23:40.911Z",
+        "logs": []
+      },
+      "evaluateMs": 340,
+      "elapsedMs": 753,
+      "requests": [
+        {
+          "t": 550,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4173/harness.js",
+          "resourceType": "script"
+        },
+        {
+          "t": 551,
+          "kind": "response",
+          "url": "http://127.0.0.1:4173/harness.js",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        },
+        {
+          "t": 947,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4173/worker.mjs",
+          "resourceType": "script"
+        },
+        {
+          "t": 953,
+          "kind": "response",
+          "url": "http://127.0.0.1:4173/worker.mjs",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        },
+        {
+          "t": 1307,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4173/harness.js",
+          "resourceType": "script"
+        },
+        {
+          "t": 1309,
+          "kind": "response",
+          "url": "http://127.0.0.1:4173/harness.js",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        },
+        {
+          "t": 1395,
+          "kind": "request",
+          "method": "GET",
+          "url": "http://127.0.0.1:4174/harness.js",
+          "resourceType": "script"
+        },
+        {
+          "t": 1397,
+          "kind": "response",
+          "url": "http://127.0.0.1:4174/harness.js",
+          "status": 200,
+          "resourceType": "script",
+          "fromSW": false
+        }
+      ],
+      "console": [
+        {
+          "t": 882,
+          "type": "warning",
+          "text": "The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127",
+          "url": "",
+          "line": 4
+        },
+        {
+          "t": 945,
+          "type": "warning",
+          "text": "No available adapters.",
+          "url": "http://127.0.0.1:4173/",
+          "line": 0
+        },
+        {
+          "t": 1321,
+          "type": "warning",
+          "text": "The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127",
+          "url": "",
+          "line": 4
+        },
+        {
+          "t": 1372,
+          "type": "warning",
+          "text": "No available adapters.",
+          "url": "http://127.0.0.1:4173/",
+          "line": 0
+        },
+        {
+          "t": 1426,
+          "type": "warning",
+          "text": "The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127",
+          "url": "",
+          "line": 4
+        },
+        {
+          "t": 1476,
+          "type": "warning",
+          "text": "No available adapters.",
+          "url": "http://127.0.0.1:4174/",
+          "line": 0
+        }
+      ],
+      "pageErrors": [],
+      "workers": [
+        {
+          "t": 950,
+          "url": "http://127.0.0.1:4173/worker.mjs"
+        }
+      ]
+    }
+  ],
+  "pageEnvPlain": {
+    "href": "http://127.0.0.1:4173/",
+    "origin": "http://127.0.0.1:4173",
+    "secureContext": true,
+    "crossOriginIsolated": false,
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "hardwareConcurrency": 16,
+    "hasGpu": true,
+    "deviceMemory": 32,
+    "adapter": {
+      "info": {
+        "vendor": "nvidia",
+        "architecture": "ampere",
+        "device": "",
+        "description": ""
+      },
+      "isFallbackAdapter": null,
+      "features": [
+        "depth32float-stencil8",
+        "rg11b10ufloat-renderable",
+        "texture-formats-tier1",
+        "bgra8unorm-storage",
+        "texture-compression-bc",
+        "dual-source-blending",
+        "core-features-and-limits",
+        "float32-filterable",
+        "indirect-first-instance",
+        "float32-blendable"
+      ]
+    },
+    "device": {
+      "ok": true,
+      "label": ""
+    },
+    "fallbackAdapter": null
+  },
+  "cachesPlain": [
+    {
+      "name": "qa-p1-quota-test",
+      "keys": [
+        "http://127.0.0.1:4173/__qa-quota/small.bin"
+      ],
+      "estimate": {
+        "quota": 10835871591,
+        "usage": 98453351,
+        "usageDetails": {
+          "caches": 98453351
+        }
+      }
+    },
+    {
+      "name": "qa-p1-quota-normal",
+      "keys": [
+        "http://127.0.0.1:4173/__qa-quota/huge.bin"
+      ],
+      "estimate": {
+        "quota": 10835871591,
+        "usage": 98453351,
+        "usageDetails": {
+          "caches": 98453351
+        }
+      }
+    }
+  ],
+  "pageEnvIsolated": {
+    "href": "http://127.0.0.1:4174/",
+    "origin": "http://127.0.0.1:4174",
+    "secureContext": true,
+    "crossOriginIsolated": true,
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "hardwareConcurrency": 16,
+    "hasGpu": true,
+    "deviceMemory": 32,
+    "adapter": {
+      "info": {
+        "vendor": "nvidia",
+        "architecture": "ampere",
+        "device": "",
+        "description": ""
+      },
+      "isFallbackAdapter": null,
+      "features": [
+        "depth32float-stencil8",
+        "rg11b10ufloat-renderable",
+        "bgra8unorm-storage",
+        "texture-formats-tier1",
+        "texture-compression-bc",
+        "dual-source-blending",
+        "core-features-and-limits",
+        "float32-filterable",
+        "indirect-first-instance",
+        "float32-blendable"
+      ]
+    },
+    "device": {
+      "ok": true,
+      "label": ""
+    },
+    "fallbackAdapter": null
+  }
+}

@@ -1,0 +1,345 @@
+[
+  {
+    "ts": "2026-12-31T04:21:35.433Z",
+    "ms": 3,
+    "type": "meta",
+    "scriptStart": "2026-12-31T04:21:35.430Z",
+    "preview": "https://ade8b7d0.remove-bg-5my.pages.dev/",
+    "cdp": "http://127.0.0.1:9333",
+    "image": "D:\\Users\\cc\\Downloads\\github\\remove-bg\\public\\og.png",
+    "imageBytes": 630177,
+    "imagePng": {
+      "valid": true,
+      "width": 3984,
+      "height": 2442,
+      "bitDepth": 8,
+      "colorType": 3,
+      "colorTypeName": "palette",
+      "interlace": 0
+    },
+    "imageSha256": "e4e05f258c080a03017ab94adf49463118f17ba8fe8684fba67dec2a16b7fa45",
+    "node": "v26.15.0",
+    "platform": "win32",
+    "outcomeTimeoutMs": 240000
+  },
+  {
+    "ts": "2026-12-31T04:21:35.433Z",
+    "ms": 3,
+    "type": "connect:start",
+    "cdp": "http://127.0.0.1:9333"
+  },
+  {
+    "ts": "2026-12-31T04:21:35.463Z",
+    "ms": 33,
+    "type": "connect:done",
+    "browserVersion": "159.0.8154.113"
+  },
+  {
+    "ts": "2026-12-31T04:21:35.549Z",
+    "ms": 119,
+    "type": "page:created",
+    "contextMode": "newContext",
+    "pagesInContext": 1
+  },
+  {
+    "ts": "2026-12-31T04:21:35.577Z",
+    "ms": 147,
+    "type": "rawcdp:connected",
+    "ws": "ws://127.0.0.1:9333/devtools/browser/d1827dfc-61d7-4abe-9d09-18744f644e19"
+  },
+  {
+    "ts": "2026-12-31T04:21:35.583Z",
+    "ms": 153,
+    "type": "step1:goto:start"
+  },
+  {
+    "ts": "2026-12-31T04:21:36.618Z",
+    "ms": 1188,
+    "type": "step1:domcontentloaded",
+    "status": 200,
+    "url": "https://ade8b7d0.remove-bg-5my.pages.dev/"
+  },
+  {
+    "ts": "2026-12-31T04:21:38.002Z",
+    "ms": 2572,
+    "type": "step1:load",
+    "url": "https://ade8b7d0.remove-bg-5my.pages.dev/"
+  },
+  {
+    "ts": "2026-12-31T04:21:46.520Z",
+    "ms": 11090,
+    "type": "step1:idle-observed",
+    "waitedMs": 8000
+  },
+  {
+    "ts": "2026-12-31T04:21:46.794Z",
+    "ms": 11364,
+    "type": "screenshot",
+    "name": "01-home-cold.png",
+    "fullPage": true
+  },
+  {
+    "ts": "2026-12-31T04:21:46.794Z",
+    "ms": 11364,
+    "type": "step1:done",
+    "nav": {
+      "status": 200,
+      "error": null
+    },
+    "coldNet": {
+      "huggingface": 0,
+      "jsdelivr": 0,
+      "casBridge": 0,
+      "staticimgly": 0,
+      "workerChunk672": 0,
+      "ortChunk654": 0,
+      "otherExternal": 0
+    },
+    "requestCount": 16,
+    "consoleCount": 0,
+    "pageErrorCount": 0
+  },
+  {
+    "ts": "2026-12-31T04:21:46.926Z",
+    "ms": 11496,
+    "type": "device:collected",
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "hc": 16,
+    "screen": {
+      "width": 1920,
+      "height": 1080,
+      "availWidth": 1920,
+      "availHeight": 1080,
+      "colorDepth": 24,
+      "pixelDepth": 24
+    },
+    "hasGpu": true,
+    "adapter": true
+  },
+  {
+    "ts": "2026-12-31T04:21:46.927Z",
+    "ms": 11497,
+    "type": "step2:start"
+  },
+  {
+    "ts": "2026-12-31T04:21:47.027Z",
+    "ms": 11597,
+    "type": "file:chosen",
+    "via": "filechooser",
+    "file": "D:\\Users\\cc\\Downloads\\github\\remove-bg\\public\\og.png"
+  },
+  {
+    "ts": "2026-12-31T04:22:25.213Z",
+    "ms": 49783,
+    "type": "step2:outcome",
+    "kind": "success",
+    "elapsedMs": 38186,
+    "sinceSelectMs": 38186,
+    "toasts": [],
+    "labels": [
+      "上传一张图片，即可移除背景并下载。",
+      "切换引擎可用同一张图片对比效果",
+      "左侧 原图 · 右侧及下载 IMG.LY"
+    ]
+  },
+  {
+    "ts": "2026-12-31T04:22:26.532Z",
+    "ms": 51102,
+    "type": "screenshot",
+    "name": "02-imgly-result.png",
+    "fullPage": false
+  },
+  {
+    "ts": "2026-12-31T04:22:26.720Z",
+    "ms": 51290,
+    "type": "step2:download",
+    "hashMatch": true,
+    "bytesMatch": true,
+    "dimsMatch": true,
+    "png": {
+      "valid": true,
+      "width": 3984,
+      "height": 2442,
+      "bitDepth": 8,
+      "colorType": 6,
+      "colorTypeName": "rgba",
+      "interlace": 0
+    },
+    "fileBytes": 3252744,
+    "suggested": "bg-removed-imgly-og.png.png",
+    "downloadError": null
+  },
+  {
+    "ts": "2026-12-31T04:22:28.235Z",
+    "ms": 52805,
+    "type": "step3:start"
+  },
+  {
+    "ts": "2026-12-31T04:22:28.256Z",
+    "ms": 52826,
+    "type": "step3:clicked",
+    "loadingSeen": true,
+    "loadingMs": 52825
+  },
+  {
+    "ts": "2026-12-31T04:22:29.586Z",
+    "ms": 54156,
+    "type": "screenshot",
+    "name": "03-birefnet-loading.png",
+    "fullPage": false
+  },
+  {
+    "ts": "2026-12-31T04:22:29.588Z",
+    "ms": 54158,
+    "type": "step3:outcome",
+    "kind": "failure",
+    "elapsedMs": 2,
+    "toasts": [
+      "BiRefNet Lite FP16 处理失败，请重试或切换引擎"
+    ],
+    "labels": [
+      "上传一张图片，即可移除背景并下载。",
+      "首次下载约 98 MB，优先使用 WebGPU"
+    ],
+    "headings": [
+      "智能移除图片背景 一键完成",
+      "处理失败",
+      "三步拿到透明底图片",
+      "1. 选一张图片",
+      "2. 等 AI 处理",
+      "3. 对比并下载"
+    ],
+    "cancelVisible": false
+  },
+  {
+    "ts": "2026-12-31T04:22:30.041Z",
+    "ms": 54611,
+    "type": "screenshot",
+    "name": "04-birefnet-outcome.png",
+    "fullPage": false
+  },
+  {
+    "ts": "2026-12-31T04:22:32.647Z",
+    "ms": 57217,
+    "type": "screenshot",
+    "name": "04b-birefnet-failure-settled.png",
+    "fullPage": false
+  },
+  {
+    "ts": "2026-12-31T04:22:32.648Z",
+    "ms": 57218,
+    "type": "step4:start"
+  },
+  {
+    "ts": "2026-12-31T04:22:33.558Z",
+    "ms": 58128,
+    "type": "screenshot",
+    "name": "05-after-failure-reset.png",
+    "fullPage": false
+  },
+  {
+    "ts": "2026-12-31T04:22:33.558Z",
+    "ms": 58128,
+    "type": "recovery:reset",
+    "uploaderVisible": true,
+    "hasDownload": false,
+    "buttons": [
+      "IMG.LY",
+      "BiRefNet Lite FP16",
+      "选择图片"
+    ]
+  },
+  {
+    "ts": "2026-12-31T04:22:33.679Z",
+    "ms": 58249,
+    "type": "file:chosen",
+    "via": "filechooser",
+    "file": "D:\\Users\\cc\\Downloads\\github\\remove-bg\\public\\og.png"
+  },
+  {
+    "ts": "2026-12-31T04:22:37.313Z",
+    "ms": 61883,
+    "type": "screenshot",
+    "name": "06-birefnet-retry-loading.png",
+    "fullPage": false
+  },
+  {
+    "ts": "2026-12-31T04:22:37.313Z",
+    "ms": 61883,
+    "type": "recovery:reselect",
+    "loadingSeen": true,
+    "requestsSince": [
+      {
+        "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/672.2790422c4d25a88c.js",
+        "failure": "net::ERR_BLOCKED_BY_RESPONSE"
+      },
+      {
+        "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/5b8b14de-2f7e-41bc-bcc1-6555b77bff25",
+        "status": 200
+      }
+    ],
+    "buttons": [
+      "IMG.LY",
+      "BiRefNet Lite FP16",
+      "选择其他图片"
+    ]
+  },
+  {
+    "ts": "2026-12-31T04:23:07.318Z",
+    "ms": 91888,
+    "type": "recovery:r1-error",
+    "error": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: '取消处理', exact: true })\u001b[22m\n"
+  },
+  {
+    "ts": "2026-12-31T04:23:31.072Z",
+    "ms": 115642,
+    "type": "file:filechooser-failed",
+    "error": "TimeoutError: page.waitForEvent: Timeout 10000ms exceeded while waiting for event \"filechooser\"\n=========================== logs ===========================\nwaiting for event \"filechooser\"\n============================================================"
+  },
+  {
+    "ts": "2026-12-31T04:24:01.090Z",
+    "ms": 145660,
+    "type": "recovery:r4-error",
+    "error": "TimeoutError: locator.setInputFiles: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('input[type=file]')\u001b[22m\n"
+  },
+  {
+    "ts": "2026-12-31T04:24:12.910Z",
+    "ms": 157480,
+    "type": "screenshot",
+    "name": "09-birefnet-retry2-loading.png",
+    "fullPage": false
+  },
+  {
+    "ts": "2026-12-31T04:24:14.186Z",
+    "ms": 158756,
+    "type": "screenshot",
+    "name": "10-after-cancel-switchback.png",
+    "fullPage": false
+  },
+  {
+    "ts": "2026-12-31T04:24:14.186Z",
+    "ms": 158756,
+    "type": "recovery:retry2-cancel",
+    "loadingSeen": false,
+    "labelsAfter": [
+      "上传一张图片，即可移除背景并下载。",
+      "首次下载约 98 MB，优先使用 WebGPU"
+    ],
+    "toasts": [],
+    "netDuringRetry": {
+      "huggingface": 0,
+      "jsdelivr": 0,
+      "casBridge": 0,
+      "staticimgly": 0,
+      "workerChunk672": 0,
+      "ortChunk654": 0,
+      "otherExternal": 0
+    },
+    "hasDownload": false
+  },
+  {
+    "ts": "2026-12-31T04:24:14.988Z",
+    "ms": 159558,
+    "type": "collect:start"
+  }
+]

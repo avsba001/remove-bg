@@ -1,0 +1,89 @@
+[
+  {
+    "wall": 1798691718659,
+    "mono": 95484,
+    "why": "mut",
+    "buttons": [
+      "IMG.LY",
+      "BiRefNet Lite FP16"
+    ],
+    "pressed": "IMG.LY",
+    "toasts": [],
+    "failureHeading": false,
+    "spinner": true,
+    "uploader": false,
+    "download": false,
+    "cancel": false,
+    "compare": false
+  },
+  {
+    "wall": 1798691720452,
+    "mono": 97277,
+    "why": "mut",
+    "buttons": [
+      "IMG.LY",
+      "BiRefNet Lite FP16",
+      "",
+      "选择其他图片",
+      "下载结果"
+    ],
+    "pressed": "IMG.LY",
+    "toasts": [],
+    "failureHeading": false,
+    "spinner": false,
+    "uploader": false,
+    "download": true,
+    "cancel": false,
+    "compare": false
+  },
+  {
+    "wall": 1798691720957,
+    "mono": 97782,
+    "why": "click",
+    "clicked": "BiRefNet Lite FP16"
+  },
+  {
+    "wall": 1798691720959,
+    "mono": 97784,
+    "why": "mut",
+    "buttons": [
+      "IMG.LY",
+      "BiRefNet Lite FP16",
+      "取消处理"
+    ],
+    "pressed": "BiRefNet Lite FP16",
+    "toasts": [],
+    "failureHeading": false,
+    "spinner": true,
+    "uploader": false,
+    "download": false,
+    "cancel": true,
+    "compare": false
+  },
+  {
+    "wall": 1798691720960,
+    "mono": 97785,
+    "why": "click",
+    "clicked": "取消处理"
+  },
+  {
+    "wall": 1798691720962,
+    "mono": 97787,
+    "why": "mut",
+    "buttons": [
+      "IMG.LY",
+      "BiRefNet Lite FP16",
+      "",
+      "选择其他图片",
+      "下载结果"
+    ],
+    "pressed": "IMG.LY",
+    "toasts": [],
+    "failureHeading": false,
+    "spinner": false,
+    "uploader": false,
+    "download": true,
+    "cancel": false,
+    "compare": false
+  }
+]

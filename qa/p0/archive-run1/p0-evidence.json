@@ -1,0 +1,1187 @@
+{
+  "meta": {
+    "scriptStart": "2026-12-31T04:21:35.430Z",
+    "scriptEnd": "2026-12-31T04:24:16.493Z",
+    "durationMs": 161063,
+    "preview": "https://ade8b7d0.remove-bg-5my.pages.dev/",
+    "cdp": "http://127.0.0.1:9333",
+    "browserVersion": "159.0.8154.113",
+    "contextMode": "newContext",
+    "image": {
+      "path": "D:\\Users\\cc\\Downloads\\github\\remove-bg\\public\\og.png",
+      "bytes": 630177,
+      "sha256": "e4e05f258c080a03017ab94adf49463118f17ba8fe8684fba67dec2a16b7fa45",
+      "png": {
+        "valid": true,
+        "width": 3984,
+        "height": 2442,
+        "bitDepth": 8,
+        "colorType": 3,
+        "colorTypeName": "palette",
+        "interlace": 0
+      }
+    },
+    "node": "v26.15.0",
+    "platform": "win32",
+    "outcomeTimeoutMs": 240000
+  },
+  "step1": {
+    "nav": {
+      "status": 200,
+      "error": null
+    },
+    "coldNet": {
+      "huggingface": 0,
+      "jsdelivr": 0,
+      "casBridge": 0,
+      "staticimgly": 0,
+      "workerChunk672": 0,
+      "ortChunk654": 0,
+      "otherExternal": 0
+    },
+    "requestCount": 16,
+    "consoleCount": 45,
+    "pageErrorCount": 0,
+    "coldState": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/",
+      "toasts": [],
+      "headings": [
+        "智能移除图片背景 一键完成",
+        "三步拿到透明底图片",
+        "1. 选一张图片",
+        "2. 等 AI 处理",
+        "3. 对比并下载"
+      ],
+      "labels": [
+        "上传一张图片，即可移除背景并下载。",
+        "切换引擎可用同一张图片对比效果"
+      ],
+      "buttons": [
+        "IMG.LY [pressed]",
+        "BiRefNet Lite FP16",
+        "选择图片"
+      ],
+      "imgs": [
+        {
+          "alt": "Logo",
+          "nw": 512,
+          "nh": 512,
+          "complete": true,
+          "srcPrefix": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/image?url=%2F"
+        }
+      ],
+      "downloadButtonVisible": false,
+      "cancelButtonVisible": false,
+      "spinnerText": false,
+      "hasUploader": true,
+      "compareChecked": false
+    }
+  },
+  "device": {
+    "collectedAt": "2026-12-31T04:21:46.796Z",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "userAgentData": {
+      "brands": [
+        {
+          "brand": "Google Chrome",
+          "version": "159"
+        },
+        {
+          "brand": "Not/A)Brand",
+          "version": "8"
+        },
+        {
+          "brand": "Chromium",
+          "version": "159"
+        }
+      ],
+      "mobile": false,
+      "platform": "Windows"
+    },
+    "platform": "Win32",
+    "language": "zh-CN",
+    "languages": [
+      "zh-CN"
+    ],
+    "hardwareConcurrency": 16,
+    "deviceMemory": 32,
+    "maxTouchPoints": 10,
+    "screen": {
+      "width": 1920,
+      "height": 1080,
+      "availWidth": 1920,
+      "availHeight": 1080,
+      "colorDepth": 24,
+      "pixelDepth": 24
+    },
+    "window": {
+      "innerWidth": 1440,
+      "innerHeight": 900,
+      "outerWidth": 1456,
+      "outerHeight": 988,
+      "devicePixelRatio": 1
+    },
+    "crossOriginIsolated": true,
+    "isSecureContext": true,
+    "hasGpuProperty": true,
+    "gpuType": "object",
+    "webgpu": {
+      "defaultAdapter": true,
+      "adapterInfo": {
+        "vendor": "nvidia",
+        "architecture": "ampere",
+        "device": "",
+        "description": ""
+      },
+      "features": [
+        "depth32float-stencil8",
+        "rg11b10ufloat-renderable",
+        "bgra8unorm-storage",
+        "texture-formats-tier1",
+        "texture-compression-bc",
+        "dual-source-blending",
+        "core-features-and-limits",
+        "float32-filterable",
+        "indirect-first-instance",
+        "float32-blendable",
+        "depth-clip-control",
+        "texture-compression-bc-sliced-3d",
+        "shader-f16",
+        "clip-distances",
+        "texture-formats-tier2",
+        "timestamp-query",
+        "primitive-index",
+        "texture-component-swizzle",
+        "subgroups"
+      ],
+      "limits": {
+        "maxTextureDimension2D": 16384,
+        "maxBufferSize": 2147483648,
+        "maxComputeWorkgroupsPerDimension": 65535
+      },
+      "fallbackAdapter": false,
+      "preferredCanvasFormat": "bgra8unorm"
+    },
+    "webgl2": {
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "shadingLanguageVersion": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)",
+      "vendor": "Google Inc. (NVIDIA)",
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "caches": true
+  },
+  "step2_imgly": {
+    "outcome": {
+      "kind": "success",
+      "elapsedMs": 38186
+    },
+    "net": {
+      "huggingface": 0,
+      "jsdelivr": 0,
+      "casBridge": 0,
+      "staticimgly": 29,
+      "workerChunk672": 0,
+      "ortChunk654": 0,
+      "otherExternal": 19
+    },
+    "display": {
+      "alt": "处理后图片",
+      "src": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/f293c426-9484-45d0-b919-84a87b3f85f8",
+      "srcKind": "blob",
+      "complete": true,
+      "naturalWidth": 3984,
+      "naturalHeight": 2442,
+      "fetched": {
+        "ok": true,
+        "byteLength": 3252744,
+        "sha256": "241e1551c833e3c54fa5a0200ab260b82e5fbdfcc5fac253c81a5cd3349ee5da",
+        "contentType": "image/png"
+      },
+      "canvasInfo": {
+        "width": 3984,
+        "height": 2442,
+        "transparentPx": 3237152,
+        "opaquePx": 0,
+        "semiPx": 6491776,
+        "totalPx": 9728928
+      }
+    },
+    "download": {
+      "tag": "imgly",
+      "at": "2026-12-31T04:22:26.717Z",
+      "suggested": "bg-removed-imgly-og.png.png",
+      "saved": "downloads\\imgly-bg-removed-imgly-og.png.png",
+      "downloadError": null,
+      "displayedBefore": {
+        "alt": "处理后图片",
+        "src": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/f293c426-9484-45d0-b919-84a87b3f85f8",
+        "srcKind": "blob",
+        "complete": true,
+        "naturalWidth": 3984,
+        "naturalHeight": 2442,
+        "fetched": {
+          "ok": true,
+          "byteLength": 3252744,
+          "sha256": "241e1551c833e3c54fa5a0200ab260b82e5fbdfcc5fac253c81a5cd3349ee5da",
+          "contentType": "image/png"
+        },
+        "canvasInfo": {
+          "width": 3984,
+          "height": 2442,
+          "transparentPx": 3237152,
+          "opaquePx": 0,
+          "semiPx": 6491776,
+          "totalPx": 9728928
+        }
+      },
+      "fileBytes": 3252744,
+      "fileSha256": "241e1551c833e3c54fa5a0200ab260b82e5fbdfcc5fac253c81a5cd3349ee5da",
+      "png": {
+        "valid": true,
+        "width": 3984,
+        "height": 2442,
+        "bitDepth": 8,
+        "colorType": 6,
+        "colorTypeName": "rgba",
+        "interlace": 0
+      },
+      "hashMatchWithDisplayed": true,
+      "bytesMatchWithDisplayed": true,
+      "dimsMatchWithDisplayed": true,
+      "downloadFailure": null
+    },
+    "resultState": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/",
+      "toasts": [],
+      "headings": [
+        "智能移除图片背景 一键完成",
+        "三步拿到透明底图片",
+        "1. 选一张图片",
+        "2. 等 AI 处理",
+        "3. 对比并下载"
+      ],
+      "labels": [
+        "上传一张图片，即可移除背景并下载。",
+        "切换引擎可用同一张图片对比效果",
+        "左侧 原图 · 右侧及下载 IMG.LY"
+      ],
+      "buttons": [
+        "IMG.LY [pressed]",
+        "BiRefNet Lite FP16",
+        "",
+        "选择其他图片",
+        "下载结果"
+      ],
+      "imgs": [
+        {
+          "alt": "Logo",
+          "nw": 512,
+          "nh": 512,
+          "complete": true,
+          "srcPrefix": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/image?url=%2F"
+        },
+        {
+          "alt": "处理前图片",
+          "nw": 3984,
+          "nh": 2442,
+          "complete": true,
+          "srcPrefix": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/14acf867-64fb-"
+        },
+        {
+          "alt": "处理后图片",
+          "nw": 3984,
+          "nh": 2442,
+          "complete": true,
+          "srcPrefix": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/f293c426-9484-"
+        }
+      ],
+      "downloadButtonVisible": true,
+      "cancelButtonVisible": false,
+      "spinnerText": false,
+      "hasUploader": false,
+      "compareChecked": false
+    },
+    "postWaitState": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/",
+      "toasts": [],
+      "headings": [
+        "智能移除图片背景 一键完成",
+        "三步拿到透明底图片",
+        "1. 选一张图片",
+        "2. 等 AI 处理",
+        "3. 对比并下载"
+      ],
+      "labels": [
+        "上传一张图片，即可移除背景并下载。",
+        "切换引擎可用同一张图片对比效果",
+        "左侧 原图 · 右侧及下载 IMG.LY"
+      ],
+      "buttons": [
+        "IMG.LY [pressed]",
+        "BiRefNet Lite FP16",
+        "",
+        "选择其他图片",
+        "下载结果"
+      ],
+      "imgs": [
+        {
+          "alt": "Logo",
+          "nw": 512,
+          "nh": 512,
+          "complete": true,
+          "srcPrefix": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/image?url=%2F"
+        },
+        {
+          "alt": "处理前图片",
+          "nw": 3984,
+          "nh": 2442,
+          "complete": true,
+          "srcPrefix": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/14acf867-64fb-"
+        },
+        {
+          "alt": "处理后图片",
+          "nw": 3984,
+          "nh": 2442,
+          "complete": true,
+          "srcPrefix": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/f293c426-9484-"
+        }
+      ],
+      "downloadButtonVisible": true,
+      "cancelButtonVisible": false,
+      "spinnerText": false,
+      "hasUploader": false,
+      "compareChecked": false
+    }
+  },
+  "step3_birefnet": {
+    "outcome": {
+      "kind": "failure",
+      "elapsedMs": 2,
+      "snaps": []
+    },
+    "clickMs": 52805,
+    "loadingSeen": true,
+    "loadingMs": 52825,
+    "stateAtOutcome": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/",
+      "toasts": [
+        "BiRefNet Lite FP16 处理失败，请重试或切换引擎"
+      ],
+      "headings": [
+        "智能移除图片背景 一键完成",
+        "处理失败",
+        "三步拿到透明底图片",
+        "1. 选一张图片",
+        "2. 等 AI 处理",
+        "3. 对比并下载"
+      ],
+      "labels": [
+        "上传一张图片，即可移除背景并下载。",
+        "首次下载约 98 MB，优先使用 WebGPU"
+      ],
+      "buttons": [
+        "IMG.LY",
+        "BiRefNet Lite FP16 [pressed]",
+        "选择其他图片"
+      ],
+      "imgs": [
+        {
+          "alt": "Logo",
+          "nw": 512,
+          "nh": 512,
+          "complete": true,
+          "srcPrefix": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/image?url=%2F"
+        },
+        {
+          "alt": "原始图片",
+          "nw": 3984,
+          "nh": 2442,
+          "complete": true,
+          "srcPrefix": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/14acf867-64fb-"
+        }
+      ],
+      "downloadButtonVisible": false,
+      "cancelButtonVisible": false,
+      "spinnerText": false,
+      "hasUploader": false,
+      "compareChecked": false
+    },
+    "stateSettled": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/",
+      "toasts": [
+        "BiRefNet Lite FP16 处理失败，请重试或切换引擎"
+      ],
+      "headings": [
+        "智能移除图片背景 一键完成",
+        "处理失败",
+        "三步拿到透明底图片",
+        "1. 选一张图片",
+        "2. 等 AI 处理",
+        "3. 对比并下载"
+      ],
+      "labels": [
+        "上传一张图片，即可移除背景并下载。",
+        "首次下载约 98 MB，优先使用 WebGPU"
+      ],
+      "buttons": [
+        "IMG.LY",
+        "BiRefNet Lite FP16 [pressed]",
+        "选择其他图片"
+      ],
+      "imgs": [
+        {
+          "alt": "Logo",
+          "nw": 512,
+          "nh": 512,
+          "complete": true,
+          "srcPrefix": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/image?url=%2F"
+        },
+        {
+          "alt": "原始图片",
+          "nw": 3984,
+          "nh": 2442,
+          "complete": true,
+          "srcPrefix": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/14acf867-64fb-"
+        }
+      ],
+      "downloadButtonVisible": false,
+      "cancelButtonVisible": false,
+      "spinnerText": false,
+      "hasUploader": false,
+      "compareChecked": false
+    },
+    "net": {
+      "huggingface": 0,
+      "jsdelivr": 0,
+      "casBridge": 0,
+      "staticimgly": 0,
+      "workerChunk672": 1,
+      "ortChunk654": 0,
+      "otherExternal": 0
+    },
+    "display": null,
+    "download": null,
+    "failureText": [
+      "BiRefNet Lite FP16 处理失败，请重试或切换引擎"
+    ],
+    "rawFailure": {
+      "toasts": [
+        "BiRefNet Lite FP16 处理失败，请重试或切换引擎"
+      ],
+      "headings": [
+        "智能移除图片背景 一键完成",
+        "处理失败",
+        "三步拿到透明底图片",
+        "1. 选一张图片",
+        "2. 等 AI 处理",
+        "3. 对比并下载"
+      ],
+      "bodyText": "remove.bg 智能移除图片背景 一键完成 上传一张图片，即可移除背景并下载。 IMG.LY BiRefNet Lite FP16 首次下载约 98 MB，优先使用 WebGPU 处理失败 选择其他图片 三步拿到透明底图片 1. 选一张图片 点击按钮选择，或者直接把图片拖进来。主体清晰、和背景有明显区分的照片效果最好。 2. 等 AI 处理 第一次使用要先下载识别模型，会慢一些，之后就快了。处理时请不要关闭页面。 3. 对比并下载 拖动滑块对比处理前后的效果，满意就下载，用在头像、商品图或海报里。 抠图全程在你的浏览器里完成，图片不会上传到服务器，也不用注册账号。 BiRefNet Lite FP16 处理失败，请重试或切换引擎 背景移除由 @imgly/background-removal 提供 GitHub Twitter"
+    }
+  },
+  "recovery": {
+    "r1_reset": {
+      "state": {
+        "url": "https://ade8b7d0.remove-bg-5my.pages.dev/",
+        "toasts": [],
+        "headings": [
+          "智能移除图片背景 一键完成",
+          "三步拿到透明底图片",
+          "1. 选一张图片",
+          "2. 等 AI 处理",
+          "3. 对比并下载"
+        ],
+        "labels": [
+          "上传一张图片，即可移除背景并下载。",
+          "首次下载约 98 MB，优先使用 WebGPU"
+        ],
+        "buttons": [
+          "IMG.LY",
+          "BiRefNet Lite FP16 [pressed]",
+          "选择图片"
+        ],
+        "imgs": [
+          {
+            "alt": "Logo",
+            "nw": 512,
+            "nh": 512,
+            "complete": true,
+            "srcPrefix": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/image?url=%2F"
+          }
+        ],
+        "downloadButtonVisible": false,
+        "cancelButtonVisible": false,
+        "spinnerText": false,
+        "hasUploader": true,
+        "compareChecked": false
+      },
+      "uploaderVisible": true
+    },
+    "r2_reselect_birefnet": {
+      "startMs": 58128,
+      "loadingSeen": true,
+      "state": {
+        "url": "https://ade8b7d0.remove-bg-5my.pages.dev/",
+        "toasts": [
+          "BiRefNet Lite FP16 处理失败，请重试或切换引擎"
+        ],
+        "headings": [
+          "智能移除图片背景 一键完成",
+          "处理失败",
+          "三步拿到透明底图片",
+          "1. 选一张图片",
+          "2. 等 AI 处理",
+          "3. 对比并下载"
+        ],
+        "labels": [
+          "上传一张图片，即可移除背景并下载。",
+          "首次下载约 98 MB，优先使用 WebGPU"
+        ],
+        "buttons": [
+          "IMG.LY",
+          "BiRefNet Lite FP16 [pressed]",
+          "选择其他图片"
+        ],
+        "imgs": [
+          {
+            "alt": "Logo",
+            "nw": 512,
+            "nh": 512,
+            "complete": true,
+            "srcPrefix": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/image?url=%2F"
+          },
+          {
+            "alt": "原始图片",
+            "nw": 3984,
+            "nh": 2442,
+            "complete": true,
+            "srcPrefix": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/5b8b14de-2f7e-"
+          }
+        ],
+        "downloadButtonVisible": false,
+        "cancelButtonVisible": false,
+        "spinnerText": false,
+        "hasUploader": false,
+        "compareChecked": false
+      },
+      "requestsSince": [
+        {
+          "ts": "2026-12-31T04:22:33.679Z",
+          "ms": 58249,
+          "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/672.2790422c4d25a88c.js",
+          "method": "GET",
+          "resourceType": "script",
+          "isNavigation": false,
+          "frame": "https://ade8b7d0.remove-bg-5my.pages.dev/",
+          "failedMs": 58445,
+          "failure": "net::ERR_BLOCKED_BY_RESPONSE"
+        },
+        {
+          "ts": "2026-12-31T04:22:33.881Z",
+          "ms": 58451,
+          "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/5b8b14de-2f7e-41bc-bcc1-6555b77bff25",
+          "method": "GET",
+          "resourceType": "image",
+          "isNavigation": false,
+          "frame": "https://ade8b7d0.remove-bg-5my.pages.dev/",
+          "status": 200,
+          "statusText": "OK",
+          "responseMs": 58453,
+          "contentType": "image/png",
+          "contentLength": "630177",
+          "fromServiceWorker": false,
+          "serverIPAddress": null,
+          "finishedMs": 58453
+        }
+      ]
+    },
+    "r1_error": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: '取消处理', exact: true })\u001b[22m\n",
+    "r4_error": "TimeoutError: locator.setInputFiles: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('input[type=file]')\u001b[22m\n",
+    "r5_retry_cancel_back": {
+      "startMs": 145660,
+      "loadingSeen": false,
+      "loadingState": {
+        "url": "https://ade8b7d0.remove-bg-5my.pages.dev/",
+        "toasts": [],
+        "headings": [
+          "智能移除图片背景 一键完成",
+          "处理失败",
+          "三步拿到透明底图片",
+          "1. 选一张图片",
+          "2. 等 AI 处理",
+          "3. 对比并下载"
+        ],
+        "labels": [
+          "上传一张图片，即可移除背景并下载。",
+          "首次下载约 98 MB，优先使用 WebGPU"
+        ],
+        "buttons": [
+          "IMG.LY",
+          "BiRefNet Lite FP16 [pressed]",
+          "选择其他图片"
+        ],
+        "imgs": [
+          {
+            "alt": "Logo",
+            "nw": 512,
+            "nh": 512,
+            "complete": true,
+            "srcPrefix": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/image?url=%2F"
+          },
+          {
+            "alt": "原始图片",
+            "nw": 3984,
+            "nh": 2442,
+            "complete": true,
+            "srcPrefix": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/5b8b14de-2f7e-"
+          }
+        ],
+        "downloadButtonVisible": false,
+        "cancelButtonVisible": false,
+        "spinnerText": false,
+        "hasUploader": false,
+        "compareChecked": false
+      },
+      "cancelStartMs": 157480,
+      "afterCancel": {
+        "url": "https://ade8b7d0.remove-bg-5my.pages.dev/",
+        "toasts": [],
+        "headings": [
+          "智能移除图片背景 一键完成",
+          "处理失败",
+          "三步拿到透明底图片",
+          "1. 选一张图片",
+          "2. 等 AI 处理",
+          "3. 对比并下载"
+        ],
+        "labels": [
+          "上传一张图片，即可移除背景并下载。",
+          "首次下载约 98 MB，优先使用 WebGPU"
+        ],
+        "buttons": [
+          "IMG.LY",
+          "BiRefNet Lite FP16 [pressed]",
+          "选择其他图片"
+        ],
+        "imgs": [
+          {
+            "alt": "Logo",
+            "nw": 512,
+            "nh": 512,
+            "complete": true,
+            "srcPrefix": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/image?url=%2F"
+          },
+          {
+            "alt": "原始图片",
+            "nw": 3984,
+            "nh": 2442,
+            "complete": true,
+            "srcPrefix": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/5b8b14de-2f7e-"
+          }
+        ],
+        "downloadButtonVisible": false,
+        "cancelButtonVisible": false,
+        "spinnerText": false,
+        "hasUploader": false,
+        "compareChecked": false
+      },
+      "netAfterCancel": {
+        "huggingface": 0,
+        "jsdelivr": 0,
+        "casBridge": 0,
+        "staticimgly": 0,
+        "workerChunk672": 0,
+        "ortChunk654": 0,
+        "otherExternal": 0
+      },
+      "requestsDuringRetry": [
+        {
+          "ts": "2026-12-31T04:24:01.115Z",
+          "ms": 145685,
+          "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/672.2790422c4d25a88c.js",
+          "method": "GET",
+          "resourceType": "script",
+          "isNavigation": false,
+          "frame": "https://ade8b7d0.remove-bg-5my.pages.dev/",
+          "failedMs": 145686,
+          "failure": "net::ERR_BLOCKED_BY_RESPONSE"
+        }
+      ],
+      "labels": [
+        "上传一张图片，即可移除背景并下载。",
+        "首次下载约 98 MB，优先使用 WebGPU"
+      ],
+      "toasts": []
+    },
+    "r5_settled": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/",
+      "toasts": [],
+      "headings": [
+        "智能移除图片背景 一键完成",
+        "处理失败",
+        "三步拿到透明底图片",
+        "1. 选一张图片",
+        "2. 等 AI 处理",
+        "3. 对比并下载"
+      ],
+      "labels": [
+        "上传一张图片，即可移除背景并下载。",
+        "首次下载约 98 MB，优先使用 WebGPU"
+      ],
+      "buttons": [
+        "IMG.LY",
+        "BiRefNet Lite FP16 [pressed]",
+        "选择其他图片"
+      ],
+      "imgs": [
+        {
+          "alt": "Logo",
+          "nw": 512,
+          "nh": 512,
+          "complete": true,
+          "srcPrefix": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/image?url=%2F"
+        },
+        {
+          "alt": "原始图片",
+          "nw": 3984,
+          "nh": 2442,
+          "complete": true,
+          "srcPrefix": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/5b8b14de-2f7e-"
+        }
+      ],
+      "downloadButtonVisible": false,
+      "cancelButtonVisible": false,
+      "spinnerText": false,
+      "hasUploader": false,
+      "compareChecked": false
+    }
+  },
+  "final": {
+    "state": {
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/",
+      "toasts": [],
+      "headings": [
+        "智能移除图片背景 一键完成",
+        "处理失败",
+        "三步拿到透明底图片",
+        "1. 选一张图片",
+        "2. 等 AI 处理",
+        "3. 对比并下载"
+      ],
+      "labels": [
+        "上传一张图片，即可移除背景并下载。",
+        "首次下载约 98 MB，优先使用 WebGPU"
+      ],
+      "buttons": [
+        "IMG.LY",
+        "BiRefNet Lite FP16 [pressed]",
+        "选择其他图片"
+      ],
+      "imgs": [
+        {
+          "alt": "Logo",
+          "nw": 512,
+          "nh": 512,
+          "complete": true,
+          "srcPrefix": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/image?url=%2F"
+        },
+        {
+          "alt": "原始图片",
+          "nw": 3984,
+          "nh": 2442,
+          "complete": true,
+          "srcPrefix": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/5b8b14de-2f7e-"
+        }
+      ],
+      "downloadButtonVisible": false,
+      "cancelButtonVisible": false,
+      "spinnerText": false,
+      "hasUploader": false,
+      "compareChecked": false
+    },
+    "counts": {
+      "huggingface": 0,
+      "jsdelivr": 0,
+      "casBridge": 0,
+      "staticimgly": 29,
+      "workerChunk672": 3,
+      "ortChunk654": 0,
+      "otherExternal": 24
+    }
+  },
+  "workerEvidence": {
+    "workers": [
+      {
+        "targetInfo": {
+          "targetId": "8397428B1A638BA21F23F74821B1DE45",
+          "type": "worker",
+          "title": "em-pthread",
+          "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/6178a9a2-c017-4510-aaf8-dcf7f5b8da0f",
+          "attached": true,
+          "parentId": "4D4875C655322E1ACDDCFB8EC76E0E79",
+          "canAccessOpener": false,
+          "parentFrameId": "4D4875C655322E1ACDDCFB8EC76E0E79",
+          "browserContextId": "E79005DE1FC379C75E74BD15A6F7CD01"
+        },
+        "attachedAtMs": 36609,
+        "lastPerf": null,
+        "perfSampleCount": 0
+      },
+      {
+        "targetInfo": {
+          "targetId": "F668E44DAD9C419EE2146801025EB917",
+          "type": "worker",
+          "title": "em-pthread",
+          "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/6178a9a2-c017-4510-aaf8-dcf7f5b8da0f",
+          "attached": true,
+          "parentId": "4D4875C655322E1ACDDCFB8EC76E0E79",
+          "canAccessOpener": false,
+          "parentFrameId": "4D4875C655322E1ACDDCFB8EC76E0E79",
+          "browserContextId": "E79005DE1FC379C75E74BD15A6F7CD01"
+        },
+        "attachedAtMs": 36825,
+        "lastPerf": null,
+        "perfSampleCount": 0
+      },
+      {
+        "targetInfo": {
+          "targetId": "949966D631137ADD0E85C5AB7028BAED",
+          "type": "worker",
+          "title": "em-pthread",
+          "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/6178a9a2-c017-4510-aaf8-dcf7f5b8da0f",
+          "attached": true,
+          "parentId": "4D4875C655322E1ACDDCFB8EC76E0E79",
+          "canAccessOpener": false,
+          "parentFrameId": "4D4875C655322E1ACDDCFB8EC76E0E79",
+          "browserContextId": "E79005DE1FC379C75E74BD15A6F7CD01"
+        },
+        "attachedAtMs": 37039,
+        "lastPerf": null,
+        "perfSampleCount": 0
+      },
+      {
+        "targetInfo": {
+          "targetId": "D95B52696F1E576F4C7F04890F229AED",
+          "type": "worker",
+          "title": "em-pthread",
+          "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/6178a9a2-c017-4510-aaf8-dcf7f5b8da0f",
+          "attached": true,
+          "parentId": "4D4875C655322E1ACDDCFB8EC76E0E79",
+          "canAccessOpener": false,
+          "parentFrameId": "4D4875C655322E1ACDDCFB8EC76E0E79",
+          "browserContextId": "E79005DE1FC379C75E74BD15A6F7CD01"
+        },
+        "attachedAtMs": 37241,
+        "lastPerf": null,
+        "perfSampleCount": 0
+      },
+      {
+        "targetInfo": {
+          "targetId": "7F34FA0E2E0A88B868214D5BAC2D1F7B",
+          "type": "worker",
+          "title": "em-pthread",
+          "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/6178a9a2-c017-4510-aaf8-dcf7f5b8da0f",
+          "attached": true,
+          "parentId": "4D4875C655322E1ACDDCFB8EC76E0E79",
+          "canAccessOpener": false,
+          "parentFrameId": "4D4875C655322E1ACDDCFB8EC76E0E79",
+          "browserContextId": "E79005DE1FC379C75E74BD15A6F7CD01"
+        },
+        "attachedAtMs": 37455,
+        "lastPerf": null,
+        "perfSampleCount": 0
+      },
+      {
+        "targetInfo": {
+          "targetId": "FB354E57247E0C9DEAE44D2B3F07F554",
+          "type": "worker",
+          "title": "em-pthread",
+          "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/6178a9a2-c017-4510-aaf8-dcf7f5b8da0f",
+          "attached": true,
+          "parentId": "4D4875C655322E1ACDDCFB8EC76E0E79",
+          "canAccessOpener": false,
+          "parentFrameId": "4D4875C655322E1ACDDCFB8EC76E0E79",
+          "browserContextId": "E79005DE1FC379C75E74BD15A6F7CD01"
+        },
+        "attachedAtMs": 37657,
+        "lastPerf": null,
+        "perfSampleCount": 0
+      },
+      {
+        "targetInfo": {
+          "targetId": "8D3FE4EB41D950340A602CCD3932453C",
+          "type": "worker",
+          "title": "em-pthread",
+          "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/6178a9a2-c017-4510-aaf8-dcf7f5b8da0f",
+          "attached": true,
+          "parentId": "4D4875C655322E1ACDDCFB8EC76E0E79",
+          "canAccessOpener": false,
+          "parentFrameId": "4D4875C655322E1ACDDCFB8EC76E0E79",
+          "browserContextId": "E79005DE1FC379C75E74BD15A6F7CD01"
+        },
+        "attachedAtMs": 37857,
+        "lastPerf": null,
+        "perfSampleCount": 0
+      },
+      {
+        "targetInfo": {
+          "targetId": "B5669984D745644B168C1263B9AEFE10",
+          "type": "worker",
+          "title": "em-pthread",
+          "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/6178a9a2-c017-4510-aaf8-dcf7f5b8da0f",
+          "attached": true,
+          "parentId": "4D4875C655322E1ACDDCFB8EC76E0E79",
+          "canAccessOpener": false,
+          "parentFrameId": "4D4875C655322E1ACDDCFB8EC76E0E79",
+          "browserContextId": "E79005DE1FC379C75E74BD15A6F7CD01"
+        },
+        "attachedAtMs": 38057,
+        "lastPerf": null,
+        "perfSampleCount": 0
+      },
+      {
+        "targetInfo": {
+          "targetId": "204212B7F3A0668DFB47A30B9A1A1A7A",
+          "type": "worker",
+          "title": "em-pthread",
+          "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/6178a9a2-c017-4510-aaf8-dcf7f5b8da0f",
+          "attached": true,
+          "parentId": "4D4875C655322E1ACDDCFB8EC76E0E79",
+          "canAccessOpener": false,
+          "parentFrameId": "4D4875C655322E1ACDDCFB8EC76E0E79",
+          "browserContextId": "E79005DE1FC379C75E74BD15A6F7CD01"
+        },
+        "attachedAtMs": 38258,
+        "lastPerf": null,
+        "perfSampleCount": 0
+      },
+      {
+        "targetInfo": {
+          "targetId": "7BD348C65D712A8D5613995967E453B3",
+          "type": "worker",
+          "title": "em-pthread",
+          "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/6178a9a2-c017-4510-aaf8-dcf7f5b8da0f",
+          "attached": true,
+          "parentId": "4D4875C655322E1ACDDCFB8EC76E0E79",
+          "canAccessOpener": false,
+          "parentFrameId": "4D4875C655322E1ACDDCFB8EC76E0E79",
+          "browserContextId": "E79005DE1FC379C75E74BD15A6F7CD01"
+        },
+        "attachedAtMs": 38474,
+        "lastPerf": null,
+        "perfSampleCount": 0
+      },
+      {
+        "targetInfo": {
+          "targetId": "D0B08167DBB346D20F837FDE0356B177",
+          "type": "worker",
+          "title": "em-pthread",
+          "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/6178a9a2-c017-4510-aaf8-dcf7f5b8da0f",
+          "attached": true,
+          "parentId": "4D4875C655322E1ACDDCFB8EC76E0E79",
+          "canAccessOpener": false,
+          "parentFrameId": "4D4875C655322E1ACDDCFB8EC76E0E79",
+          "browserContextId": "E79005DE1FC379C75E74BD15A6F7CD01"
+        },
+        "attachedAtMs": 38674,
+        "lastPerf": null,
+        "perfSampleCount": 0
+      },
+      {
+        "targetInfo": {
+          "targetId": "50BA5774FAEF110D8CCBC573FC88E00D",
+          "type": "worker",
+          "title": "em-pthread",
+          "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/6178a9a2-c017-4510-aaf8-dcf7f5b8da0f",
+          "attached": true,
+          "parentId": "4D4875C655322E1ACDDCFB8EC76E0E79",
+          "canAccessOpener": false,
+          "parentFrameId": "4D4875C655322E1ACDDCFB8EC76E0E79",
+          "browserContextId": "E79005DE1FC379C75E74BD15A6F7CD01"
+        },
+        "attachedAtMs": 38876,
+        "lastPerf": null,
+        "perfSampleCount": 0
+      },
+      {
+        "targetInfo": {
+          "targetId": "DBDA646DBE6962F38E5421A5C0900676",
+          "type": "worker",
+          "title": "em-pthread",
+          "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/6178a9a2-c017-4510-aaf8-dcf7f5b8da0f",
+          "attached": true,
+          "parentId": "4D4875C655322E1ACDDCFB8EC76E0E79",
+          "canAccessOpener": false,
+          "parentFrameId": "4D4875C655322E1ACDDCFB8EC76E0E79",
+          "browserContextId": "E79005DE1FC379C75E74BD15A6F7CD01"
+        },
+        "attachedAtMs": 39075,
+        "lastPerf": null,
+        "perfSampleCount": 0
+      },
+      {
+        "targetInfo": {
+          "targetId": "96F313BF2E1F8B52B685B96C6D356B9E",
+          "type": "worker",
+          "title": "em-pthread",
+          "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/6178a9a2-c017-4510-aaf8-dcf7f5b8da0f",
+          "attached": true,
+          "parentId": "4D4875C655322E1ACDDCFB8EC76E0E79",
+          "canAccessOpener": false,
+          "parentFrameId": "4D4875C655322E1ACDDCFB8EC76E0E79",
+          "browserContextId": "E79005DE1FC379C75E74BD15A6F7CD01"
+        },
+        "attachedAtMs": 39277,
+        "lastPerf": null,
+        "perfSampleCount": 0
+      },
+      {
+        "targetInfo": {
+          "targetId": "9EA31E2294A3127484BDB4BFE31A3849",
+          "type": "worker",
+          "title": "em-pthread",
+          "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/6178a9a2-c017-4510-aaf8-dcf7f5b8da0f",
+          "attached": true,
+          "parentId": "4D4875C655322E1ACDDCFB8EC76E0E79",
+          "canAccessOpener": false,
+          "parentFrameId": "4D4875C655322E1ACDDCFB8EC76E0E79",
+          "browserContextId": "E79005DE1FC379C75E74BD15A6F7CD01"
+        },
+        "attachedAtMs": 39492,
+        "lastPerf": null,
+        "perfSampleCount": 0
+      }
+    ],
+    "rawConsole": [],
+    "rawExceptions": [],
+    "rawLogs": [],
+    "rawNet": [],
+    "events": [
+      {
+        "ts": "2026-12-31T04:22:12.039Z",
+        "ms": 36609,
+        "kind": "worker-attached",
+        "targetId": "8397428B1A638BA21F23F74821B1DE45",
+        "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/6178a9a2-c017-4510-aaf8-dcf7f5b8da0f",
+        "type": "worker"
+      },
+      {
+        "ts": "2026-12-31T04:22:12.255Z",
+        "ms": 36825,
+        "kind": "worker-attached",
+        "targetId": "F668E44DAD9C419EE2146801025EB917",
+        "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/6178a9a2-c017-4510-aaf8-dcf7f5b8da0f",
+        "type": "worker"
+      },
+      {
+        "ts": "2026-12-31T04:22:12.469Z",
+        "ms": 37039,
+        "kind": "worker-attached",
+        "targetId": "949966D631137ADD0E85C5AB7028BAED",
+        "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/6178a9a2-c017-4510-aaf8-dcf7f5b8da0f",
+        "type": "worker"
+      },
+      {
+        "ts": "2026-12-31T04:22:12.671Z",
+        "ms": 37241,
+        "kind": "worker-attached",
+        "targetId": "D95B52696F1E576F4C7F04890F229AED",
+        "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/6178a9a2-c017-4510-aaf8-dcf7f5b8da0f",
+        "type": "worker"
+      },
+      {
+        "ts": "2026-12-31T04:22:12.885Z",
+        "ms": 37455,
+        "kind": "worker-attached",
+        "targetId": "7F34FA0E2E0A88B868214D5BAC2D1F7B",
+        "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/6178a9a2-c017-4510-aaf8-dcf7f5b8da0f",
+        "type": "worker"
+      },
+      {
+        "ts": "2026-12-31T04:22:13.087Z",
+        "ms": 37657,
+        "kind": "worker-attached",
+        "targetId": "FB354E57247E0C9DEAE44D2B3F07F554",
+        "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/6178a9a2-c017-4510-aaf8-dcf7f5b8da0f",
+        "type": "worker"
+      },
+      {
+        "ts": "2026-12-31T04:22:13.287Z",
+        "ms": 37857,
+        "kind": "worker-attached",
+        "targetId": "8D3FE4EB41D950340A602CCD3932453C",
+        "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/6178a9a2-c017-4510-aaf8-dcf7f5b8da0f",
+        "type": "worker"
+      },
+      {
+        "ts": "2026-12-31T04:22:13.487Z",
+        "ms": 38057,
+        "kind": "worker-attached",
+        "targetId": "B5669984D745644B168C1263B9AEFE10",
+        "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/6178a9a2-c017-4510-aaf8-dcf7f5b8da0f",
+        "type": "worker"
+      },
+      {
+        "ts": "2026-12-31T04:22:13.688Z",
+        "ms": 38258,
+        "kind": "worker-attached",
+        "targetId": "204212B7F3A0668DFB47A30B9A1A1A7A",
+        "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/6178a9a2-c017-4510-aaf8-dcf7f5b8da0f",
+        "type": "worker"
+      },
+      {
+        "ts": "2026-12-31T04:22:13.904Z",
+        "ms": 38474,
+        "kind": "worker-attached",
+        "targetId": "7BD348C65D712A8D5613995967E453B3",
+        "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/6178a9a2-c017-4510-aaf8-dcf7f5b8da0f",
+        "type": "worker"
+      },
+      {
+        "ts": "2026-12-31T04:22:14.104Z",
+        "ms": 38674,
+        "kind": "worker-attached",
+        "targetId": "D0B08167DBB346D20F837FDE0356B177",
+        "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/6178a9a2-c017-4510-aaf8-dcf7f5b8da0f",
+        "type": "worker"
+      },
+      {
+        "ts": "2026-12-31T04:22:14.306Z",
+        "ms": 38876,
+        "kind": "worker-attached",
+        "targetId": "50BA5774FAEF110D8CCBC573FC88E00D",
+        "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/6178a9a2-c017-4510-aaf8-dcf7f5b8da0f",
+        "type": "worker"
+      },
+      {
+        "ts": "2026-12-31T04:22:14.505Z",
+        "ms": 39075,
+        "kind": "worker-attached",
+        "targetId": "DBDA646DBE6962F38E5421A5C0900676",
+        "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/6178a9a2-c017-4510-aaf8-dcf7f5b8da0f",
+        "type": "worker"
+      },
+      {
+        "ts": "2026-12-31T04:22:14.707Z",
+        "ms": 39277,
+        "kind": "worker-attached",
+        "targetId": "96F313BF2E1F8B52B685B96C6D356B9E",
+        "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/6178a9a2-c017-4510-aaf8-dcf7f5b8da0f",
+        "type": "worker"
+      },
+      {
+        "ts": "2026-12-31T04:22:14.922Z",
+        "ms": 39492,
+        "kind": "worker-attached",
+        "targetId": "9EA31E2294A3127484BDB4BFE31A3849",
+        "url": "blob:https://ade8b7d0.remove-bg-5my.pages.dev/6178a9a2-c017-4510-aaf8-dcf7f5b8da0f",
+        "type": "worker"
+      }
+    ],
+    "targetTypesSeen": {
+      "page": 1826,
+      "browser_ui": 1826,
+      "worker": 9726
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "generatedAt": "2026-12-31T04:47:13.546Z",
+  "version": "1.21.0-dev.20250206-d981b153d3",
+  "base": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/",
+  "exports": {
+    ".": {
+      "node": {
+        "import": "./dist/ort.node.min.mjs",
+        "require": "./dist/ort.node.min.js"
+      },
+      "import": "./dist/ort.bundle.min.mjs",
+      "require": "./dist/ort.min.js",
+      "types": "./types.d.ts"
+    },
+    "./all": {
+      "import": "./dist/ort.all.bundle.min.mjs",
+      "require": "./dist/ort.all.min.js",
+      "types": "./types.d.ts"
+    },
+    "./wasm": {
+      "import": "./dist/ort.wasm.bundle.min.mjs",
+      "require": "./dist/ort.wasm.min.js",
+      "types": "./types.d.ts"
+    },
+    "./webgl": {
+      "import": "./dist/ort.webgl.min.mjs",
+      "require": "./dist/ort.webgl.min.js",
+      "types": "./types.d.ts"
+    },
+    "./webgpu": {
+      "import": "./dist/ort.webgpu.bundle.min.mjs",
+      "require": "./dist/ort.webgpu.min.js",
+      "types": "./types.d.ts"
+    }
+  },
+  "files": [
+    {
+      "name": "ort.webgpu.bundle.min.mjs",
+      "url": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort.webgpu.bundle.min.mjs",
+      "role": "actual default import target of onnxruntime-web/webgpu (exports[./webgpu].import.default); bundled into app worker by Next.js",
+      "status": 200,
+      "finalUrl": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort.webgpu.bundle.min.mjs",
+      "headers": {
+        "content-type": "application/javascript; charset=utf-8",
+        "content-length": "90914",
+        "cache-control": "public, max-age=31536000, s-maxage=31536000, immutable",
+        "access-control-allow-origin": "*",
+        "cross-origin-resource-policy": "cross-origin",
+        "etag": "W/\"16322-5ccd952c1e1e195c\""
+      },
+      "remoteBytes": 392982,
+      "sha256": "75215d944f12970e93543e42558b4395561a53a5e563826fbb007643e75d8c7c",
+      "localBytes": 392982,
+      "localSha256": "75215d944f12970e93543e42558b4395561a53a5e563826fbb007643e75d8c7c",
+      "matchesLocal": true
+    },
+    {
+      "name": "ort.webgpu.mjs",
+      "url": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort.webgpu.mjs",
+      "role": "unbundled entry (listed for comparison; not selected by default import condition)",
+      "status": 200,
+      "finalUrl": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort.webgpu.mjs",
+      "headers": {
+        "content-type": "application/javascript; charset=utf-8",
+        "content-length": "383677",
+        "cache-control": "public, max-age=31536000, s-maxage=31536000, immutable",
+        "access-control-allow-origin": "*",
+        "cross-origin-resource-policy": "cross-origin",
+        "etag": "W/\"5dabd-f03ac91d76526f51\""
+      },
+      "remoteBytes": 2448673,
+      "sha256": "1bd691d7555188becb97d8dd19061e76ab7e0426925e91227ce0509699b908b5",
+      "localBytes": 2448673,
+      "localSha256": "1bd691d7555188becb97d8dd19061e76ab7e0426925e91227ce0509699b908b5",
+      "matchesLocal": true
+    },
+    {
+      "name": "ort-wasm-simd-threaded.jsep.mjs",
+      "url": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.mjs",
+      "role": "runtime JS loader imported by ort.webgpu.mjs (wasmModuleFilename)",
+      "status": 200,
+      "finalUrl": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.mjs",
+      "headers": {
+        "content-type": "application/javascript; charset=utf-8",
+        "content-length": "15097",
+        "cache-control": "public, max-age=31536000, s-maxage=31536000, immutable",
+        "access-control-allow-origin": "*",
+        "cross-origin-resource-policy": "cross-origin",
+        "etag": "W/\"3af9-367c526ef22ebbae\""
+      },
+      "remoteBytes": 49241,
+      "sha256": "2004e7fc76dd246901aaec08a7268cfb9832dcafa9e5a889b7f23f990ffe16ab",
+      "localBytes": 49241,
+      "localSha256": "2004e7fc76dd246901aaec08a7268cfb9832dcafa9e5a889b7f23f990ffe16ab",
+      "matchesLocal": true
+    },
+    {
+      "name": "ort-wasm-simd-threaded.jsep.wasm",
+      "url": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.wasm",
+      "role": "runtime WASM binary (jsep build)",
+      "status": 200,
+      "finalUrl": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.wasm",
+      "headers": {
+        "content-type": "application/wasm",
+        "content-length": "3242443",
+        "cache-control": "public, max-age=31536000, s-maxage=31536000, immutable",
+        "access-control-allow-origin": "*",
+        "cross-origin-resource-policy": "cross-origin",
+        "etag": "W/\"3179cb-d84b2bab856c551e\""
+      },
+      "remoteBytes": 23013109,
+      "sha256": "d7de09721a4bbc4f3c8a8b8824da82475189bda7ebcfd9ac83e5b162a7d7d479",
+      "localBytes": 23013109,
+      "localSha256": "d7de09721a4bbc4f3c8a8b8824da82475189bda7ebcfd9ac83e5b162a7d7d479",
+      "matchesLocal": true
+    }
+  ],
+  "notes": [],
+  "exportsWebgpu": {
+    "import": "./dist/ort.webgpu.bundle.min.mjs",
+    "require": "./dist/ort.webgpu.min.js",
+    "types": "./types.d.ts"
+  },
+  "loaderScan": {
+    "bytes": 49241,
+    "lines": 136,
+    "dynamicImport": [
+      "import(\"module\")",
+      "import('worker_threads')"
+    ],
+    "staticImportFrom": [],
+    "newWorker": [
+      "new Worker(new URL(import.meta.url)"
+    ],
+    "wasmFilenames": [
+      "ort-wasm-simd-threaded.jsep.wasm"
+    ],
+    "importMetaUrlCount": 5
+  },
+  "entryLineNumbers": {
+    "wasmModuleFilename": 1453,
+    "importWasmModule": 1449,
+    "initializeWebAssembly": 1585,
+    "wasmPaths": 1613,
+    "pthreadWorker": -1
+  }
+}

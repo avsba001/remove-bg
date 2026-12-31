@@ -1,0 +1,156 @@
+{
+  "at": "2026-12-31T04:28:06.953Z",
+  "steps": {
+    "dns_huggingface": {
+      "elapsedMs": 14,
+      "addresses": [
+        {
+          "address": "173.208.182.68",
+          "family": 4
+        },
+        {
+          "address": "2a03:2880:f117:83:face:b00c:0:25de",
+          "family": 6
+        }
+      ]
+    },
+    "dns_hf_mirror": {
+      "elapsedMs": 8,
+      "addresses": [
+        {
+          "address": "104.250.143.21",
+          "family": 4
+        },
+        {
+          "address": "104.250.143.20",
+          "family": 4
+        },
+        {
+          "address": "104.250.143.18",
+          "family": 4
+        },
+        {
+          "address": "104.250.143.19",
+          "family": 4
+        },
+        {
+          "address": "104.250.143.22",
+          "family": 4
+        }
+      ]
+    },
+    "dns_jsdelivr": {
+      "elapsedMs": 1,
+      "addresses": [
+        {
+          "address": "151.101.129.229",
+          "family": 4
+        },
+        {
+          "address": "151.101.193.229",
+          "family": 4
+        },
+        {
+          "address": "151.101.1.229",
+          "family": 4
+        },
+        {
+          "address": "151.101.65.229",
+          "family": 4
+        },
+        {
+          "address": "2606:4700::6810:b470",
+          "family": 6
+        },
+        {
+          "address": "2606:4700::6810:b370",
+          "family": 6
+        }
+      ]
+    },
+    "node_fetch_hf_model": {
+      "elapsedMs": 10735,
+      "error": "TypeError: fetch failed",
+      "cause": {
+        "code": "UND_ERR_CONNECT_TIMEOUT",
+        "message": "Connect Timeout Error (attempted addresses: 173.208.182.68:443, 2a03:2880:f117:83:face:b00c:0:25de:443, timeout: 10000ms)"
+      }
+    },
+    "node_fetch_hf_mirror_range": {
+      "elapsedMs": 1645,
+      "status": 206,
+      "type": "cors",
+      "url": "https://cas-bridge.xethub.hf.co/xet-bridge-us/6ada3af1050b13239f343ab1/5570d990f701e61ddd86c0cbe2afd8d77152819858d9c569cce8e7e15d89f95e?Expires=1798694895&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYXMtYnJpZGdlLnhldGh1Yi5oZi5jby94ZXQtYnJpZGdlLXVzLzZhZGEzYWYxMDUwYjEzMjM5ZjM0M2FiMS81NTcwZDk5MGY3MDFlNjFkZGQ4NmMwY2JlMmFmZDhkNzcxNTI4MTk4NThkOWM1NjljY2U4ZTdlMTVkODlmOTVlKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODY5NDg5NX19fV19&Signature=MEUCIQDeLsn%7EWBw58eS5e1cmY6lIywPtVGJ5J1Gp18Wq4q0MEwIgNc7C4nP2%7Ewpg3pICdfbHvhJ7150GbRc6veWkZ8oCmi0_&Key-Pair-Id=K3EPXBYC3CKDRZ&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27model_fp16.onnx%3B+filename%3D%22model_fp16.onnx%22%3B&xip=AApxnzoBv4s&X-Xet-Cas-Uid=62171e3b6a99db28e0b3159d&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=cas%2F20261231%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261231T042815Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=0b14cfe989d64e4bce02d37c288bdfa3cb614c593425889049580ed2cb0bb8f1",
+      "headers": {
+        "content-type": null,
+        "content-range": "bytes 0-1023/98451949",
+        "content-length": "1024"
+      },
+      "bytes": 1024,
+      "magicHex": "08 08 12 07 70 79 74 6f"
+    },
+    "node_fetch_jsdelivr_wasm_range": {
+      "elapsedMs": 3616,
+      "status": 206,
+      "type": "basic",
+      "url": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.21.0-dev.20250206-d981b153d3/dist/ort-wasm-simd-threaded.jsep.wasm",
+      "headers": {
+        "content-type": "application/wasm",
+        "content-range": "bytes 0-1023/23013109",
+        "content-length": "1024"
+      },
+      "bytes": 1024,
+      "magicHex": "00 61 73 6d 01 00 00 00"
+    },
+    "preview_html_headers": {
+      "elapsedMs": 901,
+      "status": 200,
+      "content-type": "text/html; charset=utf-8",
+      "cross-origin-embedder-policy": "require-corp",
+      "cross-origin-opener-policy": "same-origin",
+      "cross-origin-resource-policy": null,
+      "server": "cloudflare",
+      "cache-control": "public, max-age=0, must-revalidate"
+    },
+    "preview_worker_chunk_headers": {
+      "elapsedMs": 439,
+      "status": 200,
+      "content-type": "application/javascript",
+      "cross-origin-embedder-policy": null,
+      "cross-origin-opener-policy": null,
+      "cross-origin-resource-policy": null,
+      "server": "cloudflare",
+      "cache-control": "public,max-age=31536000,immutable"
+    },
+    "local_next_root": {
+      "elapsedMs": 982,
+      "status": 200,
+      "content-type": "text/html; charset=utf-8",
+      "cross-origin-embedder-policy": "require-corp",
+      "cross-origin-opener-policy": "same-origin",
+      "cross-origin-resource-policy": null,
+      "server": null,
+      "cache-control": "no-store, must-revalidate",
+      "htmlLen": 98930,
+      "jsChunks": [
+        "/_next/static/chunks/webpack.js?v=1798691304982",
+        "/_next/static/chunks/main-app.js?v=1798691304982",
+        "/_next/static/chunks/app-pages-internals.js",
+        "/_next/static/chunks/app/layout.js",
+        "/_next/static/chunks/app/page.js",
+        "/_next/static/chunks/polyfills.js"
+      ]
+    },
+    "local_next_js_headers": {
+      "elapsedMs": 11,
+      "url": "http://127.0.0.1:3100/_next/static/chunks/webpack.js?v=1798691304982",
+      "status": 200,
+      "content-type": "application/javascript; charset=UTF-8",
+      "cross-origin-embedder-policy": "require-corp",
+      "cross-origin-opener-policy": "same-origin",
+      "cross-origin-resource-policy": null,
+      "server": null,
+      "cache-control": "no-store, must-revalidate"
+    }
+  }
+}

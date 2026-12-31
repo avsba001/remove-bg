@@ -1,0 +1,14 @@
+{
+  "imglyMs": 54181,
+  "switchBiRefNetMs": 15090,
+  "compareVisible": true,
+  "birefnetRequests": 7,
+  "cachesAfter": {
+    "remove-bg-birefnet-assets-v1": [
+      "runtime/1.31.1/ort-wasm-simd-threaded.asyncify.mjs",
+      "runtime/1.31.1/ort-wasm-simd-threaded.asyncify.wasm",
+      "model/a1ef059c89d8982b4b5f801915024d8e2d55ea87/fp16/512"
+    ]
+  },
+  "diag": "诊断信息 · 实际后端 WebGPU"
+}

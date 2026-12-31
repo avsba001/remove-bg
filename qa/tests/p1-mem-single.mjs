@@ -1,0 +1,27 @@
+import { chromium } from '../../../.tools/node_modules/playwright-core/index.mjs';
+import path from 'node:path';
+import fs from 'node:fs';
+const browser = await chromium.connectOverCDP(process.env.CDP || 'http://127.0.0.1:9334');
+const context = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+const page = await context.newPage();
+const t0 = Date.now();
+const mark = (name) => console.log('MARK', name, Date.now(), 'elapsed', Date.now() - t0);
+mark('start');
+await page.goto('http://127.0.0.1:3100', { waitUntil: 'load' });
+await page.waitForTimeout(1500);
+const b = page.getByRole('button', { name: 'BiRefNet Lite FP16' });
+for (let i = 0; i < 30; i++) { await b.click().catch(() => {}); try { await page.waitForFunction(() => [...document.querySelectorAll('button')].some((x) => x.getAttribute('aria-pressed') === 'true' && x.innerText.includes('BiRefNet')), { timeout: 1000 }); break; } catch {} }
+mark('hydrated');
+const input = page.locator('input[type=file]');
+await input.waitFor({ state: 'attached' });
+await input.setInputFiles(path.resolve('qa/fixtures/sample-a.png'));
+mark('file-set');
+await page.waitForFunction(() => document.querySelector('p[aria-live="polite"]')?.textContent?.includes('推理'), null, { timeout: 60000, polling: 50 });
+mark('inference-start');
+await page.waitForFunction(() => document.body.innerText.includes('下载结果'), null, { timeout: 120000 });
+mark('result');
+await page.waitForTimeout(70000);
+mark('idle-70s');
+await page.waitForTimeout(1000);
+await context.close();
+process.exit(0);

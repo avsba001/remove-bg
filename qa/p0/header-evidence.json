@@ -1,0 +1,87 @@
+{
+  "at": "2026-12-31T04:38:30.327Z",
+  "notes": "Direct Node fetch; headers as served by CDN/dev server. Browser error for chunk 672 was net::ERR_BLOCKED_BY_RESPONSE with blockedReason coep-frame-resource-needs-coep-header.",
+  "responses": {
+    "preview_html": {
+      "status": 200,
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/",
+      "content-type": "text/html; charset=utf-8",
+      "content-length": null,
+      "cross-origin-embedder-policy": "require-corp",
+      "cross-origin-opener-policy": "same-origin",
+      "cross-origin-resource-policy": null,
+      "access-control-allow-origin": "*",
+      "cache-control": "public, max-age=0, must-revalidate",
+      "server": "cloudflare",
+      "cf-ray": "a72698486df03911-SJC",
+      "bodyPrefix": "<!DOCTYPE html><html lang=\"zh\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" href=\"/_next/static/media/22a5144ee8d83bca-s.p.woff"
+    },
+    "preview_worker_chunk_672": {
+      "status": 200,
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/672.2790422c4d25a88c.js",
+      "content-type": "application/javascript",
+      "content-length": null,
+      "cross-origin-embedder-policy": null,
+      "cross-origin-opener-policy": null,
+      "cross-origin-resource-policy": null,
+      "access-control-allow-origin": "*",
+      "cache-control": "public,max-age=31536000,immutable",
+      "server": "cloudflare",
+      "cf-ray": "a726984b4b863911-SJC"
+    },
+    "preview_ort_bundle_654": {
+      "status": 200,
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/9eb58d66.44efb8a92e708dea.js",
+      "content-type": "application/javascript",
+      "content-length": null,
+      "cross-origin-embedder-policy": null,
+      "cross-origin-opener-policy": null,
+      "cross-origin-resource-policy": null,
+      "access-control-allow-origin": "*",
+      "cache-control": "public,max-age=31536000,immutable",
+      "server": "cloudflare",
+      "cf-ray": "a726984c9e1a3911-SJC"
+    },
+    "preview_page_chunk": {
+      "status": 200,
+      "url": "https://ade8b7d0.remove-bg-5my.pages.dev/_next/static/chunks/app/page-b406ba26998e30d2.js",
+      "content-type": "application/javascript",
+      "content-length": null,
+      "cross-origin-embedder-policy": null,
+      "cross-origin-opener-policy": null,
+      "cross-origin-resource-policy": null,
+      "access-control-allow-origin": "*",
+      "cache-control": "public,max-age=31536000,immutable",
+      "server": "cloudflare",
+      "cf-ray": "a726984df9253911-SJC"
+    },
+    "local_next_html": {
+      "status": 200,
+      "url": "http://127.0.0.1:3100/",
+      "content-type": "text/html; charset=utf-8",
+      "content-length": null,
+      "cross-origin-embedder-policy": "require-corp",
+      "cross-origin-opener-policy": "same-origin",
+      "cross-origin-resource-policy": null,
+      "access-control-allow-origin": null,
+      "cache-control": "no-store, must-revalidate",
+      "server": null,
+      "cf-ray": null,
+      "bodyPrefix": "<!DOCTYPE html><html lang=\"zh\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"stylesheet\" href=\"/_next/static/css/app/layout.css?v=1798691"
+    },
+    "local_next_static_js": {
+      "status": 200,
+      "url": "http://127.0.0.1:3100/_next/static/chunks/webpack.js?v=1798691304982",
+      "content-type": "application/javascript; charset=UTF-8",
+      "content-length": null,
+      "cross-origin-embedder-policy": "require-corp",
+      "cross-origin-opener-policy": "same-origin",
+      "cross-origin-resource-policy": null,
+      "access-control-allow-origin": null,
+      "cache-control": "no-store, must-revalidate",
+      "server": null,
+      "cf-ray": null
+    }
+  },
+  "local_static_js_note": "local chunk URL taken from previous run HTML"
+}

@@ -1,0 +1,6 @@
+# Cloudflare Pages serves /_next/static from its asset store, where next.config
+# headers do not apply. Cross-origin-isolated pages require COEP on dedicated
+# worker scripts too, otherwise Chromium blocks the BiRefNet worker chunk.
+/_next/static/*
+  Cross-Origin-Embedder-Policy: require-corp
+  Cross-Origin-Resource-Policy: same-origin

@@ -1,0 +1,79 @@
+{
+  "generatedAt": "2026-12-31T04:43:48.162Z",
+  "base": "https://ade8b7d0.remove-bg-5my.pages.dev",
+  "files": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 94700,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "cache-control": "public, max-age=0, must-revalidate",
+        "cross-origin-opener-policy": "same-origin",
+        "cross-origin-embedder-policy": "require-corp"
+      }
+    },
+    {
+      "path": "/_next/static/chunks/9eb58d66.44efb8a92e708dea.js",
+      "status": 200,
+      "bytes": 383917,
+      "sha256": "00febb88d8944514084573ca9e48b42c383f2a892197dd8d6dba625b999b47a5",
+      "headers": {
+        "content-type": "application/javascript",
+        "cache-control": "public,max-age=31536000,immutable",
+        "cross-origin-opener-policy": null,
+        "cross-origin-embedder-policy": null
+      }
+    },
+    {
+      "path": "/_next/static/media/ort.webgpu.bundle.min.824cc347.mjs",
+      "status": 200,
+      "bytes": 384276,
+      "sha256": "a22a29f625ecb3c0e12e80208a542d2e031e9bbb606e679b6e4e86084e7b7600",
+      "headers": {
+        "content-type": "application/javascript",
+        "cache-control": "public,max-age=31536000,immutable",
+        "cross-origin-opener-policy": null,
+        "cross-origin-embedder-policy": null
+      }
+    },
+    {
+      "path": "/_next/static/media/ort-wasm-simd-threaded.jsep.7aa09142.wasm",
+      "status": 200,
+      "bytes": 23013109,
+      "sha256": "d7de09721a4bbc4f3c8a8b8824da82475189bda7ebcfd9ac83e5b162a7d7d479",
+      "headers": {
+        "content-type": "application/wasm",
+        "cache-control": "public,max-age=31536000,immutable",
+        "cross-origin-opener-policy": null,
+        "cross-origin-embedder-policy": null
+      }
+    },
+    {
+      "path": "/_next/static/media/ort-wasm-simd-threaded.jsep.wasm",
+      "status": 404,
+      "bytes": 21469,
+      "sha256": "d6405a6c1744cf27b9179af3c9138acf58a76bf17f40cd46739a358870c7ccf9",
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "cache-control": "no-store",
+        "cross-origin-opener-policy": null,
+        "cross-origin-embedder-policy": null
+      }
+    }
+  ],
+  "excerpts": {
+    "ortChunk": {
+      "bytes": 383917,
+      "workerSpawn": "=>\"cpu\"!==t[3])?postMessage({type:r,err:\"Proxy does not support non-cpu tensor location.\"}):postMessage({type:r,out:t},u5([...n,...t]))},t=>{postMessage({type:r,err:t})});break}case\"end-profiling\":u8(i),postMessage({type:r})}}catch(t){postMessage({type:r,err:t})}}),ef=eh?null:t=>new Worker(t??ev,{type:\"module\",name:ec})}),eg={};q(eg,{default:()=>eb});var e_,ey,eb,e$,ev,ew,ex,ek,eS,eT,eI,eE,ez,eC,eA,eO,eR,eB,eM,eD,eN,eP,eU,eW,eq,eL,eV,eG,eH,eF,ej,eK,eY,eQ,eZ,eX,eJ,e0,e1,e2,e3,e4,e6,e8,e5,e9,e7,te,tt,tr,ti,ta,tn,ts,to,tu,tl,td,tp,tc,th,tf,tm,tg,t_,ty,tb,t$,tv,tw,tx,tk,tS,tT,tI,tE,tz,tC,tA,tO,tR,tB,tM,tD,tN,tP,tU,tW,tq,tL,tV,tG,tH,tF,tj,tK,tY,tQ,",
+      "wasmFallback": " error: ${t}`),c(t)}return et||=h.locateFile?er(\"ort-wasm-simd-threaded.jsep.wasm\")?\"ort-wasm-simd-threaded.jsep.wasm\":h.locateFile?h.locateFile(\"ort-wasm-simd-threaded.jsep.wasm\",k):k+\"ort-wasm-simd-threaded.jsep.wasm\":new i.U(i(2567)).href,(r=function(r){t(r.instance,r.module)},S||\"function\"!=typeof WebAssembly.instantiateStreaming||er(et)||ei(et)||\"function\"!=typeof fetch?en(et,a,r):fetch(e",
+      "wasmAsset": null,
+      "mediaAsset": null
+    },
+    "mediaMjs": {
+      "bytes": 384276,
+      "workerSpawn": ":A,wasmModule:O})});function eS(){var t=new Worker(import.meta.url.startsWith(\"file:\")?new URL(\"ort.webgpu.bundle.min.mjs\",import.meta.url):new URL(import.meta.url),{type:\"module\",workerData:\"em-pthread\",name:\"em-pthread\"});ey.push(t)}var eT=t=>{for(;0<t.length;)t.shift()(c)},eI=()=>{var t=r0(),r=o()[t+52>>>2>>>0];t=o()[t+56>>>2>>>0],r7(r,r-t),ie(r)},eE=(t,r)=>{ec=0,t=ii(t,r),0<ec?R=t:r5(t)",
+      "wasmResolve": "File?et(\"ort-wasm-simd-threaded.jsep.wasm\")?\"ort-wasm-simd-threaded.jsep.wasm\":c.locateFile?c.locateFile(\"ort-wasm-simd-threaded.jsep.wasm\",x):x+\"ort-wasm-simd-threaded.jsep.wasm\":new URL(\"ort-wasm-simd-threaded.jsep.wasm\",import.meta.url).href,(r=function(r){t(r.instance,r.module)},k||\"function\"!=typeof WebAssembly.instantiateStreaming||et(ee)||er(ee)||\"function\"!=typeof fetch?ea(ee,i,r):fetch(ee,{credentials:\"same"
+    }
+  }
+}
